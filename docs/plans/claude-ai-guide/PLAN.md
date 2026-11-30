@@ -1,7 +1,7 @@
 # Guide: add the skill to claude.ai
 
-Status: approved · Tier: brief · Baseline: 282fed8 · Updated: 2026-11-30
-Now: S1.
+Status: shipped · Tier: brief · Baseline: 282fed8 · Updated: 2026-11-30
+Now: shipped; deployed from f38c21f.
 
 ## Outcome
 A person who has never used a terminal can add the skill to claude.ai (web or desktop app) from one page: download a ZIP the uploader accepts, upload it, check it is working, share it with a team, update it, remove it, and fix the common failures. The page is live at `/claude-ai` and the same guide is in the README under `#use-it-on-claudeai`.
@@ -29,7 +29,7 @@ Done when:
 
 ## Slices
 
-### S1: ZIP, page, README, tested, deployed [doing]
+### S1: ZIP, page, README, tested, deployed [done]
 Goal: ZIP built and tested, guide on site and in README, PR merged, deployed, live links checked.
 Touch: `site/astro.config.mjs`, `site/public/_headers`, `site/src/pages/claude-ai.astro (new)`, `site/src/lib/content.ts`, `site/src/lib/llms.ts`, `site/src/lib/og.ts`, `site/src/pages/index.astro`, `site/tests/dist.test.mjs`, `README.md`, `docs/plans/claude-ai-guide/PLAN.md`
 Checks: `npm --prefix site test`, `python3 -I tools/check-skill.py`
@@ -39,3 +39,4 @@ Checks: `npm --prefix site test`, `python3 -I tools/check-skill.py`
 ## Log
 - 2026-11-30: Plan started at 282fed8. Approved by agent; the deploy door was settled by the owner's request; no gate applied.
 - 2026-11-30: Built: ZIP 355 KB, 173 entries under humanizing-writing/. Page checked at 1280 and 390 px. Screenshot showed three words glued to <b>/<code> tags; fixed, and the glued-link test now also covers <b> and <code> before a word and <code> after it, which caught one more on the home page. `npm --prefix site test` 48/48, `python3 -I tools/check-skill.py` ok.
+- 2026-11-30: S1 done. PR #8 merged (f38c21f). Deployed (2eef2523.humanize-writing-site.pages.dev). Live: /claude-ai has one h1; humanizing-writing.zip returns 200, application/zip, 355,543 bytes, 173 entries all under humanizing-writing/; llms.txt and the home page link the guide; GitHub renders the README anchor #use-it-on-claudeai. Not done: a real claude.ai upload (description length, 363 characters, against the help center's 200).
