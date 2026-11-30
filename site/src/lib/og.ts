@@ -92,6 +92,7 @@ const pages: Record<string, [label: string, heading: string, blurb: string]> = {
   examples: ['Examples', 'Four drafts, rewritten', 'Before and after, with a note on every change and on what earlier rewrites got wrong.'],
   research: ['Testing', 'How it was tested, and where it lost', 'Blind pairs on Haiku, Sonnet and Opus, three pre-registered rule tests, and the limits.'],
   compare: ['Compare', 'Against other humanizer skills', 'When blader/humanizer, avoid-ai-writing, stop-slop or no-ai-slop is the better choice.'],
+  'claude-ai': ['claude.ai', 'Add it to claude.ai', 'Download one file, upload it, switch it on. No terminal needed.'],
   faq: ['FAQ', 'Questions and answers', 'Detectors, install, voice, invention, and how far to trust the tests.'],
 }
 

@@ -34,6 +34,9 @@ Or, inside Claude Code:
 Neither needs an account or a review. [More ways to install, and how to
 check it's working](#install-details).
 
+No terminal? [Add it to claude.ai](#use-it-on-claudeai) by uploading one
+file.
+
 ### Other agents
 
 The skill lives in `skills/humanizing-writing/`, and every install
@@ -53,6 +56,136 @@ used Claude writers and Claude judges. What is known about those
 models' habits is in [`reference/gpt-tics.md`](skills/humanizing-writing/reference/gpt-tics.md)
 and [`reference/gemini-tics.md`](skills/humanizing-writing/reference/gemini-tics.md),
 with evidence grades.
+
+## Use it on claude.ai
+
+For the claude.ai website and the Claude desktop app, with no terminal.
+The same guide, with a copy button for the test prompt, is at
+[humanize.ashwinsathian.com/claude-ai](https://humanize.ashwinsathian.com/claude-ai).
+
+1. Download
+   [humanizing-writing.zip](https://humanize.ashwinsathian.com/humanizing-writing.zip).
+   Leave it zipped: claude.ai takes the ZIP file itself.
+2. Open [claude.ai/customize/skills](https://claude.ai/customize/skills).
+   In the desktop app, open Customize, then Skills.
+3. Click **+**, then **Create skill**, then **Upload a skill**.
+4. Choose the humanizing-writing.zip you downloaded.
+5. Make sure the switch next to humanizing-writing is on.
+
+From then on Claude reads the skill whenever you ask for prose of a
+paragraph or more. You don't have to mention it.
+
+Use that file, not GitHub's green "Download ZIP" button. claude.ai looks
+for a folder named `humanizing-writing` at the top of the ZIP, and
+GitHub's download buries it two folders deep, so the upload fails. The
+site builds its ZIP from `skills/humanizing-writing/` each time it is
+published, so the two match.
+
+### If you don't see the upload option
+
+Skills need the setting **Code execution and file creation** (newer
+versions of Settings call it **Create and edit files**). On a personal
+plan it is under Settings, then Capabilities, and it is on unless you
+turned it off. On a Team or Enterprise plan an owner of the organisation
+controls it, in Organization settings, then Plugins & skills: Anthropic
+turns it on by default for Team, and on Enterprise an owner has to turn
+it on. Anthropic's [help center](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+lists every plan, Free included, as able to use custom skills; its
+developer documentation still says paid plans only.
+
+### Check that it is working
+
+Start a new chat and paste:
+
+```
+Write a short note to my team saying the Friday release moves to Monday because the payment tests failed. Use my humanizing-writing skill.
+```
+
+Above Claude's answer, open the steps it took. One of them should be
+reading the humanizing-writing skill. The note should give the news
+first, say why, and stop, without a line like "Thank you for your
+understanding". If nothing mentions the skill, check its switch, and
+check you aren't in an incognito chat: Anthropic says Claude can't run
+code or create files there, which skills depend on.
+
+### Getting the most from it
+
+- **Ask the way you always do.** "Draft a reply to this email" is
+  enough. It stays out of short chat replies, where it has nothing to
+  act on.
+- **Fix a draft.** Paste it and ask Claude to humanize it. If the draft
+  is yours, say what to change; the skill tells Claude to fix only that
+  and leave your phrasing alone.
+- **Keep your voice.** Paste two or three things you wrote and ask
+  Claude to write in that voice. Your habits then win over the rules. In
+  a Claude Project, add the samples to the project's files once.
+- **Switch it off for one request** by saying so. To switch it off
+  everywhere, turn off its switch in Customize, then Skills.
+
+It doesn't get text past AI detectors, and it doesn't check facts: read
+what a draft says about your team or your numbers before you send it.
+
+### Desktop, phone, Claude Code, API
+
+- **Desktop app:** same account, same Customize > Skills list.
+- **Claude Code:** skills switched on at claude.ai copy across to Claude
+  Code 2.1.273 or later when signed in with the same account (not an API
+  key). They show under "claude.ai sync" in `/skills` and refresh about
+  every ten minutes.
+- **Phone apps:** Anthropic's help pages don't say whether uploaded
+  skills run there. Upload from a computer, then try the test prompt on
+  your phone.
+- **API:** keeps its own list of skills; a claude.ai upload doesn't
+  reach it.
+
+### Give it to your team
+
+On Team and Enterprise plans: **Share** it with named colleagues from
+the skill's menu (they get a view-only copy that follows your updates;
+Enterprise can share with a group), **Publish to org** so everyone can
+use it (your organisation may review it first, and then manages it), or
+ask an owner to add it for every member. Anyone else can follow this
+guide.
+
+### Update or remove it
+
+New versions are on the [releases page](https://github.com/AshwinSathian/humanize-writing-skill/releases).
+claude.ai has no "replace" button that Anthropic documents, so to
+update: in Customize > Skills open the skill's **…** menu, choose
+**Delete**, then download the ZIP again and upload it. To remove it, do
+only the delete. To pause it, turn its switch off.
+
+### When the upload fails
+
+- **"Skill folder name doesn't match the skill name", or no SKILL.md
+  found:** the ZIP came from somewhere else (GitHub's Download ZIP, or
+  one unzipped and zipped again under another name). Download the ZIP
+  above and upload that.
+- **You have a folder, not a ZIP:** Safari on a Mac unzips downloads by
+  default. In Safari, open Settings > General, untick "Open 'safe' files
+  after downloading", and download again. On Windows, upload the ZIP as
+  it is.
+- **Anything else:** [open an issue](https://github.com/AshwinSathian/humanize-writing-skill/issues)
+  with the exact message and your plan.
+
+### What you are installing
+
+Anthropic advises installing skills only from sources you trust, and
+reading what is inside first. This ZIP is the
+[`skills/humanizing-writing/`](skills/humanizing-writing/) folder: text
+([`SKILL.md`](skills/humanizing-writing/SKILL.md), examples, test
+records) and nine small Python files. `scripts/measure.py` counts things
+like sentence length in text you give it, and the other eight rebuild
+the published tests. They use only Python's standard library, none
+connects to the internet, and [`SKILL.md`](skills/humanizing-writing/SKILL.md)
+never asks Claude to run them while you write.
+
+### If your organisation blocks uploads
+
+Create a Claude Project and paste the text of
+[`SKILL.md`](skills/humanizing-writing/SKILL.md) into its instructions.
+Every chat in that Project gets the rules, but not the examples or
+reference files, and only inside that Project.
 
 ## Example
 

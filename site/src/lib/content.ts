@@ -20,7 +20,8 @@ export const faqs: Faq[] = [
   },
   {
     q: 'How do I install it?',
-    a: 'Run npx skills add AshwinSathian/humanize-writing-skill in a terminal. Or, inside Claude Code, run /plugin marketplace add AshwinSathian/humanize-writing-skill and then /plugin install humanizing-writing@humanize-writing-skill. You can also clone the repository and symlink its skills/humanizing-writing folder into ~/.claude/skills/humanizing-writing. None of the three needs an account or a review.',
+    a: 'Run npx skills add AshwinSathian/humanize-writing-skill in a terminal. Or, inside Claude Code, run /plugin marketplace add AshwinSathian/humanize-writing-skill and then /plugin install humanizing-writing@humanize-writing-skill. You can also clone the repository and symlink its skills/humanizing-writing folder into ~/.claude/skills/humanizing-writing. None of the three needs an account or a review. On claude.ai or the Claude desktop app, with no terminal, download humanizing-writing.zip from this site and upload it under Customize, then Skills.',
+    more: { href: '/claude-ai', label: 'Step-by-step guide for claude.ai' },
   },
   {
     q: 'Does it work with Codex, Cursor, or models other than Claude?',

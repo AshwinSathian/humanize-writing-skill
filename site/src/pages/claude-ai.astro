@@ -1,0 +1,243 @@
+---
+import Base from '../layouts/Base.astro'
+import PageHead from '../components/PageHead.astro'
+import Command from '../components/Command.astro'
+import binder from '../assets/archive/manuscript.jpg'
+import { article, blob, breadcrumb, site, tree } from '../lib/site'
+
+const title = 'Add the humanizing-writing skill to claude.ai, no terminal needed'
+const description =
+  'How to add the humanizing-writing skill to claude.ai or the Claude desktop app without a terminal: download one ZIP, upload it, check it works, share it with a team, update it, and fix upload errors.'
+
+const zip = '/humanizing-writing.zip'
+const help = 'https://support.claude.com/en/articles/12512180-use-skills-in-claude'
+const files = 'https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude'
+const issues = `${site.repo}/issues`
+const tryIt =
+  'Write a short note to my team saying the Friday release moves to Monday because the payment tests failed. Use my humanizing-writing skill.'
+---
+
+<Base title="Add it to claude.ai" description={description} path="/claude-ai" card="claude-ai" schema={[article(title, description, '/claude-ai'), breadcrumb('Add it to claude.ai', '/claude-ai')]}>
+  <PageHead title="Add it to claude.ai" image={binder} alt="A ring-bound manuscript with handwritten edits between the typed lines" caption="A manuscript, edited by hand." focus="60% 50%">
+    Download one file, upload it, switch it on. It needs no terminal, and works in the claude.ai website and the Claude
+    desktop app.
+  </PageHead>
+
+  <section class="row" data-reveal aria-labelledby="steps">
+    <div class="body prose">
+      <h2 id="steps">The five steps</h2>
+      <ol>
+        <li>
+          <a href={zip} download>Download humanizing-writing.zip</a> (version {site.version}). Leave it zipped: claude.ai
+          takes the ZIP file itself.
+        </li>
+        <li>
+          Open <a href="https://claude.ai/customize/skills">claude.ai/customize/skills</a>. In the desktop app, open
+          Customize, then Skills.
+        </li>
+        <li>Click the <b>+</b> button, then <b>Create skill</b>, then <b>Upload a skill</b>.</li>
+        <li>Choose the humanizing-writing.zip you downloaded.</li>
+        <li>Make sure the switch next to humanizing-writing is on.</li>
+      </ol>
+      <p>
+        That is all. From now on Claude reads the skill whenever you ask it for prose of a paragraph or more: an email, a
+        report, a post, a cover letter. You don&rsquo;t have to mention it.
+      </p>
+      <p>
+        Use this file, not GitHub&rsquo;s green &ldquo;Download ZIP&rdquo; button. claude.ai looks for a folder named
+        humanizing-writing at the top of the ZIP, and GitHub&rsquo;s download buries it two folders deep, so the upload
+        fails.
+      </p>
+    </div>
+    <aside class="margin" aria-label="Sources">
+      <a href={help}>Anthropic: Use skills in Claude</a>
+      <a href={tree('skills/humanizing-writing')}>What is in the ZIP, on GitHub</a>
+    </aside>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="before">
+    <div class="body prose">
+      <h2 id="before">If you don&rsquo;t see the upload option</h2>
+      <p>
+        Skills need the setting called <b>Code execution and file creation</b> (newer versions of Settings call it <b>Create and edit files</b>). On a personal plan it is under Settings, then Capabilities, and it is on unless you
+        turned it off. Turn it on and reload the page.
+      </p>
+      <p>
+        On a Team or Enterprise plan, an owner of the organisation decides. The switch is in Organization settings, then
+        Plugins &amp; skills. Anthropic turns it on by default for Team plans; on Enterprise an owner has to turn it on.
+        If you aren&rsquo;t an owner, send them this page.
+      </p>
+      <p>
+        Anthropic&rsquo;s help center lists every plan, Free included, as able to use custom skills. Its developer
+        documentation still says paid plans only. If you are on Free and see no Skills page, that is the reason.
+      </p>
+    </div>
+    <aside class="margin" aria-label="Sources">
+      <a href={files}>Anthropic: the code execution setting</a>
+    </aside>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="check">
+    <div class="body prose">
+      <h2 id="check">Check that it is working</h2>
+      <p>Start a new chat and paste this:</p>
+      <Command text={tryIt} label="a test prompt" />
+      <p>
+        Above Claude&rsquo;s answer, open the steps it took (the collapsed line about what Claude did). One of them should
+        be reading the humanizing-writing skill. The note itself should give the news first, say why in plain words, and
+        stop, without a line like &ldquo;Thank you for your understanding&rdquo; at the end.
+      </p>
+      <p>
+        If nothing mentions the skill, check that its switch is on and that you aren&rsquo;t in an incognito chat:
+        Anthropic says Claude can&rsquo;t run code or create files there, which skills depend on.
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="use">
+    <div class="body prose">
+      <h2 id="use">Getting the most from it</h2>
+      <h3>Ask for writing the way you always do</h3>
+      <p>
+        &ldquo;Draft a reply to this email&rdquo; or &ldquo;Write the project update for Monday&rdquo; is enough. The skill
+        changes how Claude writes, not what you have to type. It stays out of short chat replies and one-line answers,
+        where it has nothing to act on.
+      </p>
+      <h3>Fix a draft that already sounds machine-written</h3>
+      <p>
+        Paste the text and ask Claude to humanize it, or to make it sound less like AI. If the draft is yours, say what you
+        want changed. The skill tells Claude to fix only that and leave your phrasing alone.
+      </p>
+      <h3>Keep your own voice</h3>
+      <p>
+        Paste two or three things you have written (emails, posts) and ask Claude to write in that voice. Your habits then
+        win over the skill&rsquo;s rules: if you use dashes or rhetorical questions, the draft will too. In a Claude
+        Project, add the samples to the project&rsquo;s files once, and every chat in it can use them.
+      </p>
+      <h3>Switch it off for one request</h3>
+      <p>
+        Say so: &ldquo;Ignore the humanizing-writing skill for this one.&rdquo; An instruction from you overrides the
+        skill. To switch it off everywhere, turn off its switch in Customize, then Skills.
+      </p>
+      <h3>What it won&rsquo;t do</h3>
+      <p>
+        It doesn&rsquo;t get text past AI detectors such as GPTZero, and it doesn&rsquo;t check facts. It tells Claude not
+        to invent details to sound specific, but still read what a draft says about your team or your numbers before you
+        send it. <a href="/research">How it was tested</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="elsewhere">
+    <div class="body prose">
+      <h2 id="elsewhere">Desktop, phone and Claude Code</h2>
+      <p>
+        <b>Desktop app.</b> It shares your claude.ai account, so a skill uploaded in one shows in the other under
+        Customize, then Skills.
+      </p>
+      <p>
+        <b>Claude Code.</b> Skills switched on at claude.ai copy across to Claude Code version 2.1.273 or later when you
+        are signed in with the same account (not with an API key). They show under &ldquo;claude.ai sync&rdquo; in <code>/skills</code> and refresh about every ten minutes.
+      </p>
+      <p>
+        <b>Phone apps.</b> Anthropic&rsquo;s help pages don&rsquo;t say whether uploaded skills run in the iPhone and
+        Android apps. Upload from a computer, then try the test prompt above on your phone to find out.
+      </p>
+      <p>
+        <b>The API.</b> The Claude API keeps its own list of skills, so a claude.ai upload does not reach it.
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="team">
+    <div class="body prose">
+      <h2 id="team">Give it to your team</h2>
+      <p>On a Team or Enterprise plan there are three ways, from smallest to largest:</p>
+      <ul>
+        <li>
+          <b>Share</b> it with named colleagues from the skill&rsquo;s menu in Customize, then Skills. They get a view-only
+          copy that updates when you update yours. Enterprise plans can also share with a group.
+        </li>
+        <li>
+          <b>Publish to org</b> makes it available to everyone. Your organisation may review it first, and after that the
+          organisation manages it: to update it, publish again.
+        </li>
+        <li>An owner can add it for every member, so nobody has to upload anything.</li>
+      </ul>
+      <p>Anyone else can follow this page.</p>
+    </div>
+    <aside class="margin" aria-label="Sources">
+      <a href={help}>Anthropic: sharing and publishing skills</a>
+    </aside>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="update">
+    <div class="body prose">
+      <h2 id="update">Update or remove it</h2>
+      <p>
+        New versions are listed on the <a href={`${site.repo}/releases`}>releases page</a>, and the version this site
+        serves is {site.version}. claude.ai has no &ldquo;replace&rdquo; button that Anthropic documents, so to update:
+      </p>
+      <ol>
+        <li>In Customize, then Skills, open the skill&rsquo;s <b>&hellip;</b> menu and choose <b>Delete</b>.</li>
+        <li>Download the ZIP again from this page and upload it as before.</li>
+      </ol>
+      <p>
+        To remove it for good, do only the first step. To pause it, turn its switch off instead. If you shared it or
+        published it to your organisation, update it from your copy and the others follow.
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="trouble">
+    <div class="body prose">
+      <h2 id="trouble">When the upload fails</h2>
+      <h3>&ldquo;Skill folder name doesn&rsquo;t match the skill name&rdquo;, or no SKILL.md found</h3>
+      <p>
+        The ZIP came from somewhere else, such as GitHub&rsquo;s Download ZIP button, or it was unzipped and zipped again
+        under another name. Download <a href={zip} download>humanizing-writing.zip</a> from this page and upload that.
+      </p>
+      <h3>You have a folder, not a ZIP</h3>
+      <p>
+        Safari on a Mac unzips downloads by default. In Safari, open Settings, then General, untick &ldquo;Open
+        &lsquo;safe&rsquo; files after downloading&rdquo;, and download the file again. On Windows, upload the ZIP as it
+        is; don&rsquo;t choose &ldquo;Extract all&rdquo;.
+      </p>
+      <h3>Any other error</h3>
+      <p>
+        <a href={issues}>Open an issue on GitHub</a> with the exact message and your plan (Free, Pro, Team and so on).
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="safety">
+    <div class="body prose">
+      <h2 id="safety">What you are installing</h2>
+      <p>
+        Anthropic&rsquo;s advice is to install skills only from sources you trust, and to read what is inside first,
+        because a skill can carry instructions or code. This one is open source under the MIT licence. The ZIP is built
+        from the <a href={tree('skills/humanizing-writing')}>skills/humanizing-writing folder</a> on GitHub each time
+        this site is published, so the two match.
+      </p>
+      <p>
+        Most of it is text: <a href={blob('skills/humanizing-writing/SKILL.md')}>SKILL.md</a> with the rules Claude
+        follows, worked examples, and the records of every test. There are nine small Python files. <code>scripts/measure.py</code> counts things like sentence length in text you give it, and the other eight
+        rebuild the published tests. They use only Python&rsquo;s standard library, none of them connects to the
+        internet, and SKILL.md never asks Claude to run them while you write.
+      </p>
+    </div>
+  </section>
+
+  <section class="row" data-reveal aria-labelledby="no-upload">
+    <div class="body prose">
+      <h2 id="no-upload">If your organisation blocks uploads</h2>
+      <p>
+        You can still give Claude the rules inside one Project. Create a Project, open its instructions, and paste in the
+        text of <a href={blob('skills/humanizing-writing/SKILL.md')}>SKILL.md</a>. Every chat in that Project then gets
+        the rules, but not the examples and reference files, and only inside that Project. Ask your owner before you do
+        this if your organisation has a policy on it.
+      </p>
+      <p class="cta-line"><a href="/faq">More questions and answers</a></p>
+    </div>
+  </section>
+</Base>
