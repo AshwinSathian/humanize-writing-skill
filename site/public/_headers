@@ -44,6 +44,10 @@
   Cache-Control: public, max-age=60, stale-while-revalidate=600
   Link: <__FONT__>; rel=preload; as=font; type=font/woff2; crossorigin
   Link: <__DISPLAY__>; rel=preload; as=font; type=font/woff2; crossorigin
+/claude-ai
+  Cache-Control: public, max-age=60, stale-while-revalidate=600
+  Link: <__FONT__>; rel=preload; as=font; type=font/woff2; crossorigin
+  Link: <__DISPLAY__>; rel=preload; as=font; type=font/woff2; crossorigin
 
 # Hashed build output, images included: never changes.
 /_astro/*
@@ -53,6 +57,8 @@
 /og/*
   Cache-Control: public, max-age=3600
 /og.png
+  Cache-Control: public, max-age=3600
+/humanizing-writing.zip
   Cache-Control: public, max-age=3600
 /favicon.svg
   Cache-Control: public, max-age=86400

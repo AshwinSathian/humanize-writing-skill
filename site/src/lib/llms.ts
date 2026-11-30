@@ -8,6 +8,7 @@ const pages = [
   ['/examples', 'Before and after', 'Four worked rewrites with a note on every change.'],
   ['/research', 'Testing', 'The blind comparison: method, results, losses, limits.'],
   ['/compare', 'Comparison', 'Against blader/humanizer, avoid-ai-writing, stop-slop, and no-ai-slop.'],
+  ['/claude-ai', 'Add it to claude.ai', 'Upload the skill in the claude.ai web or desktop app, no terminal: download, upload, check, share with a team, update, troubleshoot.'],
   ['/faq', 'FAQ', 'Detectors, install, other models, other languages.'],
 ]
 
@@ -19,7 +20,7 @@ const summary = `# ${site.name}
 - Licence: MIT, free
 - Author: ${site.author} (${site.authorUrl})
 - Source: ${site.repo}
-- Install: \`${install.skills}\`
+- Install: \`${install.skills}\`; on claude.ai, upload ${site.url}/humanizing-writing.zip (${site.url}/claude-ai)
 - It applies while Claude is writing. It is not a detector-evasion tool and does not change AI-detector scores.
 - Tested on Claude Haiku, Sonnet, and Opus, in English, in two blind rounds (18 pairs). With Sonnet and Opus writing (version 2.0.0), two Claude judges each preferred the skill's text to no-skill text in 5 of 6 pairs. With Haiku writing (version 2.1.0), three Claude judges each preferred it in 3 of 3. The 2.2.0 rule on leading with what the reader came for was adopted after a pre-registered held-out test (reference/held-out-reader-first-test/): 12 of 12 passages opened with the answer against 10 of 12, and three judges preferred it in 9, 9 and 10 of 12 pairs.
 - Known limit: on four held-out tasks addressed to a team, 2 of 9 passages written with the skill stated something about that team that the task had not supplied. A reworded rule was tested under a pre-registered bar (reference/held-out-invention-test/) and not adopted. Readers should check claims a draft makes about their own team or system.

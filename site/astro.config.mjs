@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config'
 import sitemap from '@astrojs/sitemap'
+import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -27,6 +28,22 @@ const headers = {
   },
 }
 
+// claude.ai uploads a skill as a ZIP whose top level is the skill folder (humanizing-writing/SKILL.md). GitHub's
+// "Download ZIP" nests it two folders deep, so the site serves one, built from the git-tracked files so it matches
+// this deploy. ponytail: needs the system `zip` command, which macOS has; deploys run locally.
+const skillZip = {
+  name: 'skill-zip',
+  hooks: {
+    'astro:build:done': ({ dir }) => {
+      const skills = fileURLToPath(new URL('../skills/', import.meta.url))
+      const out = path.join(fileURLToPath(dir), 'humanizing-writing.zip')
+      const files = execFileSync('git', ['ls-files', 'humanizing-writing'], { cwd: skills })
+      fs.rmSync(out, { force: true })
+      execFileSync('zip', ['-q', '-X', out, '-@'], { cwd: skills, input: files })
+    },
+  },
+}
+
 export default defineConfig({
   site: 'https://humanize.ashwinsathian.com',
   output: 'static',
@@ -36,7 +53,7 @@ export default defineConfig({
   // Prefetching is src/scripts/prefetch.ts, with the navigation feedback, not Astro's separate script.
   prefetch: false,
   devToolbar: { enabled: false },
-  integrations: [sitemap({ serialize: (item) => ({ ...item, lastmod: new Date().toISOString().slice(0, 10) }) }), headers],
+  integrations: [sitemap({ serialize: (item) => ({ ...item, lastmod: new Date().toISOString().slice(0, 10) }) }), headers, skillZip],
   // The CSP forbids inline scripts and data: fonts, so nothing is inlined as a data: URI.
   vite: { build: { assetsInlineLimit: 0 } },
 })

@@ -3,6 +3,7 @@
 // file covers every page; the sitemap lists them.
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { withoutBlocks } from './html.mjs'
@@ -17,8 +18,17 @@ const exists = (url) => {
 }
 const route = (f) => f.replace(DIST, '').replace(/\.html$/, '').replace(/^\/index$/, '/')
 
-// Six pages: home, tells, examples, research, compare, faq (404 is excluded above).
-test('dist has every page', () => assert.equal(pages.length, 6))
+// Seven pages: home, tells, examples, research, compare, faq, claude-ai (404 is excluded above).
+test('dist has every page', () => assert.equal(pages.length, 7))
+
+// claude.ai rejects a ZIP unless its top level is the skill folder, named as in SKILL.md.
+test('humanizing-writing.zip has the skill folder at its root and every tracked file', () => {
+  const entries = execFileSync('unzip', ['-Z1', path.join(DIST, 'humanizing-writing.zip')], { encoding: 'utf8' }).trim().split('\n')
+  const tracked = execFileSync('git', ['ls-files', 'humanizing-writing'], { cwd: '../skills', encoding: 'utf8' }).trim().split('\n')
+  assert.ok(entries.includes('humanizing-writing/SKILL.md'))
+  assert.deepEqual(entries.filter((e) => !e.startsWith('humanizing-writing/')), [])
+  assert.deepEqual(entries.filter((e) => !e.endsWith('/')).sort(), tracked.sort())
+})
 
 for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8')
@@ -44,9 +54,9 @@ for (const file of pages) {
       assert.ok(/\ssrc="/.test(attrs) && body.trim() === '', `inline script: ${body.slice(0, 60)}`)
     }
   })
-  test(`${name}: no link glued to the word before or after it`, () => {
+  test(`${name}: no link, bold or code glued to the word before it, no link or code to the word after`, () => {
     const body = withoutBlocks(html)
-    const glued = [...body.matchAll(/[A-Za-z0-9)](<a[ >][^>]*>[^<]*)|(<\/a>)[A-Za-z(]/g)].map((m) => m[0].slice(0, 40))
+    const glued = [...body.matchAll(/[A-Za-z0-9).,:;](<(?:a|b|code)[ >][^>]*>[^<]*)|(<\/(?:a|code)>)[A-Za-z(]/g)].map((m) => m[0].slice(0, 40))
     assert.deepEqual(glued, [])
   })
   test(`${name}: links and images`, () => {
