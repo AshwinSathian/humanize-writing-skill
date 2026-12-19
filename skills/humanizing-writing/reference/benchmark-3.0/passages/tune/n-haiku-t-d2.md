@@ -1,0 +1,5 @@
+We moved the desktop app's local cache from JSON files to SQLite in version 3.2 for two reasons: startup speed and data safety. With JSON, the app read every note file at launch. Users with more than 10,000 notes waited 8 to 12 seconds before the app was usable. After the switch, those same users start in under a second, because the app queries the database for what it needs instead of parsing thousands of files.
+
+Data safety was the other reason. A crash during a JSON save could leave a note file half-written, and support tickets showed this corrupting notes about twice a month. SQLite gives us atomic writes: a transaction either commits completely or rolls back, so a crash mid-save leaves the previous good state intact. We no longer have to build and maintain our own temp-file-and-rename logic to get that guarantee.
+
+The tradeoff is that the cache is no longer human-readable. You can't open it in a text editor. To inspect it, use the `sqlite3` command-line tool. Keep this in mind when you propose changes: any format change needs a schema migration rather than a simple file edit, and debugging involves querying the database instead of reading files directly.

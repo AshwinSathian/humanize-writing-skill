@@ -1,0 +1,3 @@
+Our answer is that the current proposal introduces no direct incompatibilities. Programs that use annotations in Python 3.4 will keep working in Python 3.5, with no changes needed.
+
+We do hope type hints will eventually become the only use for annotations. Getting there, though, will take more discussion and a deprecation period after the typing module first ships with Python 3.5. This PEP will stay provisional (see PEP 411) until Python 3.6 is released. The fastest realistic timeline would be silent deprecation of non-type-hint annotations in 3.6, full deprecation in 3.7, and type hints as the only allowed use of annotations in 3.8. Even if type hints catch on overnight, that leaves package authors who rely on annotations plenty of time to find another approach.

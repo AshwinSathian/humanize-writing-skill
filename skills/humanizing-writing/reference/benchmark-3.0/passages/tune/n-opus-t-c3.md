@@ -1,0 +1,5 @@
+I've gotten a lot of letters about this little book, and quite a few reviews have been printed, some of them almost as long as the book itself. Hardly any of it has been negative. A few people said the tone was too flippant, but I don't think it's flippant at all, so that didn't bother me much. Honestly, if that had been the only complaint, I might have started to believe the book was perfect!
+
+But a more serious objection has come up. It hasn't appeared in the press but in letters from readers who clearly meant every word, so I need to address it. If you turn to page 43, you'll see I saw this one coming and was worried about it. Here's the passage people have pushed back on:
+
+"In the majority of instances he [the typical man] does not precisely feel a passion for his business; at best he does not dislike it. He begins his business functions with some reluctance, as late as he can, and he ends them with joy, as early as he can. And his engines, while he is engaged in his business, are seldom at their full 'h.p.'"

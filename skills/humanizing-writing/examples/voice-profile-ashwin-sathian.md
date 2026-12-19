@@ -24,7 +24,11 @@ They are his, so they stay, at about the rate given.
 - 13 Medium posts from 2019 to 2021, mostly Angular and JavaScript
   tutorials (about 15,300 words).
 
-Only writing he produced without AI assistance is counted. Comma counts
+Only writing he produced without AI assistance is counted. The profile was
+built by hand in October 2026. On 19 December 2026,
+`scripts/measure.py --join` over the same notes reproduced every figure
+in the essays column below, so the procedure in `reference/voice.md`
+gives the same numbers. Comma counts
 were unreliable in the source text and are not reported.
 
 ## Numbers
