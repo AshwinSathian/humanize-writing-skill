@@ -1,0 +1,22 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are nearly identical in content and structure; both cover what changed, why, and what to check. The only differences are minor phrasing: B splits the WH-412 sentence and adds 'and we don't'.",
+ "A": {
+  "invented": [
+   "so a customer whose endpoint was down lost every event sent during the outage",
+   "I want to be sure the delay stops growing at 5 minutes and never goes past it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so a customer whose endpoint was down lost every event sent during the outage",
+   "I want to be sure the delay stops growing at 5 minutes and never goes past it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

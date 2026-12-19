@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "A adds an instruction the source doesn't contain ('please check which type of record you are dealing with'), which breaks faithfulness. B stays faithful but keeps more of the slogan-like phrasing: the heading tagline, 'HR is here to help' and 'committed to transparency'.",
+ "A": {
+  "invented": [
+   "so please check which type of record you are dealing with"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

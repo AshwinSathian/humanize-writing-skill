@@ -1,0 +1,10 @@
+{
+ "method": "scripts/measure.py over consecutive prose paragraphs grouped into windows of at least 150 words (windows of 5+ sentences kept), from PEPs 257, 343, 380, 484, 492 and 3156 (python/peps, main, fetched 2026-12-19) and Arnold Bennett, How to Live on 24 Hours a Day (Project Gutenberg 2274).",
+ "windows": 182,
+ "cv_p25": 0.42,
+ "cv_median": 0.54,
+ "cv_p75": 0.67,
+ "le5_p25": 0.0,
+ "le5_median": 0.0,
+ "le5_p75": 0.13
+}

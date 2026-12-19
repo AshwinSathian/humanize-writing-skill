@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and keep every key fact, and neither retains the planted AI-style phrasing. B's bold title and tighter grouping of the fee and timing details make it slightly easier for residents to scan.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

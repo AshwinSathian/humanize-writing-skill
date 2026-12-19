@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A sticks closely to the supplied facts, with only a passing mention of testing checkout. B adds a whole close-out step (verify checkout, then post completion in #staging-status) that the request never asked for.",
+ "A": {
+  "invented": [
+   "before testing staging checkout"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Confirm and close out. Check that staging checkout works again, then post in **#staging-status** that the rotation is done."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

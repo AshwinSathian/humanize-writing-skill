@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "The person asked for a less stilted version to share. A gives one that keeps the argument, while B leaves the text unchanged against the request and adds an attribution the request never mentions.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's from Arnold Bennett's *How to Live on 24 Hours a Day* (1908)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

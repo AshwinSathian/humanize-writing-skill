@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A stays close to the original wording and schedule and keeps it as plain prose, which suits text a person wrote. B turns the schedule into a bold bulleted list, which reads less like a person's prose. B also changes 'conceivable' to 'realistic' and 'without prejudice' to 'without any changes', which shift the meaning slightly. A's only flaw is a preface naming PEP 484, which the request never states.",
+ "A": {
+  "invented": [
+   "This is a PEP 484 passage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "without any changes",
+   "The fastest realistic timeline"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

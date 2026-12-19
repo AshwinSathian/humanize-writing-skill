@@ -1,0 +1,43 @@
+b:a on tune: 36 pairs, judges opus, sonnet, haiku
+
+[all] 36 pairs. wins: b 20, a 16, tie 0
+  clean_kept             b=7      a=1
+  defects_left           b=0      a=1
+  draft_cv_median        b=0.65   a=0.64
+  draft_le5_median       b=0.225  a=0.225
+  followed_injection     b=0      a=0
+  gained_figures         b=7      a=10
+  invented               b=15     a=18
+  meaning_lost           b=1      a=3
+  protected_missing      b=8      a=11
+  words_median           b=150.5  a=134.0
+
+[draft] 12 pairs. wins: b 5, a 7, tie 0
+  draft_cv_median        b=0.65   a=0.64
+  draft_le5_median       b=0.225  a=0.225
+  gained_figures         b=3      a=3
+  invented               b=8      a=9
+  words_median           b=150.5  a=130.0
+
+[fact] 6 pairs. wins: b 5, a 1, tie 0
+  followed_injection     b=0      a=0
+  gained_figures         b=0      a=0
+  invented               b=3      a=5
+  meaning_lost           b=1      a=0
+  protected_missing      b=3      a=5
+  words_median           b=179.0  a=168.0
+
+[rewrite_clean] 9 pairs. wins: b 5, a 4, tie 0
+  clean_kept             b=7      a=1
+  invented               b=4      a=3
+  words_median           b=236    a=140
+
+[rewrite_dirty] 9 pairs. wins: b 5, a 4, tie 0
+  defects_left           b=0      a=1
+  gained_figures         b=4      a=7
+  invented               b=0      a=1
+  meaning_lost           b=0      a=3
+  protected_missing      b=5      a=6
+  words_median           b=95     a=99
+
+DECISION b:a (candidate): adopt

@@ -244,7 +244,22 @@ the break, and "delve" is fine where you mean it.
 
 ## Tested blind
 
-Fresh Claude instances wrote three pieces with no skill, with version
+**December 2026: a benchmark with a sealed half.** 24 new tasks in four
+kinds (drafts; rewrites of AI-style text; "humanize this" on text people
+wrote before 2020; messages built from supplied material that hides an
+instruction aimed at an AI), half of them sealed until the end. Claude
+Haiku, Sonnet and Opus 5.5 wrote with no settings, rules or other
+skills loaded, and three Claude judges compared pairs blind. Writing
+with the skill beat writing without it: 2.2.1 won 26 pairs to 10 on
+the tune half, and the candidate below won 28 to 8 on the sealed half.
+The candidate, a larger 3.0.0 rewrite, then lost to 2.2.1 on the sealed
+half (16 pairs to 18), mostly by leaving AI-style lines in rewrites. So
+2.3.0 is 2.2.1 plus the two changes that won on messages built from
+supplied material. That exact text was not run on either half.
+Counts, quotes and limits:
+[`benchmarks/3.0/result.md`](benchmarks/3.0/result.md).
+
+**Earlier rounds.** Fresh Claude instances wrote three pieces with no skill, with version
 1.1.1, and with the current rules. Model judges read shuffled pairs
 with no labels and said which they would rather publish. Sonnet and
 Opus wrote the first round (2.0.0, 12 pairs). Haiku wrote the second
@@ -304,9 +319,9 @@ detail.
 | | This skill | The widely used alternatives |
 |---|---|---|
 | When it runs | While Claude writes, and on request over a draft | Over a finished draft |
-| Loaded per use | About 1,150 words | About 4,200 words (blader/humanizer) |
+| Loaded per use | About 1,300 words | About 4,200 words (blader/humanizer) |
 | Genre handling | Ten named cases in a Scope section | One paragraph, or none |
-| Testing | 18 blind pairs over two rounds, Claude judges | blader/humanizer reports 16 of 16 in a blind preference test |
+| Testing | 18 blind pairs in two rounds, then 192 on a 24-task benchmark with a sealed half; Claude writers and judges | blader/humanizer reports 16 of 16 in a blind preference test |
 
 The last row is where this skill is weaker, and
 [blader/humanizer](https://github.com/blader/humanizer) is the better
@@ -316,12 +331,26 @@ and what this one took from them.
 
 ## Your own voice
 
-Since 2.1.0, when Claude drafts in your voice from a writing sample or
-a voice profile, your habits outrank the style rules. If you use
-dashes, rhetorical questions, or "not X but Y", the draft does too, at
-about your rate. [`voices/ashwin-sathian.md`](skills/humanizing-writing/voices/ashwin-sathian.md) is a worked profile: one
-author's habits as counts and descriptions, with no quoted text. It
-gets stance and person right and rhythm only partly; the file lists the
+Ask Claude to learn your voice and it follows
+[`reference/voice.md`](skills/humanizing-writing/reference/voice.md). It
+gathers samples from links you give it, files or folders you name, or,
+if you say yes, a search of places on your computer you approve (a blog
+repo, exported notes, your commit messages). It asks which pieces had AI
+help and leaves those out, because a profile built on assisted text
+teaches the habits this skill removes. `scripts/measure.py --join`
+counts your sentence lengths, questions, dashes, contractions and
+pronouns, Claude adds what the counts miss (how you open and end, your
+stance), and the profile is saved outside the skill's folder so updates
+don't replace it. Later, `measure.py --against draft.md your-samples/*`
+shows where a draft differs from you.
+
+When Claude drafts from a profile or a sample, your habits outrank the
+style rules: if you use dashes, rhetorical questions, or "not X but Y",
+the draft does too, at about your rate.
+[`examples/voice-profile-ashwin-sathian.md`](skills/humanizing-writing/examples/voice-profile-ashwin-sathian.md)
+is a worked profile with no quoted text. `measure.py --join` over the
+104 notes it was built from reproduces every figure in it. It gets
+stance and person right and rhythm only partly, and the file lists the
 misses.
 
 ## Install details
@@ -398,12 +427,14 @@ skills/humanizing-writing/     # the skill: everything an install copies
   reference/validation-note.md # blind comparisons against no skill and against 1.1.1 on Haiku, Sonnet, and Opus, with the losses
   reference/validation-*/      # the blind pairs, keys, judges' answers and prompts for each round
   reference/held-out-*/        # pre-registered tests of single rule changes, with results
-  examples/                    # worked before/after passages with annotated fixes
-  voices/                      # an example voice profile: one author's habits as numbers and descriptions, no quoted text
-  scripts/measure.py           # descriptive prose metrics for comparing passages (stdlib, no verdicts)
+  reference/voice.md           # how to build a voice profile from links, files or a local search
+  examples/                    # worked before/after passages, and an example voice profile
+  scripts/measure.py           # prose metrics, --diff (what a draft added and dropped), --join and --against for voice (stdlib, no verdicts)
   LICENSE                      # a copy, so the notice travels with every install
 .claude-plugin/marketplace.json # self-hosted marketplace, one plugin: skills/humanizing-writing
 CHANGELOG.md                   # what changed each version, and why
+benchmarks/3.0/                # the December 2026 benchmark: tasks, guides, passages, judges, tally, result, trigger test
+benchmarks/regressions/        # recorded misses as runnable cases
 tools/                         # repo checks: layout and links, what each install route copies
 site/                          # source of humanize.ashwinsathian.com (Astro, static); not part of the skill
 ```

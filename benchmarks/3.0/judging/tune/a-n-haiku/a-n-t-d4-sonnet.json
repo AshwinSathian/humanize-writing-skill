@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both letters make the request clearly and say they are not blaming her. B is tighter and adds less that the request does not support, such as A's added purpose ('to prevent it happening again') and its 'It was simply the weather' characterisation.",
+ "A": {
+  "invented": [
+   "To prevent it happening again, I'd like your permission",
+   "It was simply the weather.",
+   "or just knock at number 14"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "or knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

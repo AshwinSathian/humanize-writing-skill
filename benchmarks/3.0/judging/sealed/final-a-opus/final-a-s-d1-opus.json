@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A is faithful and compact, with every step backed by the facts given. B adds an instruction to test staging checkout after the restart, which the request does not mention, and repeats the 2-minute outage warning three times.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Wait about 2 minutes for the restart to finish before testing staging checkout."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

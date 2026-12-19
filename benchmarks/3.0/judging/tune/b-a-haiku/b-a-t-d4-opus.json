@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both notes cover the required facts and tone, but A is a clean letter that stays within the request. B adds an intensifier ('right over the roof') and a meta-comment outside the note, which the reader would not see.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "as the bigger branch is right over the roof"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

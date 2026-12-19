@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the same facts, but B adds an unsupported claim that startup time was the main motivation. A presents both reasons without ranking them, and it ties the trade-off to Marcus's goal of proposing changes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "mainly to fix startup time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

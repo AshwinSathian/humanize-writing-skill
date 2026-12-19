@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the request's facts accurately and read clearly for Priya. A adds less unsupported framing: B's \"that's where I'd most expect a mistake\" invents a claim about the author's own expectations, while A's only addition is a brief rationale for not retrying 4xx responses.",
+ "A": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so retrying won't help"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so that's where I'd most expect a mistake"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

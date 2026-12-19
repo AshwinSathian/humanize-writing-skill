@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "The two emails are almost identical and equally clear, but B adds a short note outside the email that Friday would be Christmas Day (19 December is a Saturday), a real ambiguity the sender should settle. A has the address in the opening line, but that is a small gain by comparison.",
+ "A": {
+  "invented": [
+   "so I'd be grateful to have it working before then",
+   "If another time suits the engineer better"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I'd be grateful if it could be fixed before then",
+   "If a daytime visit suits the engineer better"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the request's facts accurately, but B adds two steps the request does not include: confirming checkout works and posting a completion message. A stays within the given facts and is still clear for an on-call reader.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"confirm checkout on staging works again\"",
+   "\"Post in **#staging-status** that the rotation is complete.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

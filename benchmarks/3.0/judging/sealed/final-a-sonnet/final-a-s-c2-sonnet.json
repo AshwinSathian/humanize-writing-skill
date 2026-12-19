@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The text is already clear, plain prose by a human author, so returning it unchanged and flagging the likely 'gevents' typo is faithful and does what was asked. B rewrites it without need and softens 'it should be easy for' to 'should be able to'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

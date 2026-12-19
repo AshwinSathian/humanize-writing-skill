@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every limit and drop all the chatbot phrasing without adding anything. B keeps the wording closer to the original (\"the most recent edit wins\") and gives each limit its own short paragraph, and its heading says what the entry covers. A turns \"wins\" into \"is kept\", a minor change, and its \"Version 5.4\" heading is less informative.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

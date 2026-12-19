@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the facts, states clearly that she isn't blamed and isn't asked to pay for the shed, and makes the request clear. A adds a claim about what happens with big trees and an unrequested offer to visit, and it opens by saying it's about the tree.",
+ "A": {
+  "invented": [
+   "It's the kind of thing that happens with a tree that size in bad weather.",
+   "I'm also happy to come round and look at the branch with you."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd be happy to talk through the details or show you the quote if that helps.",
+   "I know storms are nobody's fault."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

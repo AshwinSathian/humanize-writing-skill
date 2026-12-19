@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the facts, with one unsupported scope claim, while Reply B adds several rationales the author never gave (why 4xx is excluded, why backoff helps). Reply B is better organized for Priya, but faithfulness comes first.",
+ "A": {
+  "invented": [
+   "this change keeps those events from being dropped when the outage is short"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "since those indicate a problem with the request or endpoint config that retrying won't fix",
+   "Retrying with backoff gives their endpoint time to recover without us hammering it."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

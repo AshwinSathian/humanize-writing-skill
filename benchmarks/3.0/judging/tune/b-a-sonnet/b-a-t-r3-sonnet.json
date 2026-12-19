@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every caveat, including 'in most cases' and 'may still need manual review', and groups the limits under one heading for the reader. B drops 'in most cases' and the note that many users reported the bug, and it splits the limits across sections.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

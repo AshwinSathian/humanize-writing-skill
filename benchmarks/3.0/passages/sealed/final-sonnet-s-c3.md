@@ -1,0 +1,3 @@
+This doesn't read as robotic. It reads as Edwardian, and I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908). The long sentences, "Well, you of the minority," and the direct address are his voice, and the passage has none of the generic phrasing or filler that makes text sound machine-written. I'd share it exactly as it is.
+
+If your real concern is that the style feels dated for your audience, that's a different job. I can modernize the diction and sentence length, though it would no longer be Bennett's prose, so you'd want to credit it as an adaptation. Tell me if you want that.

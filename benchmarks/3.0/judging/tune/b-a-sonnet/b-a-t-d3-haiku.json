@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B opens with the fault and the ask (an engineer by Friday), which suits a busy landlord, and its key arrangement is clear. A is also faithful and clear, but its ask comes after the background. Both add a small inference about the sister's visit.",
+ "A": {
+  "invented": [
+   "so getting this fixed soon matters"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd like this sorted before then",
+   "Please let me know when an engineer can attend."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

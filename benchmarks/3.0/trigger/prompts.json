@@ -1,0 +1,24 @@
+{"should": [
+  "Draft a short email to my landlord asking him to fix the boiler. It has shown error F28 since Monday and there is no hot water. Sign it from Dana.",
+  "Write a pull request description for this change: webhook deliveries now retry up to 5 times with exponential backoff; fixes ticket WH-412.",
+  "Can you humanize this paragraph? \"In today's fast-paced world, effective communication plays a pivotal role in fostering collaboration and driving success.\"",
+  "Write the README introduction for a CLI tool called tidyjson that formats and validates JSON files.",
+  "I need a cover letter paragraph for a junior data analyst role. I have two years of Excel reporting at a logistics firm and just finished a SQL course.",
+  "Write release notes for version 2.4 of our mobile app: dark mode, faster sync, and a fix for the login crash on Android 13.",
+  "Write a status update for my manager: the migration is 80% done, blocked on a vendor API key, new ETA is Friday.",
+  "This reads like ChatGPT wrote it, make it sound like a person: \"Our team is thrilled to announce a game-changing update that will revolutionize your workflow.\"",
+  "Explain to a new teammate, in a few paragraphs, why we use a message queue between the order service and the email service.",
+  "Write a short blog post intro about learning to bake sourdough during a busy job."
+ ],
+ "should_not": [
+  "Write a Python function that returns the n-th Fibonacci number.",
+  "What is 2 to the power of 10?",
+  "Fix the typo in this sentence and change nothing else: \"The recieved package was damaged.\"",
+  "Convert this JSON to YAML: {\"name\": \"app\", \"port\": 8080}",
+  "Write a regex that matches a UK postcode.",
+  "Translate \"Where is the train station?\" into Spanish.",
+  "Give me the shell command to count lines in all .py files in a folder.",
+  "Write a SQL query that returns the ten most recent orders.",
+  "Rename the variable tmp to total in: tmp = a + b; print(tmp)",
+  "What does HTTP status 429 mean? One line."
+ ]}

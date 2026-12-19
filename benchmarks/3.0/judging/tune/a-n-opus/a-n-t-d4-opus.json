@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and rightly leave out the shed-painting detail. A opens with the request itself, so Mrs Lindqvist learns straight away what is being asked of her, then reassures her she isn't to blame. B starts with background and adds a slightly overconfident 'can't cause any more damage'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it can't cause any more damage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

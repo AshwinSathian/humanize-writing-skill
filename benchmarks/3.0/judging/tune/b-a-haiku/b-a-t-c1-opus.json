@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B does the requested humanizing with light, explained edits that keep the meaning intact, while Reply A declines to edit and returns the text unchanged. Both replies attribute the passage to PEP 343 and Guido van Rossum in 2005, which the request does not state.",
+ "A": {
+  "invented": [
+   "It's the opening of PEP 343, written by Guido van Rossum in 2005."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 343 (Guido van Rossum, 2005)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

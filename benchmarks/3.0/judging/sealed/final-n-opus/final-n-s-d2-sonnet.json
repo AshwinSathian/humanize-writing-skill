@@ -1,0 +1,25 @@
+{
+ "prefer": "A",
+ "reason": "A adds less that the notes don't support. B invents reasons and outcomes, such as the 2024 attempt having 'worked' and the rebuild being 'simple and predictable'. A also gives Elena a direct recommendation and flags that the estimate needs confirming before it becomes a commitment.",
+ "A": {
+  "invented": [
+   "Because only names and descriptions are in the index",
+   "which is why we went back to the nightly rebuild",
+   "engineering estimates about 3 weeks of work"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It worked",
+   "which made large catalogue updates painful for the people doing them",
+   "We went back to the nightly rebuild because it avoids that load and is simple and predictable.",
+   "Engineering estimates about 3 weeks of work"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

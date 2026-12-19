@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and removes most of the AI-style slogans. B turns 'most requests will be answered within 30 calendar days' into 'we aim to respond', a weaker promise, and keeps the 'Transparency isn't optional' slogan.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "Most requests to see your own file"
+  ],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

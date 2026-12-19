@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays within the notes and gives Elena a clear split between price/stock (live now) and names/descriptions (up to 24 hours stale), with a sensible caution to confirm the bulk-import fix with engineering. Reply A asserts that the 3-week estimate comes from bulk-import handling, which the request does not say.",
+ "A": {
+  "invented": [
+   "Real-time updates would need to be built so that bulk imports don't cause that slowdown, and that is where the 3-week estimate comes from."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

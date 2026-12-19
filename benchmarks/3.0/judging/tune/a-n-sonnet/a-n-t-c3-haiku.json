@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "The passage is human-written with a distinct voice, and A correctly leaves the wording alone, fixing only the line breaks and dashes. B rewrites the text, shifts meanings (adverse to unkind, joy to relief, feared to expected some disapproval), and alters the author's quoted sentence.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "he finishes with relief",
+   "Almost none of the response has been unkind",
+   "I anticipated it and expected some disapproval"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

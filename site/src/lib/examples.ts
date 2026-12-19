@@ -18,7 +18,7 @@ const flat = (s: string) => s.replace(/\s+/g, ' ').trim()
 // the site, so the notes keep them as plain code.
 export function loadExamples(): Example[] {
   return readdirSync(join(REPO_ROOT, 'skills/humanizing-writing/examples'))
-    .filter((f) => f.endsWith('.md'))
+    .filter((f) => f.startsWith('before-after-') && f.endsWith('.md'))
     .sort()
     .map((f) => {
       const file = `skills/humanizing-writing/examples/${f}`

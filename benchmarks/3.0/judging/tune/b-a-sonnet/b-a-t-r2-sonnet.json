@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful, drop the AI-sounding flourishes, and keep every fact. B's bold labels (No permit needed, Permit needed, Fees and timing) let a resident find which work needs a permit and what it costs faster. A is clean but a plain run of paragraphs.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

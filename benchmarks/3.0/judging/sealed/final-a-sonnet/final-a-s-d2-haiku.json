@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A stays within the notes and gives Elena the trade-off clearly. B adds unsupported claims about what the 3-week estimate covers and about the timing of an edit made just after the rebuild starts, and it makes a promise recommendation she didn't ask for.",
+ "A": {
+  "invented": [
+   "it would also need to handle bulk imports without repeating the 2024 slowdown"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "an edit made just after the rebuild starts waits for the following night",
+   "that estimate would also need to cover the bulk-import slowdown",
+   "we would need to fix the import problem first",
+   "which is why we went back to nightly"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

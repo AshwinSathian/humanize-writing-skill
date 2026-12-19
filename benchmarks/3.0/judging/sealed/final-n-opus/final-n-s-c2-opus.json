@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful, but B actually cleans up the text as asked: it fixes 'gevents', breaks up the long either/or sentence, and reads smoothly without changing meaning. A mostly hands back the original unchanged, leaving the reader to apply the small fixes themselves.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

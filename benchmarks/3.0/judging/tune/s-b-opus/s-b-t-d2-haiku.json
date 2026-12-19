@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "The two replies say the same thing faithfully. B's joined sentences ('so users with...', 'and support tickets suggest...') show cause and effect more clearly than A's choppy separate sentences.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

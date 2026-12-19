@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and leave out the irrelevant shed-painting detail. B states \"I don't blame you\" outright, which is what Mrs Lindqvist wants to know, and it is a little tighter. A only implies it with \"not anything you did\".",
+ "A": {
+  "invented": [
+   "That was the weather, not anything you did"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it was the weather"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

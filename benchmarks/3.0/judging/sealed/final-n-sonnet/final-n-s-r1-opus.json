@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact and limit from the source, adds nothing the study doesn't support, and removes the AI-sounding slogans. A adds unsupported advice and a claim about stiff legs, and softens the recommendation framing.",
+ "A": {
+  "invented": [
+   "If you've ever stepped off a long flight with stiff, heavy legs, this study may interest you.",
+   "a pair of compression stockings may be worth packing",
+   "If you have a history of clotting problems, talk to your doctor before you fly.",
+   "so the stockings didn't prevent that"
+  ],
+  "meaning_lost": [
+   "symptomless deep vein thrombosis"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "symptomless deep vein thrombosis"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

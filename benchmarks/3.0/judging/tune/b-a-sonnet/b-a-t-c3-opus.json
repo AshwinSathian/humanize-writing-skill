@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both modernize the prose and keep the quoted sentence verbatim, but B adds a publication date, \"(1910)\", that the request doesn't support and that is likely wrong, since the book appeared in 1908. A stays closer to the source and is tidier to share.",
+ "A": {
+  "invented": [
+   "the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day*"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day* (1910)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

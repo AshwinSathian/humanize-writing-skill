@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both leave out the irrelevant shed-painting detail, say plainly that she isn't blamed and isn't asked to pay for the shed, and state the request, the £180 quote and the phone number. A is tighter and adds less; B adds an introduction purpose and a rationale for the cut that the request doesn't give.",
+ "A": {
+  "invented": [
+   "or knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I wanted to introduce myself properly and ask you something",
+   "so it doesn't cause the same trouble again",
+   "or knock at number 14"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

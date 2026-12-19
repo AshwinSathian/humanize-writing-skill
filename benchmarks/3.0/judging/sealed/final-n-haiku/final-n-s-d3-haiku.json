@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays closer to the supplied facts, while Reply A adds claims about volunteer reliability, what keeps people, and families served that the request does not support. Both are clear, but B reads as more measured.",
+ "A": {
+  "invented": [
+   "\"where I built a schedule that volunteers could rely on\"",
+   "\"which taught me that people stay when they feel prepared and supported from their first shift\"",
+   "\"help me communicate clearly with volunteers and the families you serve\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"so I know how to take someone from their first shift to working independently\"",
+   "\"At Riverside I would bring the same approach: clear schedules, timely contact, and training that lets volunteers do the job well\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

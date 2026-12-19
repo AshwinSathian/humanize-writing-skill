@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are equally faithful: they omit the irrelevant shed-painting detail and cover every fact that matters. A reads more smoothly and warmly. B's clipped sentences, especially the tacked-on 'It was a storm.', sound slightly curt for a neighbour the writer barely knows.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

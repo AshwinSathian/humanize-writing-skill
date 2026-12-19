@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both are equally faithful and share the same two small unsupported additions. A edges ahead because every 'What to check' bullet starts with 'That…', while B's last bullet breaks the pattern and reads less cleanly.",
+ "A": {
+  "invented": [
+   "A client error will likely fail the same way again.",
+   "That `WEBHOOK_MAX_RETRIES` is read and applied in `delivery.py`."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "since a client error will likely fail the same way again",
+   "That `WEBHOOK_MAX_RETRIES` is read and applied in `delivery.py`."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

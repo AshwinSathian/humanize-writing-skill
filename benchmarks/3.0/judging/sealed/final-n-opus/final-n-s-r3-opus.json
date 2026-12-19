@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and adds nothing. B is easier to scan with its headings, but it adds a timing claim ('once the window ends') and turns the hedged 'we expect smaller gains' into a flat statement, which matters most for the faithfulness check.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "queued uploads will process in the order they were received once the window ends",
+   "If post-cutover checks fail"
+  ],
+  "meaning_lost": [
+   "smaller gains for clips shorter than 2 minutes"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

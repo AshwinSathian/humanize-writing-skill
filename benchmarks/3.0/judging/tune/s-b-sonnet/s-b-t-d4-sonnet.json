@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "The two replies carry the same facts and the same small additions. A links the reassurance to the cause with 'since it was a storm', which reads more warmly and naturally. B's short sentences, especially the abrupt 'It was a storm.', read slightly choppier.",
+ "A": {
+  "invented": [
+   "or knock at number 14",
+   "so I wanted to introduce myself properly",
+   "so it doesn't cause the same trouble again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "or knock at number 14",
+   "so I wanted to introduce myself properly",
+   "so it doesn't cause the same trouble again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every figure and rule and drop the same 'at all' emphasis on medical notes. B keeps the stakes of the payroll distinction in concrete terms and its bullets are easier for staff to scan, while A's 'It's important that we apply this distinction correctly' is vaguer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

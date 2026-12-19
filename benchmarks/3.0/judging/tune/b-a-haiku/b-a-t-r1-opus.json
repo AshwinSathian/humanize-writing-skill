@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Reply A is a clean rewrite that keeps every key finding and removes all promotional language, without adding commentary the user didn't request. Reply B makes the same substantive changes but appends an editor's note that quotes the removed phrases and sits outside the newsletter text, where it could be pasted in by mistake.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

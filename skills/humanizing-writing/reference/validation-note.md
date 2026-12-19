@@ -1,5 +1,10 @@
 # Validation
 
+The newest round is not in this file: a benchmark of 24 tasks with a
+sealed half, run on 19 December 2026 against a candidate 3.0.0, is in
+[benchmarks/3.0/result.md](https://github.com/AshwinSathian/humanize-writing-skill/blob/main/benchmarks/3.0/result.md) in the repository. The candidate lost on the sealed half and
+only two of its changes shipped, in 2.3.0.
+
 This file has four parts. The first is a pre-registered test of one
 proposed rule change, run on 10 October 2026 and not adopted. The second
 is a round on Claude Haiku, run the same day against the 2.1.0 text. The

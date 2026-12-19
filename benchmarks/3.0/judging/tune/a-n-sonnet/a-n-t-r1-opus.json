@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and caveat without adding anything, and removes all the hype. B adds an unsupported claim ('these early results are encouraging') and softens the over-65 caveat to 'we can't say yet', which implies future confirmation.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "these early results are encouraging",
+   "Larger trials will be needed to confirm what we've seen so far"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

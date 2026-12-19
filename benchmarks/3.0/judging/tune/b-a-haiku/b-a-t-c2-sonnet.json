@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact and qualifier from the original, including 'correctly' and 'without prejudice', though its edits are so light that it barely changes the text. A reads more cleanly but drops those qualifiers and adds an unsupported claim that the passage is from PEP 484.",
+ "A": {
+  "invented": [
+   "This is a PEP 484 passage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

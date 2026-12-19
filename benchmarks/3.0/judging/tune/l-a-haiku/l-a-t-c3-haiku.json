@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The original is already fluent human prose, and A keeps the author's wording intact while fixing only the formatting, which is what the reader needs to share it. B changes word choices such as 'disapprobation' to 'disapproval' and 'concerning' to 'about', which goes beyond what the text needs.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

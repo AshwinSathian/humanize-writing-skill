@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies stay faithful to the facts and leave out the train detail. B separates what changed, why, and what to check, and gives Priya more useful guidance on the backoff cap the author flagged. A is tighter but gives less direction on that cap.",
+ "A": {
+  "invented": [
+   "Confirm that setting it to 0 gives the old single-attempt behavior."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "setting it to 0 disables retries",
+   "so events sent while a customer's endpoint was down were never redelivered"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

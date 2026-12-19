@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies stay within the supplied facts, but B gives Priya a separate Why section that matches her three questions and a more thorough review checklist, including the cap holding for every retry. A folds the rationale into the intro and is more terse.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

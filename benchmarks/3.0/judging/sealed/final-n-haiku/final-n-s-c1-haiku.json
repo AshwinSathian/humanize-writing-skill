@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays closer to the source's claims, while Reply A overstates the value attribute as 'taking care of' the problem and shifts the no-reason claim into the writer's first person.",
+ "A": {
+  "invented": [
+   "I haven't seen a convincing practical reason for that",
+   "takes care of the main problem"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

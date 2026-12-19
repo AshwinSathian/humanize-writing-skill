@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful in the main steps, but A adds an unsupported step of confirming in #staging-status that checkout is back, and states the post will say checkout will be down for about 2 minutes. B sticks to the supplied facts and stays clear and concise.",
+ "A": {
+  "invented": [
+   "then confirm in #staging-status that checkout is back",
+   "Post in #staging-status that you are rotating the key and that checkout will be down for about 2 minutes."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every fact and caveat and remove all the promotional language, so they are equally faithful. B reads slightly more like a person writing to their own patients, while A is a bit choppier.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

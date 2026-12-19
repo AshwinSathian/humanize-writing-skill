@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both drop all the chatbot-style defects and keep every limit. B is slightly clearer for the reader: it says 'without opening the app' and spells out the previous behavior, and its limits are stated plainly, though 'Thank you' is a small addition. A keeps 'not only when you open the app' more literally, but B's meaning is equivalent.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Thank you."
+  ],
+  "meaning_lost": [
+   "may still need manual review",
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

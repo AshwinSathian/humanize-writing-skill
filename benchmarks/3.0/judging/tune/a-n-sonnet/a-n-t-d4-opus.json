@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and omit the irrelevant shed-painting detail. B states plainly that Tom isn't blaming her and puts the request after brief context, while A's 'the weather, not anything you did' is also clear but A says the large branch hangs over the garden and also 'the branch also hangs over my shed' in a way that slightly muddles which branch fell; B is a little clearer and warmer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I hope you're well."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

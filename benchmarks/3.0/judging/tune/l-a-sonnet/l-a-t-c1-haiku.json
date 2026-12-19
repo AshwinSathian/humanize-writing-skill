@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the author's wording and structure ('powerful ideas', the parenthetical auto_retry()) and only trims a few phrases. A weakens 'powerful' to 'good', adds code formatting the author didn't use, and chops up the sentences more.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

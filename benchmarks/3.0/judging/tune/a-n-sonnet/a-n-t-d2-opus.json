@@ -1,0 +1,25 @@
+{
+ "prefer": "A",
+ "reason": "A stays within the supplied notes and covers every point. B adds unsupported claims (each note as its own file, 'For most people that was fine', 'reads only what it needs', an offer to walk through the schema) that the request does not back.",
+ "A": {
+  "invented": [
+   "that note was left corrupted",
+   "SQLite's writes are atomic, so a crash mid-save leaves the previous version intact"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "we kept each note as its own JSON file",
+   "For most people that was fine.",
+   "With SQLite the app reads only what it needs, when it needs it",
+   "the note could be left half-written and corrupted",
+   "Happy to walk through the schema with you once you're settled in."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both emails cover every fact accurately, but B adds a request for the landlord to confirm when an engineer can attend, which Dana did not ask for. A stays within the request while still putting the fault and the Friday deadline up front for a busy reader.",
+ "A": {
+  "invented": [
+   "getting this fixed soon matters"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd like this sorted before then",
+   "Please let me know when an engineer can attend."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

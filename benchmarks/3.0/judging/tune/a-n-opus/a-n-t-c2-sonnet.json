@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "A opens with editorial commentary that doesn't belong in text meant for sharing, and it drops the 'direct' qualifier on incompatibilities. B keeps the content intact and makes the deprecation schedule easier to scan, though 'realistic' slightly shifts the original 'conceivable'.",
+ "A": {
+  "invented": [
+   "This is a PEP 484 passage, and it's an edit of someone else's text, so I kept the facts and the version schedule intact and only tightened the wording."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

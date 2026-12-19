@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and correctly leave out the coffee machine. B gives the two reasons equal weight and ties the text-editor tradeoff to Marcus's goal of proposing changes, while A adds an unsupported claim that startup time was the main motive.",
+ "A": {
+  "invented": [
+   "mainly to fix startup time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "A crash during a save could leave a note file half-written."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

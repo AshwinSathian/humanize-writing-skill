@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A does what was asked: it lightly smooths the passage while keeping its argument, examples and voice intact. B declines the edit and adds an outside attribution the request doesn't provide, leaving the reader without the revised text they wanted to share.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908)",
+   "it would no longer be Bennett's prose, so you'd want to credit it as an adaptation"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

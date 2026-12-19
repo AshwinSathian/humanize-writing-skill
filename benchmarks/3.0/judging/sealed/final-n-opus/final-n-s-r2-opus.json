@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and hedge, removes all the slogan-style phrasing, and says plainly what it cut. B is also faithful and its headings are helpful, but it narrows 'exposed' to 'legal risk' and keeps a softened version of the closing slogan as a new commitment.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "getting them wrong would put the firm at legal risk"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

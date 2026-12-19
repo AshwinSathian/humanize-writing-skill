@@ -16,7 +16,7 @@ rsync -a --exclude .git --exclude node_modules --exclude dist \
 dest="$tmp/home/.agents/skills/humanizing-writing"
 
 fail=0
-for p in SKILL.md LICENSE reference/claude-tics.md examples voices scripts/measure.py; do
+for p in SKILL.md LICENSE reference/claude-tics.md examples reference/voice.md scripts/measure.py; do
   [ -e "$dest/$p" ] || { echo "missing in install: $p"; fail=1; }
 done
 for p in site tools docs README.md CHANGELOG.md node_modules; do

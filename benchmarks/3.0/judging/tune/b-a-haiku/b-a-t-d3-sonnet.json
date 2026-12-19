@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B adds no unsupported request and leads clearly with the fault, which suits a busy reader. Reply A adds an unrequested demand that the boiler be fixed before the sister arrives, though it does keep the New Year context that B drops.",
+ "A": {
+  "invented": [
+   "I'd like this fixed before she arrives"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays closer to the facts and has no extra commentary, while Reply A adds an urgency claim and a calendar note that the request does not support. Reply B's spare-key sentence does slightly reframe the original condition, but less than A's additions distort the message.",
+ "A": {
+  "invented": [
+   "It's also fairly urgent because my sister is coming to stay at New Year.",
+   "This Friday is 25 December (Christmas Day), so an engineer may be hard to get. You might want to say \"by Thursday 24 December\" or allow a little more time."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "If another time suits the engineer better, you're welcome to use your spare key; just let me know the day before.",
+   "I'd be grateful to have it working before then."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

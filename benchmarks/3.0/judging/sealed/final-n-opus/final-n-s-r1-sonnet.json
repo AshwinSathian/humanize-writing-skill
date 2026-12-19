@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every finding and limitation. A drops the marketing slogans and reads like a careful person wrote it. B keeps the slogans and the 'direction is clear' line, which oversell a preliminary result to magazine readers.",
+ "A": {
+  "invented": [
+   "Anyone who has stepped off a long flight with puffy ankles knows the discomfort."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

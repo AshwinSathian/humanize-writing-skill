@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both notes cover every requested fact and make the ask and the non-blame clear, but B adds a stated purpose and a justification for the reader that the writer did not give. A stays closer to the facts while still being clear and courteous.",
+ "A": {
+  "invented": [
+   "or knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it doesn't cause the same trouble again",
+   "It was a storm.",
+   "I wanted to introduce myself properly"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

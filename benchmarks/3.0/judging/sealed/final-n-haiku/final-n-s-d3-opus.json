@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the supplied facts and makes fewer unsupported claims, though its trailing note about Biscuit is unrequested. Reply B adds several invented claims about induction, food safety outcomes, and community impact.",
+ "A": {
+  "invented": [
+   "When I started, about 1 in 5 shifts had a no-show",
+   "so I could start working with your volunteers around food straight away"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "and I learned that a clear, friendly induction is what makes people come back",
+   "so I can make sure safe food handling is built into every shift",
+   "which I hope would help me welcome volunteers and visitors from across the community and make everyone feel part of the team"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

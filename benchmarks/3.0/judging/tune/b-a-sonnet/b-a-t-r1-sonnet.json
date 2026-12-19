@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both remove all the hype and keep every caveat. B states the limits more plainly for patients (the benefit 'did not reach everyone', 'we can't say whether these results apply') and keeps the findings in short separate paragraphs, while A's 'most participants but not all' is fine but its wording on the over-65 point is slightly more clinical.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

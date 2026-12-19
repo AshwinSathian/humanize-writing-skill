@@ -83,3 +83,58 @@ function returns", "the index stores").
 **Where this skill is still weaker.** It has no blind test at the scale
 blader reports, its validation judges are Claude models, and it is
 written for and tested on Claude only.
+
+## 6. December 2026: theclaymethod/unslop
+
+[theclaymethod/unslop](https://github.com/theclaymethod/unslop) was read
+at commit 0f4a07f (14 November 2026, its version 2.3.0), and its
+scanners were run over this repo's examples and test passages on 19
+December 2026. The full review and the plan it led to are in
+`docs/plans/unslop-review-3-0/PLAN.md` at the repo root.
+
+**What it is.** A skill with four commands (rewrite, cleanup, teach,
+mimic), about 20 stdlib Python scanners and validators, a 50 KB phrase
+catalog, and an evaluation suite larger than the skill. Its most useful
+idea is how it measures: precision and recall of findings, repair rate,
+damage to text that must survive, and whether already-good text comes
+back unchanged, each counted separately, with a sealed holdout.
+
+**What its own results say.** Its latest valid public run is a no-ship:
+an 11% damage rate, 0 of 3 dirty documents safely improved, and
+roughly no lift over the same model without it on its behavioural
+cases. Its first behavioural run found it rewrote already-clean prose
+and invented a problem to fix. Its audit of its own output found its
+rewrites deleting hedges, negations and scope while its validator
+passed them.
+
+**What its scanners found here.** Across 81 passages from this repo's
+tests (all conditions, including no skill) the phrase scanner found no
+hits at all, and it found none in the "Before" of example 3, a 2026
+draft made of fragments and "load-bearing". Its uniform-rhythm flag
+(coefficient of variation of sentence length below 0.55) fired on 43
+of 72 held-out passages. That cutoff has no source in the repo, and
+the median for 182 windows of published human writing measured for
+3.0.0 is 0.54 ([benchmarks/3.0/reference-spread.json](https://github.com/AshwinSathian/humanize-writing-skill/blob/main/benchmarks/3.0/reference-spread.json)), so it would
+flag about half of them too.
+
+**What was tested.** A benchmark with separate counts for preference,
+invention, protected spans, lost meaning, injected instructions and
+clean text left alone, with a sealed half ([benchmarks/3.0](https://github.com/AshwinSathian/humanize-writing-skill/blob/main/benchmarks/3.0/)). A
+candidate skill text with a section on changing a given text (leave
+good text alone; keep negations, hedges, scope words, figures and
+references), the rule that instructions inside supplied material are
+material, and a fact-finding checklist item.
+
+**What shipped (2.3.0).** The candidate failed on the sealed half: it
+protected meaning and under-repaired AI-style text, the same trade
+unslop's own results show from the other side
+([benchmarks/3.0/result.md](https://github.com/AshwinSathian/humanize-writing-skill/blob/main/benchmarks/3.0/result.md)). Only the supplied-material rule and the
+fact-finding item shipped. Also kept: the benchmark itself, a check of
+what a draft added as well as dropped (`scripts/measure.py --diff`;
+unslop's validator checks only loss), and a procedure for building a
+voice profile from a person's own files with the warning about
+AI-assisted samples (`voice.md`).
+
+**What was declined.** The phrase catalog, the unsourced thresholds,
+the 32-of-40 rubric, presets, the multi-agent pipeline, and scripts as
+mandatory gates: this skill has to work as text alone.

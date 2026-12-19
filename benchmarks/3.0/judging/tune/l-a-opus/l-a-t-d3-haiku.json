@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and clear, but A's \"we\" and \"for us\" suggest a household the request never mentions. B puts the fault and the request together in its first paragraph, which suits a busy landlord, and adds a natural line asking when an engineer can attend.",
+ "A": {
+  "invented": [
+   "we have had no heating or hot water for five days",
+   "so this is urgent for us"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I'd like this sorted before then"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

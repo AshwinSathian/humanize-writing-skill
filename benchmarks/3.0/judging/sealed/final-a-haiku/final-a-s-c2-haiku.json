@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "Neither reply adds unsupported claims, and both preserve the request's meaning and structure. Reply A reads a little more naturally and corrects \"gevents\" to \"gevent,\" while Reply B stays closer to the original wording.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

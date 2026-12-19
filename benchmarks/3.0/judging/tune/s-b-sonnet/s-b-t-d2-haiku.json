@@ -1,0 +1,22 @@
+{
+ "prefer": "tie",
+ "reason": "Both replies are faithful, omit the irrelevant coffee machine detail, and cover all the substantive points in nearly identical wording. The differences are only minor phrasing and sentence structure.",
+ "A": {
+  "invented": [
+   "JSON caused two problems before version 3.2.",
+   "SQLite provides atomic writes, so a save either completes fully or leaves the previous data intact."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "JSON caused two problems before version 3.2.",
+   "SQLite's atomic writes fix this: a save either completes fully or leaves the previous data intact."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

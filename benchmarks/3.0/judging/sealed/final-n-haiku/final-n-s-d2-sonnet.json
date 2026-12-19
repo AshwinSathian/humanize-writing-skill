@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are accurate on the core trade-off, but A is shorter and closer to the requested 'few short paragraphs', and it invents fewer rationales than B, which adds claims that the update 'worked', was 'painful' for staff, and was chosen for being 'simple and predictable'.",
+ "A": {
+  "invented": [
+   "which is why we went back to the nightly rebuild",
+   "that is a roadmap item and not something we can promise today"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It worked,",
+   "which made large catalogue updates painful for the people doing them",
+   "because it avoids that load and is simple and predictable"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

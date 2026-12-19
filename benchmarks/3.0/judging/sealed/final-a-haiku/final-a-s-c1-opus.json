@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B does the requested rewrite and keeps the original's claims intact, while A returns the text unchanged and adds an unsupported attribution to PEP 380 and 2009.",
+ "A": {
+  "invented": [
+   "This passage is from PEP 380, the 2009 Python proposal that added `yield from`"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

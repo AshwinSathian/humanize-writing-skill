@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful to the core facts and rightly leave out the shed-painting detail. A introduces Tom up front, which helps a neighbour who barely knows him, and states the request slightly more directly. Each adds a small unrequested offer or reassurance.",
+ "A": {
+  "invented": [
+   "It's the kind of thing that happens with a tree that size in bad weather.",
+   "I'm also happy to come round and look at the branch with you."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I know storms are nobody's fault.",
+   "I'd be happy to talk through the details or show you the quote if that helps.",
+   "please call or text me"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

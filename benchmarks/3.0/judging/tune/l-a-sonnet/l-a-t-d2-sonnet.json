@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays faithful to the notes: the move happened in version 3.2 and the reasoning matches the request. Reply A says 'version 3.2's successor', which contradicts the notes (JSON was used until 3.2) and adds an unsupported claim, and it also adds 'no corruption on crash' as a bar that is only implied.",
+ "A": {
+  "invented": [
+   "we moved the local cache from JSON files to SQLite in version 3.2's successor",
+   "JSON had two problems we couldn't fix cheaply",
+   "Until 3.2 each note was a JSON file"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "we moved the local cache from JSON files to SQLite in version 3.2",
+   "Before 3.2, the app kept each note as a JSON file"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

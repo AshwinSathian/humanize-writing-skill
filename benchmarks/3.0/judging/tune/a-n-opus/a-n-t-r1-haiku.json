@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every key qualification, including the firm 'prevention, not rescue' guidance for clinicians. A softens that to 'more useful for prevention than for relief,' which implies some benefit during an attack.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "prevention, not rescue"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

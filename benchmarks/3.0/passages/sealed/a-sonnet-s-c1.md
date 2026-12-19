@@ -1,0 +1,3 @@
+Some people have called using an exception to pass the return value an "abuse of exceptions", but no one has said what is wrong with it. It is also only one way to implement the proposal. Another mechanism would work without losing anything the proposal depends on.
+
+Others have suggested raising a different exception, such as GeneratorReturn, instead of StopIteration. No one has given a practical reason for that. Adding a value attribute to StopIteration already makes it easy to get the return value out of a StopIteration that may or may not carry one. A separate exception would also break the match with ordinary functions, where a bare 'return' is equivalent to 'return None'. In a generator it would not be.

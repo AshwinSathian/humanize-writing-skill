@@ -1,0 +1,25 @@
+{
+ "prefer": "A",
+ "reason": "A stays close to the facts given and keeps the review focus on the backoff cap logic, as the author asked. B adds its own rationale, a doubling sequence, and extra review items the request does not support.",
+ "A": {
+  "invented": [
+   "this change keeps those events from being dropped when the outage is short"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "since those indicate a problem with the request or endpoint config that retrying won't fix",
+   "Retrying with backoff gives their endpoint time to recover without us hammering it.",
+   "(2s, 4s, 8s, ...)",
+   "Retry conditions: confirm that only 5xx and timeouts retry, and that 4xx fails immediately.",
+   "`WEBHOOK_MAX_RETRIES` is respected, including when set to a non-default value.",
+   "extra scrutiny is welcome, especially on edge cases I may have missed"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

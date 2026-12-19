@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and cover every fact. B is slightly tighter: it leads with the main change and avoids A's awkward 'gets a little different' phrasing and its extra sign-off. A's parallel bullets are also clear, so the margin is small.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

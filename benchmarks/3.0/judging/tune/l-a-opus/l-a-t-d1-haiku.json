@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "A asserts unsupported behavior: that setting WEBHOOK_MAX_RETRIES to 0 restores single-attempt delivery. B's added backoff schedule is explicitly framed as an assumption, the arithmetic is correct, and it points Priya to a real concern: at the default, the cap never triggers.",
+ "A": {
+  "invented": [
+   "Confirm that setting it to 0 gives the old single-attempt behavior.",
+   "dropped the event when it failed"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Assuming the delay doubles on each retry, the default schedule is 2s, 4s, 8s, 16s, 32s.",
+   "The 5-minute cap would only take effect if `WEBHOOK_MAX_RETRIES` is 9 or higher."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

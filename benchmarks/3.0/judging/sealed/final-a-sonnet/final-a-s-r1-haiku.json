@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every caveat (preliminary, 8+ hours, symptomless, the 37 passengers, most participants) and adds no unsupported claims. A adds an unsupported claim that the stockings are 'easy to wear' and also changes the meaning of 'preliminary study' slightly by softening it.",
+ "A": {
+  "invented": [
+   "they are easy to wear",
+   "Long-haul flights carry a risk that comfort features don't address"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0
+ },
+ "B": {
+  "invented": [
+   "A small study"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0
+ }
+}

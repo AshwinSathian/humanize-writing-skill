@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both reply notes are faithful and leave out the irrelevant shed-painting detail. A says plainly that the writer will pay for the tree work and is not blaming her or asking her to pay for the shed. B's \"I'd pay the tree surgeon too\" is clumsy and slightly ambiguous, and it adds a causal claim, \"it was the storm\".",
+ "A": {
+  "invented": [
+   "or knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it was the storm",
+   "or knock at number 14"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

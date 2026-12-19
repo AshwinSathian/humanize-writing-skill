@@ -6,7 +6,7 @@ export type Faq = { q: string; a: string; more?: { href: string; label: string }
 export const faqs: Faq[] = [
   {
     q: 'What is humanizing-writing?',
-    a: "It's a skill for Claude Code that guides how Claude writes prose: docs, READMEs, reports, emails, blog posts, pull request descriptions. It loads whenever Claude is about to write a paragraph or more for a human reader, so the draft comes out without the usual machine habits and there's no separate rewrite step. You can also hand it a finished draft and ask Claude to humanize it. It's free, open source under the MIT licence, and at version 2.2.1 as of November 2026.",
+    a: "It's a skill for Claude Code that guides how Claude writes prose: docs, READMEs, reports, emails, blog posts, pull request descriptions. It loads whenever Claude is about to write a paragraph or more for a human reader, so the draft comes out without the usual machine habits and there's no separate rewrite step. You can also hand it a finished draft and ask Claude to humanize it. It's free, open source under the MIT licence, and at version 2.3.0 as of December 2026.",
   },
   {
     q: 'Does it get text past AI detectors such as GPTZero or Pangram?',
@@ -261,14 +261,14 @@ export type CompareRow = {
   better: string
 }
 
-// As surveyed in reference/oss-skills-review.md section 5, October 2026.
+// As surveyed in reference/oss-skills-review.md sections 5 (October 2026) and 6 (December 2026).
 export const compareRows: CompareRow[] = [
   {
     name: 'humanizing-writing',
     runs: 'While Claude writes, and on request over a draft',
-    mechanism: 'Twelve rules on claims, order, sentence shape, and endings. About 1,200 words loaded per use',
+    mechanism: 'Thirteen rules on claims, order, sentence shape, and endings. About 1,300 words loaded per use',
     scope: 'Ten named cases, from API reference to fiction to your own voice',
-    test: '18 blind pairs against no skill and 1.1.1, plus 36 in three pre-registered tests of single rules. Haiku, Sonnet, and Opus writing; Claude judges. Losses published',
+    test: '18 blind pairs against no skill and 1.1.1, 36 in three pre-registered tests of single rules, and 192 on a 24-task benchmark with a sealed half. Haiku, Sonnet, and Opus writing; Claude judges. Losses published',
     better: '',
   },
   {
@@ -306,5 +306,14 @@ export const compareRows: CompareRow[] = [
     scope: 'Keeps a writer\'s "I think", fragments, and digressions. Caps em dashes at "1-2 max" with no source',
     test: 'Not covered in our survey',
     better: 'The lightest touch on a person\'s own draft. We took "keep a real hedge" from it.',
+  },
+  {
+    name: 'theclaymethod/unslop',
+    href: 'https://github.com/theclaymethod/unslop',
+    runs: 'After the draft exists. Rewrite, cleanup, teach, and mimic commands',
+    mechanism: 'About 20 Python scanners and validators and a 50 KB phrase catalog, with model rewrites checked by the scripts',
+    scope: 'Protects quotations, literal uses, hedges in legal and medical text. English only',
+    test: 'Separate counts for precision, recall, repair, damage, and clean text left alone, with a sealed holdout. Its latest public run is a no-ship by its own rules',
+    better: 'Deterministic scanners you can run in CI or before publishing, and a suggestion mode that changes nothing on its own. Our December 2026 benchmark took its way of counting.',
   },
 ]

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The user asked for a less robotic version to share, and A delivers a faithful modern rewrite while noting the source and offering the original. B declines to do the task and only offers to rewrite later, so it serves the request less well.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

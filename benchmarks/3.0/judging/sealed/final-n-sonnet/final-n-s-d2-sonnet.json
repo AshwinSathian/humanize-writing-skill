@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A sticks to the supplied facts and flags the estimate for confirmation without adding claims. B adds unsupported claims about the 2024 attempt and the reason for the rollback, and suggests a 'near-real-time' promise that the notes do not support.",
+ "A": {
+  "invented": [
+   "That estimate comes from the notes I have, so it is worth confirming with the team before it goes into a commitment",
+   "If the customer needs new or edited products to be searchable within minutes, that is a roadmap item"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It worked, but during bulk imports it slowed the admin panel by roughly 5x, which made large catalogue updates painful for the people doing them.",
+   "We went back to the nightly rebuild because it avoids that load and is simple and predictable.",
+   "that would need to include a way to avoid repeating the 2024 slowdown during bulk imports",
+   "I'd suggest promising \"near-real-time\" rather than \"real-time\" unless engineering confirms otherwise after that work"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

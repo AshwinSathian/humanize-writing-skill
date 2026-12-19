@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A does the requested rewrite, keeping every point (the unjustified 'abuse of exceptions' claim, the interchangeable mechanism, GeneratorReturn, the value attribute, and return vs. return None) in plainer, more natural prose. Reply B declines to change the text and adds an unsupported attribution to PEP 380 and 2009, which the user did not provide.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 380, the 2009 Python proposal that added `yield from`, and a person wrote it."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

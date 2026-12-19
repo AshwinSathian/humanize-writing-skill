@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A delivers the requested cleanup, tightening wordy phrasing while keeping every fact and the timeline intact. B mostly returns the text unchanged, adds a framing note, and makes only a minor edit, so it does little of what was asked.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage (it's from PEP 484)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies explain the trade-off accurately and end with the same useful advice. A invents more substantive claims, especially that the 3-week estimate comes from solving the bulk-import slowdown, and B stays closer to the notes.",
+ "A": {
+  "invented": [
+   "when thousands of products change at once",
+   "and that is where the 3-week estimate comes from",
+   "searchable within minutes"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "The nightly rebuild does all of that work while almost no one is using the system."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

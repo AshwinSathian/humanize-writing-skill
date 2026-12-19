@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies add one or two unsupported details, so faithfulness is roughly even. A opens with the bottom line (price and stock are real-time, names and descriptions are not, and real-time would take about 3 weeks), which suits Elena's decision best. B gets to the same point later and adds an unsupported claim about low usage overnight.",
+ "A": {
+  "invented": [
+   "when thousands of products change at once",
+   "Real-time updates would need to be built so that bulk imports don't cause that slowdown, and that is where the 3-week estimate comes from."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "The nightly rebuild does all of that work while almost no one is using the system.",
+   "a single large import can trigger a huge number of updates at once, and the people doing the editing pay for it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

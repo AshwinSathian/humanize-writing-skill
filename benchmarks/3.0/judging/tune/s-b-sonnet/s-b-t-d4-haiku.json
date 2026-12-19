@@ -1,0 +1,26 @@
+{
+ "prefer": "tie",
+ "reason": "The two notes are nearly identical and both convey the request, the non-blame, the £180 and the phone number. The only differences are minor wording, with B slightly clearer that the £180 is the tree surgeon's quote and A slightly more concise. Both add the same unsupported touches.",
+ "A": {
+  "invented": [
+   "Storms are storms, and the tree has been there longer than either of us.",
+   "before it causes more damage",
+   "We haven't spoken much, so I wanted to write rather than catch you on the doorstep.",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Storms are storms, and the tree has been there longer than either of us.",
+   "before it causes more damage",
+   "We haven't spoken much, so I wanted to write rather than catch you on the doorstep.",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

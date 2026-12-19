@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies remove all the chatbot phrasing and keep the limits, and both drop 'in most cases'. B puts the iOS/Android requirement right beside the feature and keeps the word 'Attachments', while A changes it to 'Files'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

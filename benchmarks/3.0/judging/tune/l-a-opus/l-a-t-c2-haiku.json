@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the original's framing as a response and is closer on 'overnight success' ('almost immediately'). A recasts the opening as 'We start with compatibility' and softens the timing to 'catch on quickly'; both read cleanly.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

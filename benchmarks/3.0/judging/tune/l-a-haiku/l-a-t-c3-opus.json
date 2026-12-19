@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both replies modernize the text faithfully and leave the quotation intact. A slightly edges ahead by offering to modernize the quoted sentence too, which serves the goal of making the text less robotic, though it adds a few more unsupported claims about the text's origin.",
+ "A": {
+  "invented": [
+   "it's Edwardian prose",
+   "it's the opening of Arnold Bennett's preface to How to Live on 24 Hours a Day (1910)",
+   "credit Bennett"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is the preface to Arnold Bennett's How to Live on 24 Hours a Day (1910)",
+   "If you're sharing it, credit Bennett."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

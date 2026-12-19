@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the request's meaning, including the 'fastest conceivable' framing. Reply B changes that to 'fastest realistic schedule,' which asserts a claim the author did not make.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"The fastest realistic schedule\" (the request says \"fastest conceivable,\" which is not a claim of realism)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

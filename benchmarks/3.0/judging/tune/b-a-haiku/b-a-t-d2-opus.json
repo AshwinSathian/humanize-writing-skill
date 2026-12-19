@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the same facts and omit the coffee machine. B adds two claims the request does not support: that users waited before they could do anything, and that a crash leaves the previous version intact. A stays within the request.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "users with over 10,000 notes waited 8 to 12 seconds before they could do anything",
+   "SQLite's writes are atomic, so a crash mid-save leaves the previous version intact"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

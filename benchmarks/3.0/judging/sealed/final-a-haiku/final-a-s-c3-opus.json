@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A does what the user asked by producing a less formal modern-English version that keeps Bennett's argument and wording, and it still notes the source and the Edwardian style. Reply B declines to edit and offers only a later paraphrase, so it leaves the request unfulfilled.",
+ "A": {
+  "invented": [
+   "Arnold Bennett's *How to Live on 24 Hours a Day* (1908)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's Arnold Bennett, from *How to Live on 24 Hours a Day* (1908)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "A says the move happened in '3.2's successor', which contradicts the notes (JSON was used until 3.2) and is an unsupported claim, and it also adds a 'numbers to beat' framing. B stays faithful, though 'in version 3.2' is a slight stretch of 'until 3.2', and it is clear and well-suited to Marcus.",
+ "A": {
+  "invented": [
+   "we moved the local cache from JSON files to SQLite in version 3.2's successor",
+   "Until 3.2 each note was a JSON file",
+   "no corruption on crash"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "we moved the local cache from JSON files to SQLite in version 3.2",
+   "a crash can't leave a damaged note behind"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

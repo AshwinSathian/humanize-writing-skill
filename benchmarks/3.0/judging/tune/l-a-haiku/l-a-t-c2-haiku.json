@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every substantive point and avoid invented content, but Reply A reads more naturally as a person wrote it: it drops the stiff 'Our response is that' opener and the repeated 'This PEP has provisional status' phrasing, and its sentence flow is smoother. Reply B's 'almost immediately' and 'the only use of annotations' phrasing is slightly less faithful to the original's 'overnight success' tone, though neither is a real invention.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

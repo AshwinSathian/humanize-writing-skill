@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B states only the facts in the request and adds no claims. Reply A adds an unsupported claim that the rebuilt website is easier to use, which the reader cannot verify.",
+ "A": {
+  "invented": [
+   "so it should be easier to use"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

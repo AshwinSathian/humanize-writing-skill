@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are accurate and clear, but A adds an unsupported claim that the switch happened in a 3.2 successor and that the JSON problems were too costly to fix. B stays within the request's facts and gives Marcus a clear constraint for proposing changes.",
+ "A": {
+  "invented": [
+   "\"in version 3.2's successor\"",
+   "\"JSON had two problems we couldn't fix cheaply\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

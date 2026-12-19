@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the stated facts, hedges its one assumption (that the delay doubles), and points Priya to a useful check: with the default of 5 retries the 5-minute cap is never reached. A adds an unsupported expectation about setting the retry count to 0 and spends its checks restating the facts.",
+ "A": {
+  "invented": [
+   "Confirm that setting it to 0 gives the old single-attempt behavior.",
+   "because we made one delivery attempt and dropped the event when it failed"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

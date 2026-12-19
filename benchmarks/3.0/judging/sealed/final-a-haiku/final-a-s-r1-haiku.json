@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every key finding and limitation, but Reply A adds an unsupported claim that the stockings are easy to wear and keeps more of the source's rhetorical framing. Reply B is cleaner and more human, though it also adds an unsupported 'simple' and characterizes the study as small.",
+ "A": {
+  "invented": [
+   "and they are easy to wear"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "A small study",
+   "as a simple way to lower clot risk on long flights"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

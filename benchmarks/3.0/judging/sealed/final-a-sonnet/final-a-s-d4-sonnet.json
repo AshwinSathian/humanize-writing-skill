@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A sticks to the supplied facts. B adds the claim that the website 'will look a little different when you visit', which the request does not support. A's phrasing of the 6pm rule is also closer to the source.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it will look a little different when you visit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

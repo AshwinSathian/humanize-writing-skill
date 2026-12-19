@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are nearly identical and both are faithful to the request. B's added \"and we don't\" makes the 4xx behavior explicit, but that is a small gain and does not clearly outweigh A's slightly tighter wording.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

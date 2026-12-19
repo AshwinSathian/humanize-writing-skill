@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the notes and presents startup time and corruption as two equal reasons, and it addresses Marcus directly. A claims the move was 'mainly' for startup time, which the notes never rank.",
+ "A": {
+  "invented": [
+   "We moved the local cache from JSON files to SQLite in version 3.2, mainly to fix startup time.",
+   "SQLite also fixed a reliability problem."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "A crash during a save could leave a note file half-written."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

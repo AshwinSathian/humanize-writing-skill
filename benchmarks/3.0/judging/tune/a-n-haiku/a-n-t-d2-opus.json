@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the request's facts and adds only one explanatory elaboration about atomic writes. Reply B adds unsupported claims, including that the old setup was 'fine for most people,' a lazy-loading behavior, and an offer to walk through the schema.",
+ "A": {
+  "invented": [
+   "SQLite's writes are atomic, so a crash mid-save leaves the previous version intact."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "For most people that was fine.",
+   "With SQLite the app reads only what it needs, when it needs it,",
+   "SQLite transactions make each write atomic: a save either finishes completely or doesn't happen at all, so a crash no longer leaves notes broken.",
+   "Happy to walk through the schema with you once you're settled in."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies cover the request's facts, but A adds a closing step to confirm in #staging-status that checkout is back, which the request does not mention. B stays within the supplied facts and is equally clear for on-call engineers.",
+ "A": {
+  "invented": [
+   "confirm in #staging-status that checkout is back"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

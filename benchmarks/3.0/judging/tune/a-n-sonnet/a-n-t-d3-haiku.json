@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A opens with the problem and the ask (an engineer by Friday), which suits a busy landlord, and it stays close to the facts given. B adds a specific date (25 December, Christmas Day) and a promise that the request does not support, and it puts the ask in the second paragraph.",
+ "A": {
+  "invented": [
+   "so I'd like this sorted before then",
+   "Please let me know when an engineer can attend."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "by this Friday, 25 December",
+   "I'll make sure the flat is accessible",
+   "Urgent:",
+   "we have had no heating or hot water"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

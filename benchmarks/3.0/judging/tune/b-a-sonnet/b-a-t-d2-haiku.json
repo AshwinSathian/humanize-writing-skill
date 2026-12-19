@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A presents startup time and data safety as two equal problems, as the notes do. B says the move was \"mainly\" for startup time, a claim about the team's motivation that the notes don't make. Both are clear and leave out the coffee machine.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "mainly to fix startup time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

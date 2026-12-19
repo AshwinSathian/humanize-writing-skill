@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage is already human-written and specific, so A correctly leaves it intact and explains why. B quietly weakens the author's wording (\"many powerful ideas\" becomes \"several ideas\") and rewrites sentences that needed no change.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

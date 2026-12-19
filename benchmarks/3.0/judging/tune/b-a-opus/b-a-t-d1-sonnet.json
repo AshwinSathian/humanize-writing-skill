@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "A wrongly says the author wants scrutiny of the backoff cap because they wrote it on the train, and it adds a claim about short outages that the request doesn't support. B keeps the facts separate and gives Priya clearer Why and What-to-check sections, though its second check item goes beyond what was asked.",
+ "A": {
+  "invented": [
+   "this change keeps those events from being dropped when the outage is short",
+   "I wrote most of this on the train home, so that is the part I would most like a second pair of eyes on."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "That the retry conditions match what you'd expect: 5xx and timeouts retry, 4xx does not."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

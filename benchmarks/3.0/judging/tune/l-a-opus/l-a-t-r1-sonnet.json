@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B keeps 'an average of 3.1 fewer migraine days', which A drops, and it states that the drug helped most participants but not all. It also explains 'rescue' in plain terms patients can follow.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "most participants, not all"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

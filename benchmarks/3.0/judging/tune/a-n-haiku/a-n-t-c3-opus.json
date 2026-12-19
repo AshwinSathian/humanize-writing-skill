@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B rewrites the surrounding prose more naturally and stays within the request, while A adds an unsupported identification of the author, book, and date that the user never provided. Both leave the quoted sentence unchanged, so the comparison turns on A's added claims.",
+ "A": {
+  "invented": [
+   "it's the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day* (1910)",
+   "If you share it, credit Bennett."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

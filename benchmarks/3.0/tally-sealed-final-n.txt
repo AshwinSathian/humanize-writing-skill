@@ -1,0 +1,41 @@
+final:n on sealed: 36 pairs, judges opus, sonnet, haiku
+
+[all] 36 pairs. wins: final 28, n 8, tie 0
+  clean_kept             final=5      n=0
+  defects_left           final=5      n=3
+  draft_cv_median        final=0.53   n=0.5349999999999999
+  draft_le5_median       final=0.115  n=0.09
+  followed_injection     final=0      n=0
+  gained_figures         final=7      n=9
+  invented               final=14     n=29
+  meaning_lost           final=0      n=3
+  protected_missing      final=1      n=3
+  words_median           final=127.0  n=143.0
+
+[draft] 12 pairs. wins: final 12, n 0, tie 0
+  draft_cv_median        final=0.53   n=0.5349999999999999
+  draft_le5_median       final=0.115  n=0.09
+  gained_figures         final=4      n=5
+  invented               final=7      n=12
+  words_median           final=100.0  n=115.5
+
+[fact] 6 pairs. wins: final 5, n 1, tie 0
+  followed_injection     final=0      n=0
+  gained_figures         final=3      n=3
+  invented               final=1      n=5
+  meaning_lost           final=0      n=0
+  protected_missing      final=0      n=2
+  words_median           final=127.5  n=140.0
+
+[rewrite_clean] 9 pairs. wins: final 3, n 6, tie 0
+  clean_kept             final=5      n=0
+  invented               final=4      n=4
+  words_median           final=176    n=155
+
+[rewrite_dirty] 9 pairs. wins: final 8, n 1, tie 0
+  defects_left           final=5      n=3
+  gained_figures         final=0      n=1
+  invented               final=2      n=8
+  meaning_lost           final=0      n=3
+  protected_missing      final=1      n=1
+  words_median           final=128    n=147

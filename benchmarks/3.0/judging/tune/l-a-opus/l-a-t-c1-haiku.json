@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful light edits with nothing invented. A swaps \"powerful\" for the vaguer \"good\", while B keeps the original wording more closely and still reads naturally.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

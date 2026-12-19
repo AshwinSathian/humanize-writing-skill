@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "B covers every fact and the requested focus on the backoff cap without adding much. A adds its own analysis: a doubling sequence, a claim that the cap never applies at the default, and a '6 total attempts' interpretation. The request supports none of these, and stating them in a PR description could mislead Priya.",
+ "A": {
+  "invented": [
+   "Assuming the delay doubles each time, the default of 5 retries never reaches the 5-minute cap (2s, 4s, 8s, 16s, 32s). The cap only applies when `WEBHOOK_MAX_RETRIES` is set higher.",
+   "\"5 retries\" should mean 6 total attempts.",
+   "4xx responses do not, since they usually mean the request itself is wrong and resending it won't help.",
+   "for example, connection errors that aren't timeouts"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so retrying won't help, and we don't.",
+   "Every delivery attempt during their downtime failed once and was never retried."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

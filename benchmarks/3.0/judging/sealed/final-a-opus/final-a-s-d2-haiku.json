@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A gives Elena the trade-off and leaves the decision to her, adding little beyond the notes. B makes unsupported claims about edits during the rebuild and about fixing imports first, and recommends what to promise, which the request did not ask for.",
+ "A": {
+  "invented": [
+   "it would also need to handle bulk imports without repeating the 2024 slowdown"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "an edit made just after the rebuild starts waits for the following night",
+   "that estimate would also need to cover the bulk-import slowdown",
+   "we would need to fix the import problem first",
+   "For the customer decision, I'd promise that prices and stock are always live, and that name and description changes appear in search within 24 hours."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

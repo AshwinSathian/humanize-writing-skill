@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A states only facts from the request and makes the ask clear up front, which suits a busy reader. Reply B adds the date 25 December, which the request does not give, and promises to make the flat accessible, which Dana never said.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"by this Friday, 25 December\"",
+   "\"I'll make sure the flat is accessible\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

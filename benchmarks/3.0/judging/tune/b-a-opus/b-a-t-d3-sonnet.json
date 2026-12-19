@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "A adds things the request does not support: it limits spare-key access to early visits and states a deadline tied to the sister's arrival. B keeps to the stated facts and leads with the fault and the request. B only drops the sister's visit, which was given without a stated purpose.",
+ "A": {
+  "invented": [
+   "If the engineer needs to come earlier, you can use your spare key",
+   "so I'd like this fixed before she arrives"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I know to expect them",
+   "we have had no hot water or heating"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies carry the same facts and the same review checklist, with only small wording differences. Neither adds anything the request does not support, and both leave out the train detail, which is correct.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies remove all the hype and keep every caveat, with nothing invented. B also keeps the instruction to clinicians on positioning the drug for prevention, which suits referring clinicians among the readers. A states the same point but drops the clinician framing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

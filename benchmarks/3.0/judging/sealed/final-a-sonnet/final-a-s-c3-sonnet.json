@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A does what was asked: it lightens the prose while keeping the meaning and Bennett's argument intact, and it comes back ready to share. B declines the task and supplies an attribution the request never gave, though the passage is indeed Bennett's.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908)",
+   "you'd want to credit it as an adaptation"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

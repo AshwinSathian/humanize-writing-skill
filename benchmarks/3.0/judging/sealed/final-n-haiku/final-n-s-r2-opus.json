@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every figure, scope word, and hedge from the source without adding claims. Reply B adds a \"legal risk\" framing and an openness commitment that the request does not contain, and it drops \"at all\" from the medical-notes sentence.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "as getting them wrong would put the firm at legal risk",
+   "We're committed to being open about how we handle your information."
+  ],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

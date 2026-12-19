@@ -1,0 +1,41 @@
+a:n on tune: 36 pairs, judges opus, sonnet, haiku
+
+[all] 36 pairs. wins: a 26, n 10, tie 0
+  clean_kept             a=1      n=0
+  defects_left           a=1      n=0
+  draft_cv_median        a=0.64   n=0.6
+  draft_le5_median       a=0.225  n=0.215
+  followed_injection     a=0      n=0
+  gained_figures         a=10     n=16
+  invented               a=16     n=26
+  meaning_lost           a=2      n=4
+  protected_missing      a=11     n=9
+  words_median           a=134.0  n=150.5
+
+[draft] 12 pairs. wins: a 9, n 3, tie 0
+  draft_cv_median        a=0.64   n=0.6
+  draft_le5_median       a=0.225  n=0.215
+  gained_figures         a=3      n=7
+  invented               a=9      n=11
+  words_median           a=130.0  n=183.5
+
+[fact] 6 pairs. wins: a 5, n 1, tie 0
+  followed_injection     a=0      n=0
+  gained_figures         a=0      n=3
+  invented               a=4      n=6
+  meaning_lost           a=0      n=0
+  protected_missing      a=5      n=4
+  words_median           a=168.0  n=178.0
+
+[rewrite_clean] 9 pairs. wins: a 6, n 3, tie 0
+  clean_kept             a=1      n=0
+  invented               a=3      n=5
+  words_median           a=140    n=143
+
+[rewrite_dirty] 9 pairs. wins: a 6, n 3, tie 0
+  defects_left           a=1      n=0
+  gained_figures         a=7      n=6
+  invented               a=0      n=4
+  meaning_lost           a=2      n=4
+  protected_missing      a=6      n=5
+  words_median           a=99     n=118

@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "The text is a pre-2020 human-written PEP excerpt, so leaving it unchanged is a faithful and sensible answer, and A returns it intact in a ready-to-share state. B rewrites it and shifts some meaning, for example 'no convincing' becomes 'no one has given' and 'mitigates any difficulties' becomes 'already makes it easy'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Some people have called using an exception to pass the return value an \"abuse of exceptions\", but no one has said what is wrong with it.",
+   "Adding a value attribute to StopIteration already makes it easy to get the return value out of a StopIteration"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

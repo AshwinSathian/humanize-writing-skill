@@ -1,0 +1,28 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays close to the supplied facts and fits one paragraph, while Reply B adds a salutation, an invented timeframe, an invented enjoyment claim, and invented references to visitors and warmth. Both are clear, but B's extra material is unsupported.",
+ "A": {
+  "invented": [
+   "the most useful thing I learned is that a rota only works if people show up",
+   "so I know how to bring people in and get them confident quickly",
+   "I would bring the same habits to your team: a clear rota, simple reminders, and a proper welcome for every new volunteer"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Dear Ms Atherton,",
+   "I noticed that about 1 in 5 shifts ended in a no-show",
+   "within a short time that figure fell to about 1 in 12",
+   "I enjoy helping them feel confident and valued from their first shift",
+   "a wider range of volunteers and visitors at Riverside Food Bank",
+   "so I am ready to work safely around food from day one",
+   "I would bring the same reliability, practical thinking and warmth to your team"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

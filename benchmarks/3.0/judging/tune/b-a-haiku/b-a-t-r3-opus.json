@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every qualifier from the request, including \"works in most cases.\" Reply B drops that hedge, so it presents conflict resolution as more reliable than the request says, which is a faithfulness failure for a user-facing changelog.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

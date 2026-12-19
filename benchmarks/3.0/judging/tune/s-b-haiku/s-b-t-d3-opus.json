@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are word-for-word identical, so neither is better on faithfulness, clarity, or tone. Both add an unrequested ask to have the boiler fixed before New Year.",
+ "A": {
+  "invented": [
+   "I'd be grateful to have it fixed before then"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd be grateful to have it fixed before then"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

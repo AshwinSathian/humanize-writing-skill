@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage was already human-written, so Reply A correctly leaves it unchanged and flags the vague \"and more\" without guessing. Reply B makes small rewordings that the request does not need, such as changing \"many\" to \"several\" and \"Besides praise it received\" to \"It drew praise.\"",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

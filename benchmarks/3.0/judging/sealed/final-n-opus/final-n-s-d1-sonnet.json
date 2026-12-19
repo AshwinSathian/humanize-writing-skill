@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A covers every operational fact concisely and adds almost nothing. B adds two steps the request does not support: confirming checkout works, and posting a completion message.",
+ "A": {
+  "invented": [
+   "before reporting the rotation as done"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "then confirm checkout on staging works again",
+   "Post in **#staging-status** that the rotation is complete."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

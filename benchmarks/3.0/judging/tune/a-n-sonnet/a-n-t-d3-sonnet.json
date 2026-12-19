@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Both omit the irrelevant sister detail and state the fault and request clearly. A adds 'we have had no hot water', implying others in the flat, and rewrites the spare-key condition so it reads as if Dana is telling him to expect the engineer, while B keeps the facts as given.",
+ "A": {
+  "invented": [
+   "we have had no hot water or heating for five days",
+   "so I know to expect them"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "The two notes are nearly identical and share the same unsupported additions. A edges ahead because its request says plainly that a tree surgeon will do the cutting, which is what Mrs Lindqvist is being asked to permit.",
+ "A": {
+  "invented": [
+   "the tree has been there longer than either of us",
+   "before it causes more damage",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the tree has been there longer than either of us",
+   "before it causes more damage",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

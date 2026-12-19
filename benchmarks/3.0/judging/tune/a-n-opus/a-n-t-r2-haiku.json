@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and remove the AI-style flourishes. B is better for residents because it keeps 'still' and 'remain', which show what has not changed, and its headings separate exempt work, permitted work, fees and scope. A's explanation of the council's reasoning is accurate but adds little for someone planning work.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

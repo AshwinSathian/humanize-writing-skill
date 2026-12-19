@@ -1,0 +1,3 @@
+We're sharing early results from a 12-week trial of velopant-XR (protocol MC-2291). Participants who took the drug had about 3.1 fewer migraine days per month than those on placebo. Not every patient benefited. Of the 148 people enrolled, 61% met the trial's primary goal. Most side effects were mild, with nausea the most common.
+
+The drug did not make attacks less severe once they had started, so it looks more useful for prevention than for relief during an attack. Patients over 65 were not included in the trial, so we don't yet know how it works for them. This is a preliminary study, and larger trials will be needed before we can say more.

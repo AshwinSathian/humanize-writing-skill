@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are word-for-word identical, so they serve the reader equally. Both add an unrequested request that the repair be fixed before the sister arrives.",
+ "A": {
+  "invented": [
+   "I'd like this fixed before she arrives."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd like this fixed before she arrives."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

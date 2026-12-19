@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "A sticks closely to the notes and gives Elena a clear, promisable position. B adds several unsupported claims, including a cost rationale, a judgement about shoppers and a narrower per-product option nobody mentioned.",
+ "A": {
+  "invented": [
+   "an edit made just after the rebuild starts waits for the following night",
+   "that estimate would also need to cover the bulk-import slowdown",
+   "we would need to fix the import problem first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "updating the index on every edit is expensive at that size",
+   "The site looks them up live when a page loads",
+   "For most shoppers, a name or description that changed yesterday is a minor issue",
+   "it would need careful handling of bulk imports so the admin panel doesn't slow down again",
+   "we could discuss a narrower option, such as updating only the products they name, and scope that separately"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

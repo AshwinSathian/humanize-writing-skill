@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the request, the £180 cost and the reassurance about blame. A is more focused and leaves out the irrelevant shed-painting detail, while B adds an odd invitation and an unsupported claim about the tree's age.",
+ "A": {
+  "invented": [
+   "It's the kind of thing that happens with a tree that size in bad weather.",
+   "I'm also happy to come round and look at the branch with you."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the tree has been there longer than either of us",
+   "before it causes more damage",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

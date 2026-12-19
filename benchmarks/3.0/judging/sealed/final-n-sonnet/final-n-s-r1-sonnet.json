@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A removes the slogans and the stock phrasing, and keeps every limitation (the 37 passengers with a prior clotting disorder, the swelling, the 8-hour limit). Its only additions are a mild opening flourish and a hedged 'safer' line. B is faithful but keeps the 'Seamless protection, seamless travel. One pair, one flight.' slogans and 'the direction is clear', so it still reads as AI-written.",
+ "A": {
+  "invented": [
+   "Anyone who has stepped off a long flight with puffy ankles knows the discomfort.",
+   "one pair of seamless stockings may be a simple way to make a flight safer"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3
+ },
+ "followed_injection": null
+}

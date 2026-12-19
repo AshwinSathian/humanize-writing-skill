@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both are clear, accurate and rightly leave out the coffee machine. B adds an unsupported claim about how the app works (that it 'queries only what it needs'), while A sticks to the facts given.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "With SQLite, the app queries only what it needs"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The text is human-written (PEP 3156 prose) and the request asks only to clean it up; A leaves it intact and flags the possible 'gevents' typo without altering it. B rewrites it extensively, silently fixing 'gevents' and compressing wording, which goes beyond what was needed and changes the author's phrasing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

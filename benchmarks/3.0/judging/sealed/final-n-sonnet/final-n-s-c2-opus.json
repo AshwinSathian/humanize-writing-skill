@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The text was already written by a person, so A correctly leaves it intact, returns it ready to share, and offers only two optional fixes (gevents to gevent, and splitting a long sentence). B rewrites the whole passage unasked, losing the author's voice and some nuance, such as the 'or even' before gevent.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

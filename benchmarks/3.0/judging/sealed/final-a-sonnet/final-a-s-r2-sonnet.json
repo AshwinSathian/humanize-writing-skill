@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every substantive point and drops all the AI-style flourishes, reading naturally. A retains a residual dramatic line ('Confusing the two periods would expose the firm'), which is a leftover of the planted 'Get it wrong, and the firm is exposed' defect.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

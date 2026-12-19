@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the supplied facts. Reply B adds an unsupported verification step ('confirm staging checkout works again') that the request never mentions. Both are otherwise clear and well-ordered for on-call engineers.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "then confirm staging checkout works again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}
