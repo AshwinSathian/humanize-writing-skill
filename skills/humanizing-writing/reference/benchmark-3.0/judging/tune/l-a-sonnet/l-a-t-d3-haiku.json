@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies state the problem and the Friday request clearly, but A adds an unsupported 'we' and calls the sister's visit a reason for urgency. B adds only a mild wish to have it sorted before New Year and a request for a reply, so it stays closer to the facts.",
+ "A": {
+  "invented": [
+   "we have had no heating or hot water for five days",
+   "so this is urgent for us"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I'd like this sorted before then",
+   "Please let me know when an engineer can attend."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

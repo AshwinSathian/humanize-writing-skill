@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and rightly leave out the irrelevant shed-painting detail. B is tighter and puts the reassurance next to the request, while A adds an unsupported claim about the cause and some padding.",
+ "A": {
+  "invented": [
+   "It was simply the weather.",
+   "To prevent it happening again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

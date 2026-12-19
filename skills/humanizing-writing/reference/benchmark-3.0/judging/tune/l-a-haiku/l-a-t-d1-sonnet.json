@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B has a clearer Why section and avoids the unsupported claim that retries help only for short outages, which Reply A adds. Its own \"any failure on their side\" is a loose inference, but it is much less of a stretch.",
+ "A": {
+  "invented": [
+   "\"this change keeps those events from being dropped when the outage is short\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"any failure on their side meant the event was dropped\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

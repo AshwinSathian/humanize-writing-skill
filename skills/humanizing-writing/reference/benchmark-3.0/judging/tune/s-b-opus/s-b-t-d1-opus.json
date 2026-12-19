@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "The two replies are nearly identical and share the same small embellishments. B's added 'and we don't' only restates the previous sentence, so A reads slightly tighter for Priya.",
+ "A": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so sending it again wouldn't help.",
+   "lost every event sent during the outage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so sending it again wouldn't help, and we don't.",
+   "lost every event sent during the outage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

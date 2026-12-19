@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the stated facts and gives Priya a clear why, what changed, and what to check, including the retry conditions. A adds an unsupported claim that the change protects events when the outage is short.",
+ "A": {
+  "invented": [
+   "this change keeps those events from being dropped when the outage is short"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

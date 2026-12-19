@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A stays close to the original wording and meaning, with only light smoothing. B restructures heavily and adds a claim not in the source (that nothing at the call site reveals the retry), and it drops the 'many powerful ideas' framing and 'and more'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "and nothing at the call site tells you that",
+   "People liked that."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

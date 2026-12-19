@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B makes light edits and returns text ready to share. A prepends a commentary line that names the passage as PEP 484, which the request never says, and it rewrites more of the original wording than the task needs.",
+ "A": {
+  "invented": [
+   "This is a PEP 484 passage, and it's an edit of someone else's text, so I kept the facts and the version schedule intact and only tightened the wording."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

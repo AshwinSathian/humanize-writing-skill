@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and add nothing unsupported. B reads more naturally for sharing: it keeps the author's playful exclamation and has the conversational 'If you look at page 43,' while A drops the exclamation and keeps a slightly stiffer cadence.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

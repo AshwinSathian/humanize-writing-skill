@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B leads with the specific request, which is what the reader most needs to know, and says plainly that it isn't blaming her before mentioning the shed. Reply A is also clear and polite, but it puts the damage first and its 'knock any time' is a slightly more open-ended invitation than the request supports.",
+ "A": {
+  "invented": [
+   "\"or knock any time\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"or knock at number 14\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the request: it keeps the \"in most cases\" qualifier and adds nothing unsupported. Reply B invents a \"rare cases\" frequency claim and a thank-you about \"detailed\" reports, and it drops \"in most cases\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "only on iOS 17 or later and Android 13 or later",
+   "may still need manual review"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "In rare cases where a device was offline for more than 72 hours, you may need to review the edit manually.",
+   "Thanks for the detailed reports."
+  ],
+  "meaning_lost": [
+   "in most cases",
+   "only on iOS 17 or later and Android 13 or later",
+   "may still need manual review"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

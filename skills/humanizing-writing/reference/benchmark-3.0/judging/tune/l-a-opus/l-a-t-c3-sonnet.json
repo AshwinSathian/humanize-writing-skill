@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and add nothing unsupported. A keeps the author's playful exclamation after 'flawless', which carries his self-mocking tone, while B flattens it to a plain statement.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

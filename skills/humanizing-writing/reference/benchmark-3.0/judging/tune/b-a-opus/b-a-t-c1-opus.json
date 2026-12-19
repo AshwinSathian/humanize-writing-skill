@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "The text is already human-written, and A says so and returns it intact, flagging only one optional fix. B's edits change the author's meaning (\"many powerful ideas\" becomes \"several ideas\") and it misquotes the source (\"Raymond's rant\" for \"Raymond Chen's rant\"), while adding more unsupported claims.",
+ "A": {
+  "invented": [
+   "It's the opening of PEP 343, written by Guido van Rossum in 2005."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 343 (Guido van Rossum, 2005)",
+   "Put them back if this is going into a reStructuredText PEP, where that's the convention.",
+   "cite PEP 343 as the source, since the wording is still largely Guido's."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

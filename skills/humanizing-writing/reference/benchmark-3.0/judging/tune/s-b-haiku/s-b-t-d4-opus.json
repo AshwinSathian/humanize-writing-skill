@@ -1,0 +1,26 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are word-for-word identical, so neither serves the reader better. Both add a few small details the request does not state.",
+ "A": {
+  "invented": [
+   "\"I'd arrange it and pay for it myself\"",
+   "\"That was the weather and nobody's fault\"",
+   "\"or would like to talk it over first\"",
+   "\"or knock on my door\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"I'd arrange it and pay for it myself\"",
+   "\"That was the weather and nobody's fault\"",
+   "\"or would like to talk it over first\"",
+   "\"or knock on my door\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

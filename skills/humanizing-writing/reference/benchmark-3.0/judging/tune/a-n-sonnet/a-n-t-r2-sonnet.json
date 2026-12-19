@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and remove the AI-sounding flourishes. A says 'The council can relax the rules for other internal work because this requirement stays strict', which is a slightly altered rationale, while B keeps the safeguard idea and has clearer headings and a bulleted fee list. B is slightly clearer for residents.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

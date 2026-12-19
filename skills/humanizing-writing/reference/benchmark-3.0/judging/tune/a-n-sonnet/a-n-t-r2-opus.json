@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and remove the AI-style flourishes. B states the scope up front, so residents see early that the rules only cover the borough, and it presents the fee with the 'stays at £95' continuity of the original. A lightly drifts by framing the changes as 'when you need a permit' and uses headings that fragment a short notice.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

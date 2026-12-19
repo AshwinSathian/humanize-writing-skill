@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B gives the fault, the request and the access arrangements accurately and leaves out the irrelevant sister detail. A invents a motive (wanting it fixed before the sister arrives) and reframes the spare-key option as being for an 'earlier' visit.",
+ "A": {
+  "invented": [
+   "My sister is visiting at New Year, so I'd like this fixed before she arrives.",
+   "If the engineer needs to come earlier, you can use your spare key"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

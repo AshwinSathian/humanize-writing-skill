@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful rewrites, but B overstates Raymond Chen's point by turning \"inscrutable\" into \"impossible to read\" and adds a few voice flourishes the request doesn't support. A keeps the original claims intact and reads cleanly.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"makes code impossible to read\" (the source says \"inscrutable\", which is a weaker claim)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

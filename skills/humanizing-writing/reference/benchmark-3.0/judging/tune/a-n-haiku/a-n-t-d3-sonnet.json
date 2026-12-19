@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and cover every fact the reader needs, but A is more concise and its subject line states the request up front, which suits a busy landlord. A's added phrase \"so I know to expect them\" is a mild rationale rather than an unsupported claim.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and drop the same two qualifiers, but A is more compact and its labeled sections make the conflict, attachment, and requirement limits easier to scan. B's title covers only background sync, and it places the LG-1187 note mid-paragraph.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases",
+   "only on iOS 17 or later and Android 13 or later"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases",
+   "only on iOS 17 or later and Android 13 or later"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

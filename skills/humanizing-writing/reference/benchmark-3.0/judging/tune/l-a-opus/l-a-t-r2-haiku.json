@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every fact accurately. B removes all the AI-style phrasing, while A keeps the rhetorical-question pattern ('Not sure…? Assume that it is.') and adds a policy-rationale paragraph that residents don't need.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

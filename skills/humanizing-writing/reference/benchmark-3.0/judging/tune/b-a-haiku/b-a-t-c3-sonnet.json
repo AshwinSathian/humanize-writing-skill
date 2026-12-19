@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B does what the user asked by smoothing the wording while keeping every point and the quoted sentence intact, so it is ready to share. A declines to edit, returns the original text unchanged, and attributes it to a specific author and book that the request never mentions.",
+ "A": {
+  "invented": [
+   "it looks like Arnold Bennett's note in *How to Live on 24 Hours a Day*"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

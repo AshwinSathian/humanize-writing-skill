@@ -100,6 +100,29 @@ def site_refs():
     need(r.returncode == 0, f"site/tools/measure-site.py cannot import measure: {r.stderr.strip()[-200:]}")
 
 
+def examples():
+    """A rewrite in examples/ adds no figure or name its notes do not account for."""
+    sys.path.insert(0, str(SK / "scripts"))
+    from measure import diff
+    for f in sorted((SK / "examples").glob("before-after-*.md")):
+        text = f.read_text()
+        parts = re.search(r"## Before[^\n]*\n(.*?)\n## After[^\n]*\n(.*?)\n## (.*)", text, re.S)
+        need(parts, f"{f.name}: no Before / After / notes sections")
+        if not parts:
+            continue
+        before, after, notes = parts.groups()
+        gained = diff(before, after)["gained"]
+        for item in gained["figures"] + gained["names"]:
+            need(item in notes, f"{f.name}: the rewrite adds {item!r}, and the notes do not mention it")
+
+
+def selftests():
+    for cmd in (["scripts/measure.py", "--selftest"], ["reference/benchmark-3.0/tally.py", "--selftest"],
+                ["reference/regressions/check.py"]):
+        r = subprocess.run([sys.executable, "-I", *cmd], cwd=SK, capture_output=True, text=True)
+        need(r.returncode == 0, f"{' '.join(cmd)} failed: {(r.stderr or r.stdout).strip()[-300:]}")
+
+
 TIERS = ("Measured, third party", "Vendor documentation", "Community report", "Editor consensus")
 PLACEHOLDER = re.compile(r"^\s*(n/a|tbd|todo|unknown|-|)\s*$", re.I)
 
@@ -133,6 +156,8 @@ else:
     skill_refs()
     readme_links()
     site_refs()
+    examples()
+    selftests()
     ok = "skill ok"
 
 if problems:

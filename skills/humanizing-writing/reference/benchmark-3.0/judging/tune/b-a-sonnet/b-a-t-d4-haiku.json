@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A covers every needed fact, makes clear Tom isn't blaming her, and states the ask plainly. B adds the shed-painting remark, an irrelevant detail that also reads oddly as an invitation to see it, and invents a tree-age claim.",
+ "A": {
+  "invented": [
+   "It's the kind of thing that happens with a tree that size in bad weather.",
+   "I'm also happy to come round and look at the branch with you."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the tree has been there longer than either of us",
+   "I wanted to write rather than catch you on the doorstep",
+   "if you'd ever like to see how it looks",
+   "before it causes more damage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

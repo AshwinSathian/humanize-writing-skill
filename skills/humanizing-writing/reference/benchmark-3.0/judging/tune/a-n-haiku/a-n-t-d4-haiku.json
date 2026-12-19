@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both notes make the same request and clearly say the writer isn't blaming her, but A is shorter and more direct for a neighbour the writer barely knows. Both add an unrequested offer, A's to come round and look at the branch and B's to show the quote, so neither is fully faithful.",
+ "A": {
+  "invented": [
+   "I'm also happy to come round and look at the branch with you.",
+   "It's the kind of thing that happens with a tree that size in bad weather."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd be happy to talk through the details or show you the quote if that helps.",
+   "I know storms are nobody's fault."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B includes every fact Dana gave, including the sister's New Year visit, which gives the landlord a reason to act promptly. A leaves that fact out, and both replies are otherwise equally clear and accurate.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the supplied facts and keeps the explanation short, while A adds unsupported claims about data loss and what the team decided. B has one slip, 'version 3.2's successor', which is a slightly muddled reading of when the switch happened, but it is minor next to A's additions.",
+ "A": {
+  "invented": [
+   "each case meant a user losing data",
+   "That alone would have justified the move.",
+   "we judged it well worth it for the speed and safety gains",
+   "With SQLite, we no longer have to load everything up front"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "we moved the local cache from JSON files to SQLite in version 3.2's successor because JSON had two problems we couldn't fix cheaply",
+   "these are the numbers to beat: sub-second startup at 10,000+ notes and no corruption on crash"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and clean, but A keeps that the affected package authors are those who use annotations and keeps the sense of an ordered response to an objection. B drops both.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

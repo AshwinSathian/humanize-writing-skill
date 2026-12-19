@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A delivers the cleaned text with no added material. Reply B adds an unrequested preface that identifies the passage as PEP 484, which the request never states, and that preface is the only thing separating the two rewrites.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is a PEP 484 passage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

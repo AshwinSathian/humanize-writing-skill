@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "The user asked to humanize text that was already human-written (pre-2020). A leaves it unchanged and explains why, which is faithful to the request. B makes unneeded edits, and adds a claim about the double spaces and an unsupported attribution detail framing.",
+ "A": {
+  "invented": [
+   "It's the opening of PEP 343, written by Guido van Rossum in 2005."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 343 (Guido van Rossum, 2005)",
+   "since the wording is still largely Guido's",
+   "\"powerful\" adds praise without saying anything"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

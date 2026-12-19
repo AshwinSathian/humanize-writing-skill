@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B follows the reader's three questions (why, what changed, what to check) with clear headings and gives two concrete review points. Reply A is also accurate but reads less cleanly and includes the train-ride remark, which is not useful to a reviewer.",
+ "A": {
+  "invented": [
+   "so a customer whose endpoint was down lost every event sent during the outage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Every delivery attempt during their downtime failed once and was never retried."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

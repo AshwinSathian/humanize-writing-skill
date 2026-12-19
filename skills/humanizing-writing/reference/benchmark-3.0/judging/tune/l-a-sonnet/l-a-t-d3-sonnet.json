@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A gives the fault, the five days without hot water or heating, and the Friday request, and it leaves out the sister's visit, which doesn't help a busy landlord. B adds a stated motive, 'so I'd like it sorted before then', that the request never gives, and it pads the email with a detail he doesn't need.",
+ "A": {
+  "invented": [
+   "so I know to expect them"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I'd like it sorted before then",
+   "If the engineer needs to come when I'm out"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

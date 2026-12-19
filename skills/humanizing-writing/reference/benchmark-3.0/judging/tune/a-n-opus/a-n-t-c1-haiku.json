@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A stays close to the original, keeping its meaning and technical precision while smoothing the prose. B adds a claim the source doesn't make (that nothing at the call site reveals the retry behavior).",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "and nothing at the call site tells you that"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

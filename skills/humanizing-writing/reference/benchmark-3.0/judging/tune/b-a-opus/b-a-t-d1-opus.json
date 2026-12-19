@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A covers every fact and keeps the review request to what the author asked for, the backoff cap. B adds a second review item about the 5xx/4xx split that the author never requested.",
+ "A": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so sending it again wouldn't help, and we don't.",
+   "a customer whose endpoint was down lost every event sent during the outage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Every delivery attempt during their downtime failed once and was never retried.",
+   "A 4xx means the request itself was rejected, so retrying won't help, and we don't.",
+   "Whether the split between retryable and non-retryable responses (5xx and timeouts vs. 4xx) matches what you'd expect."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A states every supplied fact plainly and leaves out the irrelevant train remark. B ties the train remark to delivery.py as the likely place for a mistake, which is a causal claim the request never makes.",
+ "A": {
+  "invented": [
+   "A 4xx means the request itself was rejected, so retrying won't help"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so that's where I'd most expect a mistake"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and limit and adds nothing, while B adds 'rare cases' and a thank-you line the request doesn't support, and drops the 'works in most cases' caveat. Both remove the chatbot phrasing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "In rare cases where a device was offline for more than 72 hours",
+   "Thanks for the detailed reports.",
+   "which many of you reported"
+  ],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

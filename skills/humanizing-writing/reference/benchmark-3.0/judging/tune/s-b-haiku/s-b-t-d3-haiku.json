@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies carry the same facts with nearly identical wording, and neither adds an unsupported claim. Reply A merges the no-heating and reset sentences, while Reply B keeps them separate, which is only a marginal difference in clarity.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

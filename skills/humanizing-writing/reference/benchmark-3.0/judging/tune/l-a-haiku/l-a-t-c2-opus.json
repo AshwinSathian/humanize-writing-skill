@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and add nothing the request does not support. B reads slightly more naturally: \"stay provisional\" is plainer than \"have provisional status,\" and moving the \"even if\" clause to the end of the last sentence sounds more like a person wrote it.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

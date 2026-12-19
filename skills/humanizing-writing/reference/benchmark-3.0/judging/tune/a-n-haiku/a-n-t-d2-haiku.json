@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies cover the same reasons and tradeoff accurately, but Reply A adds claims about the team's codebase and process (temp-file-and-rename logic, schema migrations) that the request does not support. Reply B stays within the notes and is shorter, which suits a reader who wants the reasoning before proposing changes.",
+ "A": {
+  "invented": [
+   "We no longer have to build and maintain our own temp-file-and-rename logic to get that guarantee.",
+   "any format change needs a schema migration rather than a simple file edit",
+   "the app queries the database for what it needs instead of parsing thousands of files"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

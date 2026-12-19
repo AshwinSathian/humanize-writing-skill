@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A is a clean, faithful rewrite the reader can share as is. B opens with a meta note naming PEP 484, which the request never mentions and which would have to be cut before sharing, and it also drops the qualifier 'direct' from 'incompatibilities'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is a PEP 484 passage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

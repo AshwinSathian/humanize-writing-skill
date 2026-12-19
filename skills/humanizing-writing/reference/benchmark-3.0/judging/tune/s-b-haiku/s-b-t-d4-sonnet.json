@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "The two replies carry the same facts and the same asks, but B puts the no-blame and no-payment statements in their own sentences, which makes them easier for Mrs Lindqvist to pick out. Both add the same unsupported purpose clause, so neither is more faithful.",
+ "A": {
+  "invented": [
+   "so it doesn't cause the same trouble again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it doesn't cause the same trouble again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

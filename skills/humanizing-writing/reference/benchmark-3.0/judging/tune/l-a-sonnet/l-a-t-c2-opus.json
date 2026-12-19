@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful, tighter versions of the original. A keeps the original's structure and 'will have provisional status', while B's 'will stay provisional' slightly implies the PEP is already provisional, and its reordered last sentence drifts a little further from the source.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

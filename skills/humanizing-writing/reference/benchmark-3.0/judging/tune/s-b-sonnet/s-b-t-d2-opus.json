@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are word-for-word identical, so they are equally faithful and equally clear. Both leave out the coffee machine detail, which is irrelevant here.",
+ "A": {
+  "invented": [
+   "If you're thinking of proposing a change to the storage layer, startup time at 10,000+ notes and crash safety during saves are the two things it would need to hold up on."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "If you're thinking of proposing a change to the storage layer, startup time at 10,000+ notes and crash safety during saves are the two things it would need to hold up on."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

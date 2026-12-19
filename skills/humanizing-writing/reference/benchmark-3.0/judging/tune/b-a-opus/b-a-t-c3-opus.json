@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep the content and leave the quotation intact. B's rewrite reads more naturally, keeps Bennett's wry exclamation, separates the quote clearly, and explains why the quote was left unchanged. A spends part of its answer suggesting the text be shared unchanged instead of doing what was asked.",
+ "A": {
+  "invented": [
+   "the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day*",
+   "credit Bennett"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it's the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day* (1910)",
+   "credit Bennett"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

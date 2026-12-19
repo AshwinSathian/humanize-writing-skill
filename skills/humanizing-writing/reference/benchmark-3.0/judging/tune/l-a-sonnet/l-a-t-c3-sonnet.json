@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the original's meaning, keeping 'disapprobation' as 'disapproval' and the 'scarcely any' hedge, and renders the page reference naturally. B changes 'correspondence' to 'mail' and 'adverse' to 'negative', and drops the 'persuaded' nuance slightly; both are close, but A is more faithful.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

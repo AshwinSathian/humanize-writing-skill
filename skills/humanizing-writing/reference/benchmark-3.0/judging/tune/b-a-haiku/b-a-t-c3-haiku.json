@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the wording exactly as written but removes the hard line breaks and converts the double hyphens to em dashes, giving the user a cleaned-up text they can share. Reply B returns the text with its formatting unchanged, so it does less to put the text in shape.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

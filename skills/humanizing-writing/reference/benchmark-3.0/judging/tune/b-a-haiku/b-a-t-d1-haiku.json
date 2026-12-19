@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and well organized, but B gives Priya more concrete review checks, such as confirming the 2-second first delay and the 5-minute ceiling. A adds unsupported rationale and an assumed file location.",
+ "A": {
+  "invented": [
+   "\"since a client error will likely fail the same way again\"",
+   "\"That `WEBHOOK_MAX_RETRIES` is read and applied in `delivery.py`.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"Confirm that setting it to 0 gives the old single-attempt behavior.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

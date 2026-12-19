@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Reply A builds its review guidance on an assumed doubling schedule and an unstated 6-attempts reading, and overstates the outage as losing every event. Reply B stays within the supplied facts and still points the reviewer to the backoff cap and the retry split.",
+ "A": {
+  "invented": [
+   "\"every event we sent during that window was lost\"",
+   "\"Assuming the delay doubles each time, the default of 5 retries never reaches the 5-minute cap (2s, 4s, 8s, 16s, 32s)\"",
+   "\"\\\"5 retries\\\" should mean 6 total attempts\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"Every delivery attempt during their downtime failed once and was never retried.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

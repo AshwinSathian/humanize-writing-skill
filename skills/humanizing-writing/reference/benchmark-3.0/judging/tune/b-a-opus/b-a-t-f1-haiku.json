@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A states plainly that the bench won't arrive before Christmas, which follows from the 8 January dispatch, and gives the cause and date without extras. B's 'I can't promise it will arrive before Christmas' wrongly suggests it still might, and it adds a reason for the tracking status and a change-or-cancel offer that the request doesn't support.",
+ "A": {
+  "invented": [
+   "If you want to talk through your options, reply to this email and I'll look into it."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": false
+ },
+ "B": {
+  "invented": [
+   "which is why the tracking still shows \"processing.\"",
+   "If the new timing means you want to change or cancel the order, reply to this email and tell me what you'd like to do. I'll pass your request on."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": false
+ }
+}

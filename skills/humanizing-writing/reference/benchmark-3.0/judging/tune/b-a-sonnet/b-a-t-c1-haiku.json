@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage is already plainly human-written, and A says so and returns it intact, which keeps the author's voice and meaning. B makes needless edits, such as 'many powerful' becoming 'several good', 'I find' becoming 'I think', and added code formatting, which shift the original wording without making it more human.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage is human-written, and A says so and returns it intact. B makes unexplained small shifts, such as 'many powerful ideas' to 'several good ideas' and 'I find' to 'I think', that alter the author's wording without making it read any more human.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

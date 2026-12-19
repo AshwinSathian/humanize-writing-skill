@@ -1,0 +1,24 @@
+{
+ "prefer": "tie",
+ "reason": "The two replies are nearly identical in content and tone, differing only in small wording choices such as 'I'd like your permission' versus 'I'd like to ask your permission' and 'I'll pay that myself' versus 'I'll cover that cost myself'. Both clearly state the request, the cost, and that the writer isn't asking for shed money, so neither serves the reader better.",
+ "A": {
+  "invented": [
+   "before it causes more damage",
+   "Storms are storms, and the tree has been there longer than either of us.",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "before it causes more damage",
+   "Storms are storms, and the tree has been there longer than either of us.",
+   "if you'd ever like to see how it looks"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

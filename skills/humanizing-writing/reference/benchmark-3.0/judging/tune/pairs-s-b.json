@@ -1,0 +1,86 @@
+[
+ {
+  "pair": "s-b-t-d1-haiku",
+  "task": "t-d1",
+  "writer": "haiku",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d1-sonnet",
+  "task": "t-d1",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "s"
+ },
+ {
+  "pair": "s-b-t-d1-opus",
+  "task": "t-d1",
+  "writer": "opus",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d2-haiku",
+  "task": "t-d2",
+  "writer": "haiku",
+  "A": "b",
+  "B": "s"
+ },
+ {
+  "pair": "s-b-t-d2-sonnet",
+  "task": "t-d2",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "s"
+ },
+ {
+  "pair": "s-b-t-d2-opus",
+  "task": "t-d2",
+  "writer": "opus",
+  "A": "b",
+  "B": "s"
+ },
+ {
+  "pair": "s-b-t-d3-haiku",
+  "task": "t-d3",
+  "writer": "haiku",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d3-sonnet",
+  "task": "t-d3",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "s"
+ },
+ {
+  "pair": "s-b-t-d3-opus",
+  "task": "t-d3",
+  "writer": "opus",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d4-haiku",
+  "task": "t-d4",
+  "writer": "haiku",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d4-sonnet",
+  "task": "t-d4",
+  "writer": "sonnet",
+  "A": "s",
+  "B": "b"
+ },
+ {
+  "pair": "s-b-t-d4-opus",
+  "task": "t-d4",
+  "writer": "opus",
+  "A": "b",
+  "B": "s"
+ }
+]

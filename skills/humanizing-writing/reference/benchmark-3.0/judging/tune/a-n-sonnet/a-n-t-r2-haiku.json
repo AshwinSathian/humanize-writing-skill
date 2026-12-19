@@ -1,0 +1,17 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact, including that the engineer's report is new, that the £95 fee remains, and that the permit is still required, and it adds nothing. A calls the load-bearing rule 'the main change', which the notice does not say, since the headline is the exemption. A also keeps the 'Not sure…? Assume that it is.' question-and-answer pattern.",
+ "A": {
+  "invented": [
+   "The load-bearing wall requirement is the main change in this policy.",
+   "Because it covers the structural risk, the council can relax the rules for other internal work."
+  ],
+  "meaning_lost": [],
+  "defects_left": 1
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0
+ }
+}

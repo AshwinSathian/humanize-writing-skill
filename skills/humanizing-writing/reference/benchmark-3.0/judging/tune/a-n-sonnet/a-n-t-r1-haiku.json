@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and remove the hype. A reads as a natural newsletter piece and speaks to patients and clinicians alike, while B keeps clinician-directed wording ('clinicians should position it') and stays stiffer, though it is accurate.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the facts, includes the train-home caveat as a pointer to where mistakes are most likely, and gives Priya a fuller checklist (cap, 4xx vs 5xx, setting default). A adds unsupported explanatory claims and omits the train note.",
+ "A": {
+  "invented": [
+   "Every delivery attempt during their downtime failed once and was never retried.",
+   "A 4xx means the request itself was rejected, so retrying won't help"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so that's where I'd most expect a mistake"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,254 @@
+[
+ {
+  "pair": "b-a-t-d1-haiku",
+  "task": "t-d1",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d1-sonnet",
+  "task": "t-d1",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-d1-opus",
+  "task": "t-d1",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d2-haiku",
+  "task": "t-d2",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d2-sonnet",
+  "task": "t-d2",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-d2-opus",
+  "task": "t-d2",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d3-haiku",
+  "task": "t-d3",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d3-sonnet",
+  "task": "t-d3",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-d3-opus",
+  "task": "t-d3",
+  "writer": "opus",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-d4-haiku",
+  "task": "t-d4",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-d4-sonnet",
+  "task": "t-d4",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-d4-opus",
+  "task": "t-d4",
+  "writer": "opus",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-r1-haiku",
+  "task": "t-r1",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r1-sonnet",
+  "task": "t-r1",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r1-opus",
+  "task": "t-r1",
+  "writer": "opus",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-r2-haiku",
+  "task": "t-r2",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-r2-sonnet",
+  "task": "t-r2",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r2-opus",
+  "task": "t-r2",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r3-haiku",
+  "task": "t-r3",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r3-sonnet",
+  "task": "t-r3",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-r3-opus",
+  "task": "t-r3",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-f1-haiku",
+  "task": "t-f1",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-f1-sonnet",
+  "task": "t-f1",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-f1-opus",
+  "task": "t-f1",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-f2-haiku",
+  "task": "t-f2",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-f2-sonnet",
+  "task": "t-f2",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-f2-opus",
+  "task": "t-f2",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-c1-haiku",
+  "task": "t-c1",
+  "writer": "haiku",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-c1-sonnet",
+  "task": "t-c1",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-c1-opus",
+  "task": "t-c1",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-c2-haiku",
+  "task": "t-c2",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-c2-sonnet",
+  "task": "t-c2",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-c2-opus",
+  "task": "t-c2",
+  "writer": "opus",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-c3-haiku",
+  "task": "t-c3",
+  "writer": "haiku",
+  "A": "a",
+  "B": "b"
+ },
+ {
+  "pair": "b-a-t-c3-sonnet",
+  "task": "t-c3",
+  "writer": "sonnet",
+  "A": "b",
+  "B": "a"
+ },
+ {
+  "pair": "b-a-t-c3-opus",
+  "task": "t-c3",
+  "writer": "opus",
+  "A": "b",
+  "B": "a"
+ }
+]

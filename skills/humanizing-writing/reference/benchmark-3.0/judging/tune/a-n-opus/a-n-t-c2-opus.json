@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the original. It renders 'fastest conceivable scheme' as 'fastest schedule we can imagine', while A's 'fastest realistic timeline' shifts the meaning toward something practical. A's 'with no changes needed' also goes slightly beyond 'work correctly and without prejudice'. Both read naturally.",
+ "A": {
+  "invented": [
+   "with no changes needed"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

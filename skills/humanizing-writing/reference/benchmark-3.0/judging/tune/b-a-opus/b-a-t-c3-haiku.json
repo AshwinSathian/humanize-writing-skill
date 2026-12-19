@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies rightly keep the human-written wording, but A fixes the hard line breaks and plain-text dashes, so the text is actually ready to share. B returns it untouched, broken lines and all.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

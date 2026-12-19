@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every stated finding and caveat without adding claims, while Reply B adds evaluative language ('encouraging', 'a promising step for patients') and a timing claim ('recently') the request does not support. B reads more warmly, but faithfulness comes first.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We recently finished a preliminary 12-week trial",
+   "the early results are encouraging",
+   "Still, it's a promising step for patients who live with frequent migraines."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "The two replies are nearly identical and equally faithful. B splits the outage and the resets into separate sentences, so the reset attempts and their failure read more clearly than A's run-on coordination.",
+ "A": {
+  "invented": [
+   "If an engineer can only come at another time, you're welcome to use your spare key"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "If an engineer can only come at another time, you're welcome to use your spare key"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

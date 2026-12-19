@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are clear and cover the request's facts, but A wrongly places the switch in a 'version 3.2's successor' and adds an unsupported claim that the JSON problems couldn't be fixed cheaply. B's main flaw is the overstated 'a crash can't leave a damaged note behind,' which is less serious than A's factual error.",
+ "A": {
+  "invented": [
+   "in version 3.2's successor",
+   "two problems we couldn't fix cheaply"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "a crash can't leave a damaged note behind"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "A is faithful and reads more naturally; it rightly renders \"conceivable\" as \"we can imagine\" and breaks the text into clear paragraphs. B changes \"conceivable\" to \"realistic\", which shifts the meaning, and opens with the stiff \"Our response is this.\"",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

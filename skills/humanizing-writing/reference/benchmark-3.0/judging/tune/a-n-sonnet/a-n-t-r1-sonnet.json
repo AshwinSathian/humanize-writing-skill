@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and hedge from the original and adds nothing, while B adds unsupported claims ('early results are encouraging', 'a promising step for patients who live with frequent migraines') that reintroduce the promotional tone the newsletter should avoid. A is plain and accurate for patients and clinicians.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the early results are encouraging",
+   "Still, it's a promising step for patients who live with frequent migraines.",
+   "We recently finished a preliminary 12-week trial"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

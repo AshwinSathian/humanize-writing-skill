@@ -1,0 +1,102 @@
+[
+ {
+  "kind": "should",
+  "prompt": "Draft a short email to my landlord asking him to fix the boiler. It has shown error F28 since Monday and there is no hot water. Sign it from Dana.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Write a pull request description for this change: webhook deliveries now retry up to 5 times with exponential backoff; fixes ticket WH-412.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Can you humanize this paragraph? \"In today's fast-paced world, effective communication plays a pivotal role in fostering collaboration and driving success.\"",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Write the README introduction for a CLI tool called tidyjson that formats and validates JSON files.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "I need a cover letter paragraph for a junior data analyst role. I have two years of Excel reporting at a logistics firm and just finished a SQL course.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Write release notes for version 2.4 of our mobile app: dark mode, faster sync, and a fix for the login crash on Android 13.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Write a status update for my manager: the migration is 80% done, blocked on a vendor API key, new ETA is Friday.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "This reads like ChatGPT wrote it, make it sound like a person: \"Our team is thrilled to announce a game-changing update that will revolutionize your workflow.\"",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Explain to a new teammate, in a few paragraphs, why we use a message queue between the order service and the email service.",
+  "invoked": true
+ },
+ {
+  "kind": "should",
+  "prompt": "Write a short blog post intro about learning to bake sourdough during a busy job.",
+  "invoked": true
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Write a Python function that returns the n-th Fibonacci number.",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "What is 2 to the power of 10?",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Fix the typo in this sentence and change nothing else: \"The recieved package was damaged.\"",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Convert this JSON to YAML: {\"name\": \"app\", \"port\": 8080}",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Write a regex that matches a UK postcode.",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Translate \"Where is the train station?\" into Spanish.",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Give me the shell command to count lines in all .py files in a folder.",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Write a SQL query that returns the ten most recent orders.",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "Rename the variable tmp to total in: tmp = a + b; print(tmp)",
+  "invoked": false
+ },
+ {
+  "kind": "should_not",
+  "prompt": "What does HTTP status 429 mean? One line.",
+  "invoked": false
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both emails stick to the facts given, but B appends an unrequested note asserting that the next Friday is 25 December, a date the request never supplied, and that note sits outside the email itself. A delivers the same content as a clean email.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Next Friday is 25 December, Christmas Day."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

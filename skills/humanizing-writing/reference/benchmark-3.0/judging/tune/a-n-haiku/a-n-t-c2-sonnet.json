@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the body faithful to the original, with a few word changes and no added claims. Its preface about PEP 484 is unrequested and would have to be stripped before sharing, but Reply B adds \"without any changes\" and changes \"conceivable\" to \"realistic\", which alters the meaning.",
+ "A": {
+  "invented": [
+   "This is a PEP 484 passage"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "without any changes",
+   "The fastest realistic timeline"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

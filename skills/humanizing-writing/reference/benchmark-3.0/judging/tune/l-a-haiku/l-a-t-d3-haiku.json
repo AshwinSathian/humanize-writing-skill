@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both emails are faithful and cover every fact, but A is shorter and puts the fault and the Friday deadline in the subject line, which suits a busy reader. B adds a request for a reply that the user did not ask for.",
+ "A": {
+  "invented": [
+   "this is urgent for us"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please let me know when an engineer can attend.",
+   "I'd like this sorted before then"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

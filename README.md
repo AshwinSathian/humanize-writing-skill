@@ -316,12 +316,26 @@ and what this one took from them.
 
 ## Your own voice
 
-Since 2.1.0, when Claude drafts in your voice from a writing sample or
-a voice profile, your habits outrank the style rules. If you use
-dashes, rhetorical questions, or "not X but Y", the draft does too, at
-about your rate. [`voices/ashwin-sathian.md`](skills/humanizing-writing/voices/ashwin-sathian.md) is a worked profile: one
-author's habits as counts and descriptions, with no quoted text. It
-gets stance and person right and rhythm only partly; the file lists the
+Ask Claude to learn your voice and it follows
+[`reference/voice.md`](skills/humanizing-writing/reference/voice.md). It
+gathers samples from links you give it, files or folders you name, or,
+if you say yes, a search of places on your computer you approve (a blog
+repo, exported notes, your commit messages). It asks which pieces had AI
+help and leaves those out, because a profile built on assisted text
+teaches the habits this skill removes. `scripts/measure.py --join`
+counts your sentence lengths, questions, dashes, contractions and
+pronouns, Claude adds what the counts miss (how you open and end, your
+stance), and the profile is saved outside the skill's folder so updates
+don't replace it. Later, `measure.py --against draft.md your-samples/*`
+shows where a draft differs from you.
+
+When Claude drafts from a profile or a sample, your habits outrank the
+style rules: if you use dashes, rhetorical questions, or "not X but Y",
+the draft does too, at about your rate.
+[`examples/voice-profile-ashwin-sathian.md`](skills/humanizing-writing/examples/voice-profile-ashwin-sathian.md)
+is a worked profile with no quoted text. `measure.py --join` over the
+104 notes it was built from reproduces every figure in it. It gets
+stance and person right and rhythm only partly, and the file lists the
 misses.
 
 ## Install details
@@ -398,9 +412,12 @@ skills/humanizing-writing/     # the skill: everything an install copies
   reference/validation-note.md # blind comparisons against no skill and against 1.1.1 on Haiku, Sonnet, and Opus, with the losses
   reference/validation-*/      # the blind pairs, keys, judges' answers and prompts for each round
   reference/held-out-*/        # pre-registered tests of single rule changes, with results
-  examples/                    # worked before/after passages with annotated fixes
-  voices/                      # an example voice profile: one author's habits as numbers and descriptions, no quoted text
-  scripts/measure.py           # descriptive prose metrics for comparing passages (stdlib, no verdicts)
+  reference/benchmark-3.0/     # the 3.0 benchmark: tasks, guides, passages, judges, tally, result
+  reference/regressions/       # recorded misses as runnable cases
+  reference/voice.md           # how to build a voice profile from links, files or a local search
+  reference/other-tells.md     # patterns no rule names, moved out of SKILL.md in 3.0.0
+  examples/                    # worked before/after passages, and an example voice profile
+  scripts/measure.py           # prose metrics, --diff (what a draft added and dropped), --join and --against for voice (stdlib, no verdicts)
   LICENSE                      # a copy, so the notice travels with every install
 .claude-plugin/marketplace.json # self-hosted marketplace, one plugin: skills/humanizing-writing
 CHANGELOG.md                   # what changed each version, and why

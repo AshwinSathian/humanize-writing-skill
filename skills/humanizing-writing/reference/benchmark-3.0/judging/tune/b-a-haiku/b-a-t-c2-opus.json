@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B keeps the author's wording, notes that the passage already reads as human-written, and makes only a light edit to the opening, whereas Reply A rewords several phrases and drops \"without prejudice\" and \"first of all\". Reply B's attribution to PEP 484 is not in the request, though it is likely accurate.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it's from PEP 484"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

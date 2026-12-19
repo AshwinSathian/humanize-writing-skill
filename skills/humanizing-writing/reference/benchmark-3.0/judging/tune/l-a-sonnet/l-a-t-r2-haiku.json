@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact, including that a permit is \"still\" needed, and drops the rhetorical flourishes without adding anything. A calls the load-bearing rule \"the main change\" and adds a causal explanation about covering structural risk, neither of which the notice supports, and it keeps the \"Not sure? Assume it is.\" question-and-answer device.",
+ "A": {
+  "invented": [
+   "The load-bearing wall requirement is the main change in this policy.",
+   "Because it covers the structural risk, the council can relax the rules for other internal work."
+  ],
+  "meaning_lost": [
+   "still requires a permit"
+  ],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

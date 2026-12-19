@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful, remove all the planted filler, and drop \"in most cases\". B puts all three limits (the 72-hour offline edits, large attachments, OS requirements) in one scannable list, which suits readers looking for limits. A leaves the 72-hour caveat in a paragraph apart from its \"A few limits\" list.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "in most cases"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

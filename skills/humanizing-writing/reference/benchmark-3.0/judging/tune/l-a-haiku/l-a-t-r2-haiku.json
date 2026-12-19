@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep the substantive figures, dates, and scope limits, but Reply A drops the 'still' from 'still requires a permit' and keeps the question-then-answer structure of the original warning. Reply B keeps the meaning intact and rewrites that warning as a plain instruction, though Reply A's bullets are somewhat easier to scan.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "still requires a permit"
+  ],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

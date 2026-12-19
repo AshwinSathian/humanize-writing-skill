@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A makes no claim about the tenant's motives, while Reply B invents a stated wish to have the boiler fixed before New Year. Both are clear and well formatted, and Reply A's omission of the sister's visit is a smaller issue than B's invented link.",
+ "A": {
+  "invented": [
+   "so I know to expect them"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd like it sorted before then"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

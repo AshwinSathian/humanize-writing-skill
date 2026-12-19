@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the supplied facts, while A adds unsupported claims about how the app queries the database, about replacing custom temp-file logic, and about schema migrations. B is concise and covers all the relevant points.",
+ "A": {
+  "invented": [
+   "because the app queries the database for what it needs instead of parsing thousands of files",
+   "We no longer have to build and maintain our own temp-file-and-rename logic to get that guarantee.",
+   "any format change needs a schema migration rather than a simple file edit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and rightly leave out the shed-painting plan. A reads more cleanly, while B adds its own reason for the damage ('it was the storm') in a comma splice, and its 'I'd pay the tree surgeon too' could suggest Tom is also paying for something else.",
+ "A": {
+  "invented": [
+   "or knock any time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it was the storm",
+   "or knock at number 14"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

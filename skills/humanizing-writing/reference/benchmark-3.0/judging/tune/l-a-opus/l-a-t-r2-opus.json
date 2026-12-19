@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate, plain rewrites that remove the AI-style flourishes. B stays closer to the source by keeping 'typically' and by not adding an instruction the notice doesn't give.",
+ "A": {
+  "invented": [
+   "treat it as load-bearing and apply for a permit"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

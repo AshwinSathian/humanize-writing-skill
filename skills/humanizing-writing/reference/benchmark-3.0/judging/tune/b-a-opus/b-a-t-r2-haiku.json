@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact, adds nothing beyond a light paraphrase, and removes all the AI-sounding phrasing. A's headings and bullets are easier to scan, but it adds a rationale ('covers the structural risk') and keeps the rhetorical 'Not sure…? Assume that it is.' pattern.",
+ "A": {
+  "invented": [
+   "Because it covers the structural risk, the council can relax the rules for other internal work."
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

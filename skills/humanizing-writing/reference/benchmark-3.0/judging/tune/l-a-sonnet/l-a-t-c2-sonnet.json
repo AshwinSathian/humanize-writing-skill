@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both give nearly identical cleaned text, but B opens with a meta-comment that the passage is from PEP 484 and was an edit of someone else's text, which the request does not support and which the reader must delete before sharing. A returns just the clean text, ready to share.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is a PEP 484 passage, and it's an edit of someone else's text, so I kept the facts and the version schedule intact and only tightened the wording."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

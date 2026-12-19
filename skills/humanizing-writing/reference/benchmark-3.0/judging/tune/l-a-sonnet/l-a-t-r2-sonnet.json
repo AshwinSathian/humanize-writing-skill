@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every fact and remove the AI-style phrasing. B narrows the council's rationale to 'other internal work' and adds 'strict', whereas the original says the rule lets the council relax 'everything else'. A stays closer to the source and also states the change as a change ('no longer requires').",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "The council can relax the rules for other internal work because this requirement stays strict."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

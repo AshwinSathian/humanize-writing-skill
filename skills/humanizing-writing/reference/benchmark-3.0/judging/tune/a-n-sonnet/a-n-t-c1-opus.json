@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the author's wording and meaning nearly intact, explains each small edit, and notes the text is already human-written. A rewrites more heavily and adds color the original doesn't have, such as 'quietly reruns', 'killed it for me' and 'impossible to follow'.",
+ "A": {
+  "invented": [
+   "This passage is from PEP 343, written by Guido van Rossum, so it was human-written to begin with.",
+   "it catches exceptions and quietly reruns the block up to three times"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 343 (Guido van Rossum, 2005)",
+   "cite PEP 343 as the source, since the wording is still largely Guido's"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

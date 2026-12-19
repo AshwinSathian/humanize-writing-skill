@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B sticks to the notes and gives Marcus accurate criteria for any proposal: fast startup at 10,000+ notes and atomic writes. A adds unsupported claims, namely that the move came in '3.2's successor' and that the problems 'couldn't be fixed cheaply'.",
+ "A": {
+  "invented": [
+   "in version 3.2's successor",
+   "two problems we couldn't fix cheaply"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

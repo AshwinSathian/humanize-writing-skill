@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B gives the user a complete, polished modernization that keeps Bennett's wry tone and leaves the quoted sentence intact, while Reply A leads by advising the user to share the original unchanged, which undercuts the request. Both name the author and source, which the request does not state.",
+ "A": {
+  "invented": [
+   "It's Edwardian prose: the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day*"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "it's the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day* (1910)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

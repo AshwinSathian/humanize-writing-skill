@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "Reply A adds an unsupported claim that the problems 'couldn't be fixed cheaply' and has an awkward version reference, 'version 3.2's successor'. Reply B stays closer to the notes, though it also extrapolates slightly on corruption and file layout.",
+ "A": {
+  "invented": [
+   "we couldn't fix cheaply",
+   "in version 3.2's successor",
+   "each note was a JSON file",
+   "no corruption on crash"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "every note was its own file",
+   "a crash can't leave a damaged note behind"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

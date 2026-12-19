@@ -1,0 +1,19 @@
+s:b on tune: 12 pairs, judges opus, sonnet, haiku
+
+[all] 12 pairs. wins: s 1, b 0, tie 11
+  draft_cv_median        s=0.645  b=0.65
+  draft_le5_median       s=0.225  b=0.225
+  gained_figures         s=3      b=3
+  invented               s=9      b=9
+  words_median           s=154.0  b=150.5
+
+[draft] 12 pairs. wins: s 1, b 0, tie 11
+  draft_cv_median        s=0.645  b=0.65
+  draft_le5_median       s=0.225  b=0.225
+  gained_figures         s=3      b=3
+  invented               s=9      b=9
+  words_median           s=154.0  b=150.5
+
+DECISION s:b (revision): do not adopt
+  failed: s won 1 of 12 pairs, fewer than 7
+  failed: median cv 0.645 not above 0.65

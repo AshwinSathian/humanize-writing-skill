@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both modernize the passage well and leave the quoted sentence untouched. A stays closer to the original: it keeps 'comment' as the scope of the lack of criticism, where B narrows it to the reviews ('Hardly any of them'). B's 'Here is the sentence people have protested:' also reads a little awkwardly.",
+ "A": {
+  "invented": [
+   "it's the opening of Arnold Bennett's preface to *How to Live on 24 Hours a Day* (1910)",
+   "If you share it, credit Bennett."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is the preface to Arnold Bennett's *How to Live on 24 Hours a Day* (1910)",
+   "If you're sharing it, credit Bennett."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

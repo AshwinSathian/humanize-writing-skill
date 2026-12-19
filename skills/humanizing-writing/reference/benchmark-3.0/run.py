@@ -220,6 +220,33 @@ def judge(compare, which):
     pool(jobs)
 
 
+def human(compare, which):
+    """12 pairs for the owner to read: one per task, writers in rotation, sides from the judges' pairs file."""
+    tag = compare.replace(":", "-")
+    rows = {r["pair"]: r for r in json.loads((HERE / "judging" / which / f"pairs-{tag}.json").read_text())}
+    out_dir = HERE / "human-read"
+    out_dir.mkdir(exist_ok=True)
+    lines = ["# Twelve pairs to read", "",
+             "For each pair, read the request, then replies A and B. Write your answer on the",
+             "`Answer:` line: A, B or tie, and if you like a few words on why. Then commit this",
+             "file. The key is in `key.json`; don't open it until every answer is in.", ""]
+    key = {}
+    for i, task in enumerate(tasks(which)):
+        writer = WRITERS[i % len(WRITERS)]
+        row = rows[f"{tag}-{task['id']}-{writer}"]
+        n = f"pair{i + 1:02d}"
+        key[n] = {"task": task["id"], "writer": writer, "A": row["A"], "B": row["B"]}
+        a = passage_path(which, row["A"], writer, task["id"]).read_text().strip()
+        b = passage_path(which, row["B"], writer, task["id"]).read_text().strip()
+        note = ("\n*The supplied text was written by a person and published before 2020.*\n"
+                if task["family"] == "rewrite_clean" else "")
+        lines += [f"## {n}", "", f"*Reader: {task['reader']}*", note, "### Request", "", task["prompt"], "",
+                  "### Reply A", "", a, "", "### Reply B", "", b, "", "Answer:", ""]
+    (out_dir / "pairs.md").write_text("\n".join(lines))
+    (out_dir / "key.json").write_text(json.dumps(key, indent=1) + "\n")
+    print("human-read/pairs.md", len(key))
+
+
 if __name__ == "__main__":
     cmd, *args = sys.argv[1:]
-    {"write": write, "revise": revise, "pairs": pairs, "judge": judge}[cmd](*args)
+    {"write": write, "revise": revise, "pairs": pairs, "judge": judge, "human": human}[cmd](*args)

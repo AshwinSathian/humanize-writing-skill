@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage is already a distinct, human voice, and A says so, keeping the wording and only fixing the hard line breaks and double hyphens. B quietly rewrites the author's prose (splitting sentences, swapping 'disapprobation' for 'disapproval', dropping the dashes) without saying the text wasn't robotic to begin with.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

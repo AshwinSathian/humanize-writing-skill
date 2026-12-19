@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Reply B does the rewrite the user asked for and keeps the substance, while Reply A declines the task and returns the original wording. Reply B's small shifts, such as 'joy' becoming 'relief', are real wording changes, but they don't add any claim the request doesn't support.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}
