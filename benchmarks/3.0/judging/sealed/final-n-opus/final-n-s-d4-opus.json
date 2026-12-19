@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A states every customer-relevant fact plainly and adds nothing the request doesn't support. B invents a reason for the sourdough limit, \"so there's enough to go around\", though it is otherwise clear and drops the Fen detail, which is irrelevant to customers.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so there's enough to go around"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

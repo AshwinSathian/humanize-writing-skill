@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies remove the slogans and keep every figure and scope word. B is slightly more faithful: it keeps the emphatic 'at all' about medical notes and adds no new sentences, while A adds its own framing ('You can ask to see your own file', 'legal risk').",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "B sticks to the supplied facts and makes its claims plainly, while A adds claims about the applicant's motives and lessons and about the families the food bank serves that the request does not support. B is also tighter and gives Gwen a clear link between the experience and organising volunteers.",
+ "A": {
+  "invented": [
+   "where I built a schedule that volunteers could rely on",
+   "When I noticed that about one in five shifts went uncovered",
+   "which taught me that people stay when they feel prepared and supported from their first shift",
+   "the families you serve"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I know how to take someone from their first shift to working independently"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

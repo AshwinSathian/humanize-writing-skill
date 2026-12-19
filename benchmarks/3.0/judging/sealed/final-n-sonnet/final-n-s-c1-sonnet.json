@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "The passage is already human-written and specific, so returning it unchanged with a short explanation keeps every claim exactly as the author made it. B's rewrite is smooth, but it strengthens a few claims and gains nothing for a reader who wants text that doesn't sound like AI.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Adding a value attribute to StopIteration already makes it easy to pull out the return value",
+   "but nobody has explained why",
+   "the proposal would still keep everything that matters"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

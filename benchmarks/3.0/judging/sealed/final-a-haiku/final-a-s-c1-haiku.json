@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies paraphrase without adding facts, but B says the value attribute 'solves the problem' where the request only says it 'mitigates' the difficulty, which overstates the original. A keeps the more cautious 'eases the work' and the 'may or may not carry one' nuance.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"Adding a value attribute to StopIteration solves the problem of reading a return value\" (the request says it only mitigates the difficulties)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

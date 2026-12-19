@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "The text was written by a person and already reads that way, so A returns it intact and explains why, keeping every hedge. B reads smoothly but overstates the original: 'no convincing practical reason' becomes 'no practical reason', and 'mitigates any difficulties' becomes 'makes it easy'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "No one has given a practical reason for that.",
+   "Adding a value attribute to StopIteration already makes it easy to get the return value out"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "The text is human-written and already plain and specific, so A rightly leaves it intact and offers an optional register change. B's rewrite is readable but subtly overstates the original, turning 'mitigates any difficulties' into 'makes it easy.' A's PEP 380 attribution is not supported by the request, but it does not alter the text the reader will share.",
+ "A": {
+  "invented": [
+   "This passage is from PEP 380, the 2009 Python proposal that added `yield from`"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

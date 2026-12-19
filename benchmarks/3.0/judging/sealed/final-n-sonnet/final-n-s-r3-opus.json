@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "A stays within what the request supports and keeps all the key facts, with the hype removed. B adds unsupported details such as 503s occurring \"during the window\", processing starting \"once the window ends\", \"post-cutover checks\" and \"immediately\".",
+ "A": {
+  "invented": [
+   "switch back to the current pipeline"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "queued instead of processed immediately",
+   "process in the order they were received once the window ends",
+   "API clients may get brief 503 responses during the window",
+   "If post-cutover checks fail",
+   "switch back to the current pipeline"
+  ],
+  "meaning_lost": [
+   "will queue rather than process"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

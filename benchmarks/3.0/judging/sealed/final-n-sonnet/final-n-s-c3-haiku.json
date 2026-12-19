@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "The passage is human-written, pre-2020 prose, so there is nothing robotic to fix, and B leaves it intact and says why. A's rewrite drops details (the journey home, the \"h.p.\", the forty hours) and adds a claim the original doesn't make.",
+ "A": {
+  "invented": [
+   "which is where the real opportunity is",
+   "Fair enough, let's say your daily grind won't leave you room for everything"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's from Arnold Bennett's *How to Live on 24 Hours a Day* (1908)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

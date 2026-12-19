@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "The user asked for a rewrite, and B delivers a natural-sounding version that keeps the technical content, while A declines to edit and only flags a possible typo. B's changes are paraphrases rather than new claims, though it drops the word \"easy\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

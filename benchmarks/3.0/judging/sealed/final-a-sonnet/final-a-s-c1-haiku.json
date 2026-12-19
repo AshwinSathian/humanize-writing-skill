@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the original's hedged claims, with \"eases\" matching \"mitigates\" and \"concrete justification\" kept. B overstates by saying the value attribute \"solves the problem\" and weakens the criticism point to \"have not said why\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Adding a value attribute to StopIteration solves the problem of reading a return value"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

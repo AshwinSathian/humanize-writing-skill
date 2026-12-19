@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A stays close to the original's claims and only tightens the wording. B adds a source for the default policy (\"the library\") and a detail about wrapping to fit the standard interface, neither of which the original states.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the library will provide a default policy for making that choice",
+   "swap in their own event loop, wrapped to fit the standard interface"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the required facts accurately and leave out the irrelevant Perl history. B adds a step telling engineers to wait and then test checkout, which the request never asked for, and it scripts the content of the Slack post. A stays within the facts, though it repeats the 2-minute outage.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Wait about 2 minutes for the restart to finish before testing staging checkout.",
+   "Post in #staging-status that you are rotating the staging key and that checkout will be down for about 2 minutes."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

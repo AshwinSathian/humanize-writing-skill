@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A does the requested light rewrite, keeping the meaning and the author's voice while making the wording smoother. Reply B skips the edit, names a specific author and source the request never mentions, and tells the user to share the text unchanged.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908)\"",
+   "\"I'd share it exactly as it is.\"",
+   "\"The passage has none of the generic phrasing or filler that makes text sound machine-written.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

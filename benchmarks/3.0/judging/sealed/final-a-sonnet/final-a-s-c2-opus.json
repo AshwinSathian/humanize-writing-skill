@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "The passage is already clear, human-written technical prose, and A keeps it intact while offering two small optional fixes (the 'gevents' typo and a split of one long sentence). B rewrites the whole text into a different register and subtly reshapes some claims, such as dropping 'even' and recasting 'should be easy for' as 'should have two easy options', which goes beyond what was needed.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

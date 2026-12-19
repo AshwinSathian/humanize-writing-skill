@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays faithful to the request and keeps every study detail, while Reply A adds unsupported advice (talk to your doctor, pack stockings) and a personal hook the study does not support. Reply B's note after the rewrite is editorial commentary outside the reply, not a study claim.",
+ "A": {
+  "invented": [
+   "If you've ever stepped off a long flight with stiff, heavy legs, this study may interest you.",
+   "If you have a long flight coming up, a pair of compression stockings may be worth packing.",
+   "If you have a history of clotting problems, talk to your doctor before you fly."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

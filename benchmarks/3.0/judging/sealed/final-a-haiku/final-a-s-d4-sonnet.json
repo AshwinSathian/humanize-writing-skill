@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover every fact, but Reply B adds an unsupported claim that the website 'will look a little different when you visit', while Reply A stays within the request. Reply B's bolded layout is slightly easier to scan, which does not outweigh the invented claim.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it will look a little different when you visit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

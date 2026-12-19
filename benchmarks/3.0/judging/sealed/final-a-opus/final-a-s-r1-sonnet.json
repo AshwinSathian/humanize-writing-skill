@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both keep every fact and caveat, but B keeps the ad-copy slogans and the 'direction is clear' line. A removes all the marketing language and reads as a plain, careful account for magazine readers.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

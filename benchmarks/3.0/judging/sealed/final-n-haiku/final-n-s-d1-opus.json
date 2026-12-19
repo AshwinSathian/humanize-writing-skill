@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the supplied facts and steps, while Reply B adds a verification and closeout step (checking checkout and posting that the rotation is done) that the request never asked for. Reply B is slightly more scannable, but that does not outweigh the added steps.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"Confirm and close out. Check that staging checkout works again, then post in **#staging-status** that the rotation is done.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

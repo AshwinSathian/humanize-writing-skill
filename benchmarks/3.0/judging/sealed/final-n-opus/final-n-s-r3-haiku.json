@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and hedge from the original with nothing added. B names the old pipeline 'v1', narrows the checks to 'post-cutover' ones, and turns 'we expect smaller gains' into a flat guarantee.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "we'll roll back to v1 within 15 minutes",
+   "If post-cutover checks fail"
+  ],
+  "meaning_lost": [
+   "smaller gains for clips shorter than 2 minutes"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

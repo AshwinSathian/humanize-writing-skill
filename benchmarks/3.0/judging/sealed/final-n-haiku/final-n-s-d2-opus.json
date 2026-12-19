@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Reply A leads with the bottom line for a product manager and is tighter, though both replies add small unsupported details. Reply B's extra claims about system usage and the team are slightly more consequential than A's.",
+ "A": {
+  "invented": [
+   "thousands of products change at once",
+   "searchable within minutes"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "almost no one is using the system",
+   "the team ran bulk imports"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

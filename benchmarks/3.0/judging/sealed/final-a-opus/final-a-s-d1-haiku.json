@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Each reply has one unsupported statement. A misstates the facts by saying the whole rotation takes about 2 minutes, when only the restart does. B adds a verification step, but it places the outage warning at the point where on-call engineers need it.",
+ "A": {
+  "invented": [
+   "Rotation takes about 2 minutes, during which staging checkout fails."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "then confirm staging checkout works again"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Both remove all the planted filler and keep the key facts, so they are close. B is easier for a status-page reader to scan, and it adds nothing unsupported, while A inserts 'post-migration' checks, which the request does not say.",
+ "A": {
+  "invented": [
+   "post-migration checks",
+   "API clients may see brief 503 errors during this window"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

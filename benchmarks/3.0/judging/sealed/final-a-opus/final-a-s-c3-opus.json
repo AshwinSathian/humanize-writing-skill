@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "The person asked for a less stiff version to share, and A delivers one that keeps Bennett's argument and blunt voice while advising attribution. B declines the edit and only offers to do it later, so the reader is left without usable text.",
+ "A": {
+  "invented": [
+   "This passage is from Arnold Bennett's *How to Live on 24 Hours a Day* (1908).",
+   "It sounds formal because it's Edwardian, not machine-written."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's Arnold Bennett, from *How to Live on 24 Hours a Day* (1908).",
+   "What might feel off is that it's Edwardian prose"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

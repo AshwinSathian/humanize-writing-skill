@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every fact and qualifier from the request and removes all the planted AI-style phrasing, so it reads as human-written. Reply B keeps the slogan-style closing and near-verbatim lines like \"More work is needed, but the direction is clear.\"",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

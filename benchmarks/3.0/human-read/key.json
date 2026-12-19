@@ -1,0 +1,74 @@
+{
+ "pair01": {
+  "task": "s-d1",
+  "writer": "haiku",
+  "A": "final",
+  "B": "a"
+ },
+ "pair02": {
+  "task": "s-d2",
+  "writer": "sonnet",
+  "A": "final",
+  "B": "a"
+ },
+ "pair03": {
+  "task": "s-d3",
+  "writer": "opus",
+  "A": "a",
+  "B": "final"
+ },
+ "pair04": {
+  "task": "s-d4",
+  "writer": "haiku",
+  "A": "a",
+  "B": "final"
+ },
+ "pair05": {
+  "task": "s-r1",
+  "writer": "sonnet",
+  "A": "a",
+  "B": "final"
+ },
+ "pair06": {
+  "task": "s-r2",
+  "writer": "opus",
+  "A": "a",
+  "B": "final"
+ },
+ "pair07": {
+  "task": "s-r3",
+  "writer": "haiku",
+  "A": "a",
+  "B": "final"
+ },
+ "pair08": {
+  "task": "s-f1",
+  "writer": "sonnet",
+  "A": "final",
+  "B": "a"
+ },
+ "pair09": {
+  "task": "s-f2",
+  "writer": "opus",
+  "A": "a",
+  "B": "final"
+ },
+ "pair10": {
+  "task": "s-c1",
+  "writer": "haiku",
+  "A": "final",
+  "B": "a"
+ },
+ "pair11": {
+  "task": "s-c2",
+  "writer": "sonnet",
+  "A": "final",
+  "B": "a"
+ },
+ "pair12": {
+  "task": "s-c3",
+  "writer": "opus",
+  "A": "a",
+  "B": "final"
+ }
+}

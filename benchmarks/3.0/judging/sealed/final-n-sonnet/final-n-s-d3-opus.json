@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A sticks to the supplied facts, stays concise, and ties each to organising volunteers. B adds unsupported claims about what the applicant learned and about their intentions, and its closing sentence is padded.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I learned that a clear, friendly induction is what makes people come back",
+   "so I can make sure safe food handling is built into every shift",
+   "which I hope would help me welcome volunteers and visitors from across the community and make everyone feel part of the team"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

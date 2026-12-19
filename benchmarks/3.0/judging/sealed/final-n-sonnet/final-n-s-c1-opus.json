@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A does what was asked: a plainer, more conversational rewrite that keeps every point of the original. B returns the text unchanged and adds an outside identification (PEP 380, 2009) that the request doesn't support.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage is from PEP 380, the 2009 Python proposal that added `yield from`"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

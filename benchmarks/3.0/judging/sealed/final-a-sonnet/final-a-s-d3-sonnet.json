@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "B sticks closer to the stated facts and makes fewer unsupported claims. A adds 'visitors', a 'food handling side of the role' and a claim about keeping volunteers coming back, none of which the request supports. B's only extras are small, such as the 'proper welcome' promise.",
+ "A": {
+  "invented": [
+   "keep them coming back",
+   "I can work with volunteers and visitors in either language",
+   "which I would bring to the food handling side of the role"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "get them confident quickly",
+   "a proper welcome for every new volunteer"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

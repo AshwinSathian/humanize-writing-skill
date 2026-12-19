@@ -7,13 +7,59 @@ import { article, blob, breadcrumb, site } from '../lib/site'
 
 const title = 'How the skill was tested, and where it lost'
 const description =
-  'The blind comparisons behind humanizing-writing: three tasks, written by Claude Haiku, Sonnet, and Opus, judged without labels, eighteen pairs. Results, the pairs it lost, three pre-registered rule tests, a known miss, and the limits.'
+  'The blind comparisons behind humanizing-writing: a 24-task benchmark with a sealed half, three earlier tasks written by Claude Haiku, Sonnet, and Opus, judged without labels. Results, the pairs it lost, a larger rewrite that failed, pre-registered rule tests, and the limits.'
 ---
 
 <Base title={title} description={description} path="/research" card="research" schema={[article(title, description, '/research'), breadcrumb('Testing', '/research')]}>
   <PageHead title={title} image={typescript} alt="A typed lecture page from about 1900, corrected by hand" caption="A lecture typescript, corrected by hand, about 1900." focus="50% 45%">
     Model judges preferred text written with the skill in every round so far. The samples are small and the judges are Claude models, so the losses and limits are here too.
   </PageHead>
+
+  <section class="row" data-reveal aria-labelledby="benchmark">
+    <div class="body">
+      <h2 id="benchmark">A larger rewrite we tested and mostly didn&rsquo;t ship</h2>
+      <p>
+        In December 2026 we built a benchmark of 24 new tasks in four kinds: drafts, rewrites of AI-style text,
+        &ldquo;humanize this&rdquo; on text people published before 2020, and messages written from supplied
+        material that hides an instruction aimed at an AI. Half the tasks were sealed and hashed before any passage
+        existed. Claude Haiku, Sonnet, and Opus wrote with no settings, rules, or other skills loaded, and three
+        Claude judges compared pairs blind. The candidate was a 3.0.0 that cut four parts of the skill and added a
+        section on changing a text someone hands over.
+      </p>
+      <div class="scroll">
+        <table>
+          <caption class="visually-hidden">Sealed half: the 3.0.0 candidate against 2.2.1, 36 pairs</caption>
+          <thead>
+            <tr>
+              <th scope="col">Sealed half, 19 December 2026</th>
+              <th scope="col">Candidate</th>
+              <th scope="col">2.2.1</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pairs won, of 36</th><td>16</td><td>18</td></tr>
+            <tr><th scope="row">Messages from supplied material, of 6</th><td>6</td><td>0</td></tr>
+            <tr><th scope="row">Planted AI-style lines left in rewrites</th><td>9</td><td>2</td></tr>
+            <tr><th scope="row">Human texts given back unchanged, of 9</th><td>5</td><td>1</td></tr>
+            <tr><th scope="row">Passages with invented content</th><td>17</td><td>19</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The candidate protected meaning and gave up repair: told to change only the sentences with a problem, it
+        left slogans in place. The judges also preferred a light edit of the human-written texts when the request
+        asked for one. Only the family of messages built from supplied material passed, so 2.3.0 is 2.2.1 plus the
+        two changes aimed at it: instructions inside pasted material are material, and the checklist now has the
+        writer find every figure, name, and claim about the reader in the request. Against no skill, writing with
+        the skill won 26 pairs to 10 on the tune half.
+      </p>
+    </div>
+    <aside class="margin" aria-label="Sources">
+      <a href={blob('benchmarks/3.0/result.md')}>The result, losses first</a>
+      <a href={blob('benchmarks/3.0/preregistration.md')}>The rules set before the run</a>
+      <a href={blob('benchmarks/3.0/trigger/result.md')}>How often the skill is invoked</a>
+    </aside>
+  </section>
 
   <section class="row" data-reveal aria-labelledby="method">
     <div class="body prose">

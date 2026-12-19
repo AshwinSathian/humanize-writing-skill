@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the supplied facts; its main extra detail is 'every volunteer', while Reply B adds a timing claim ('When I started') and an unsupported readiness promise ('start working with your volunteers around food straight away').",
+ "A": {
+  "invented": [
+   "texting every volunteer a reminder the day before",
+   "so I'm used to bringing new people up to speed while keeping the rota covered"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "When I started, about 1 in 5 shifts had a no-show",
+   "so I could start working with your volunteers around food straight away",
+   "so I know how to keep shifts covered from week to week"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

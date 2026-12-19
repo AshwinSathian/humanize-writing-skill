@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Reply B delivers the cleaned-up text the reader asked for, and its rewording keeps every claim from the original without adding new ones. Reply A mostly returns the original unchanged and adds commentary, so the reader still has to do the editing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

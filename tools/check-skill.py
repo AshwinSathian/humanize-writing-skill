@@ -117,9 +117,9 @@ def examples():
 
 
 def selftests():
-    for cmd in (["scripts/measure.py", "--selftest"], ["reference/benchmark-3.0/tally.py", "--selftest"],
-                ["reference/regressions/check.py"]):
-        r = subprocess.run([sys.executable, "-I", *cmd], cwd=SK, capture_output=True, text=True)
+    for cmd in ([f"{SKILL}/scripts/measure.py", "--selftest"], ["benchmarks/3.0/tally.py", "--selftest"],
+                ["benchmarks/regressions/check.py"]):
+        r = subprocess.run([sys.executable, "-I", *cmd], cwd=ROOT, capture_output=True, text=True)
         need(r.returncode == 0, f"{' '.join(cmd)} failed: {(r.stderr or r.stdout).strip()[-300:]}")
 
 

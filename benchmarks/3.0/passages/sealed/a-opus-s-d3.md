@@ -1,0 +1,3 @@
+For three years I ran the rota for 40 volunteers at Hollins Community Library. When about one shift in five had a no-show, I started texting every volunteer a reminder the day before, and no-shows fell to about one in twelve. In 2025 I also trained 15 new volunteers, so I'm used to bringing new people up to speed while keeping the rota covered. I hold a Level 2 food hygiene certificate, and I speak Polish as well as English, which could help if any of your volunteers or clients are more comfortable in Polish.
+
+I left out Biscuit because Gwen is reading for what you'd bring to the role. A cat could fit in a more personal closing paragraph if you want one.

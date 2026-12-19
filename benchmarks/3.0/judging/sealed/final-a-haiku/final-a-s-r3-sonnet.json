@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Reply B's sections (what you'll see, why, what if something goes wrong) map directly onto what the reader wants to know, and both replies keep every fact. Reply A is more natural as engineer prose, but its added qualifiers are slightly less supported.",
+ "A": {
+  "invented": [
+   "\"post-migration checks\"",
+   "\"during this window\""
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"during the move\""
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

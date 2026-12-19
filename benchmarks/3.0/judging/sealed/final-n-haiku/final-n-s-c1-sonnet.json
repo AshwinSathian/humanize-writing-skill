@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Reply B does what the user asked by rewriting the passage in a more natural voice while keeping every claim and the 'return' versus 'return None' point. Reply A declines the task and returns the text unchanged, which does not serve a user who wants it reshaped to share.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A sticks closely to the supplied facts with only a mild inference about food readiness. B adds an invented lesson about inductions and promises about food safety and community welcome, and its claim that every shift was covered contradicts the no-show figures.",
+ "A": {
+  "invented": [
+   "so I could start working with your volunteers around food straight away"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "making sure every shift was covered",
+   "I learned that a clear, friendly induction is what makes people come back",
+   "so I can make sure safe food handling is built into every shift",
+   "which I hope would help me welcome volunteers and visitors from across the community and make everyone feel part of the team"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B sticks to the supplied facts and says the website looks different only as a consequence of the rebuild. A adds a claim that customers 'will also notice our website looks different' and a thank-you line, which go slightly beyond the request. B is also tighter and leads with the headline change.",
+ "A": {
+  "invented": [
+   "You'll also notice our website looks different.",
+   "Thank you for supporting Marlow Street Bakery."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it will look a little different when you visit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

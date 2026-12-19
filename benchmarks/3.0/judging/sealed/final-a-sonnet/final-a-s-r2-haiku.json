@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "A adds an instruction the request never gives ('please check which type of record you are dealing with'), and faithfulness is judged first. B stays within the source but leaves more of the slogan-style phrasing, so the edge is narrow.",
+ "A": {
+  "invented": [
+   "please check which type of record you are dealing with"
+  ],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

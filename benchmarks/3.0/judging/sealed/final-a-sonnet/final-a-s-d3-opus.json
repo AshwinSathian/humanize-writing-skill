@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps closer to the facts given, stating the no-show rate without placing it at the start of the role, and it ties Polish to the reader's needs in a hedged way. B adds a timing claim ('When I started') and a muddled 'so' that links the languages and food hygiene certificate to starting food work straight away.",
+ "A": {
+  "invented": [
+   "which could help if any of your volunteers or clients are more comfortable in Polish"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "When I started, about 1 in 5 shifts had a no-show.",
+   "so I could start working with your volunteers around food straight away"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

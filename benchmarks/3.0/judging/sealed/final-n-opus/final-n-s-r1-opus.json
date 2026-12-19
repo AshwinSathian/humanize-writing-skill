@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every finding and caveat and adds nothing the study does not support. A reads warmly but adds its own claims: it says 'larger' studies are needed and gives medical advice to see a doctor, neither of which the source contains.",
+ "A": {
+  "invented": [
+   "larger studies are needed",
+   "If you have a history of clotting problems, talk to your doctor before you fly."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

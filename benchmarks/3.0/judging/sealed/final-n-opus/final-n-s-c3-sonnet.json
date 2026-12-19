@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A does what was asked: it modernizes the stiff phrasing while keeping every point, including the morning commute, the forty-hour weekend, the evenings and the blunt reply about balance. B declines the edit, offers it only as a follow-up, and brings in an attribution the request never mentions.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908)",
+   "the direct address are his voice",
+   "it would no longer be Bennett's prose"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

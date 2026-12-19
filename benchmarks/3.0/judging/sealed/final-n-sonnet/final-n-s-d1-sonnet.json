@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A sticks to the supplied facts and keeps the steps tight. B adds steps the request never gave (confirming checkout works, posting a completion message), which is unsupported procedure for a runbook.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Wait for the restart to finish (about 2 minutes), then confirm checkout on staging works again.",
+   "Post in **#staging-status** that the rotation is complete."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

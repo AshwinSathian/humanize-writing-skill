@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B states every fact faithfully and adds nothing. A adds an unsupported claim that the rebuilt website 'should be easier to use'; otherwise it is equally clear.",
+ "A": {
+  "invented": [
+   "so it should be easier to use"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

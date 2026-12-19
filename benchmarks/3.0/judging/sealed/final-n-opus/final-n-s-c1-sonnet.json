@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "The text is genuinely human-written, and A correctly sees that it needs no rewrite and returns it intact. B's rewrite is readable but overstates the original: 'nobody has explained why' replaces 'without any concrete justification', and 'makes it easy' replaces 'mitigates any difficulties'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "but nobody has explained why",
+   "already makes it easy to pull out the return value"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

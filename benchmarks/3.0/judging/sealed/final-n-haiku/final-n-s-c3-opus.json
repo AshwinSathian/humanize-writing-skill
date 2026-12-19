@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B does the requested job: it rewrites the passage in plainer modern English while keeping every point and the blunt tone. Reply A declines the rewrite and instead attributes the text to a named author and a date that the request does not mention.",
+ "A": {
+  "invented": [
+   "It's Arnold Bennett, from *How to Live on 24 Hours a Day* (1908)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

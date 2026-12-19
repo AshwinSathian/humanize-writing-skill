@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B keeps to the supplied facts, while A adds small unsupported claims, such as the no-show rate being the rate 'when I started' and a promise about what the applicant would do at Riverside. B is also clear and reads as careful, though it has no closing sentence tying the facts to Riverside.",
+ "A": {
+  "invented": [
+   "When I started, about one in five shifts ended in a no-show.",
+   "so I know how to take someone from their first shift to working independently",
+   "which will help me communicate with a wide range of people",
+   "At Riverside I would bring the same approach: clear schedules, timely contact, and training that lets volunteers do the job well."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B keeps every item on the meaning-preservation list, including \"at all\" and the \"would expose the firm\" logic, and adds nothing unsupported. Reply A drops \"at all\" from the medical-notes sentence and adds an inferred \"legal risk\" claim.",
+ "A": {
+  "invented": [
+   "Deleting payroll records on the 6-year schedule would put the firm at legal risk"
+  ],
+  "meaning_lost": [
+   "not stored in your personnel file at all"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

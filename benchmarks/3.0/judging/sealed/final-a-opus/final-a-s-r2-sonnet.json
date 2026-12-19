@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies remove all the AI-style flourishes and keep every listed fact. A also keeps the source's point that confusing the two retention periods would expose the firm, which B drops; that makes A slightly more faithful to a request not to change what the policy says.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

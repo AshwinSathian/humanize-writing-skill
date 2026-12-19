@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and remove the AI-style flourishes. B keeps the original point that mixing up the two retention periods would expose the firm, which A softens into a vague 'it's important', and B's labelled list is easier for staff to scan.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

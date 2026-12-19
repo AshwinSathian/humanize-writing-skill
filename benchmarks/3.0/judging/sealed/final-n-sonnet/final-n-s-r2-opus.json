@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every figure and hedge and drops the slogans cleanly. B keeps a softened version of the transparency slogan as a new commitment, \"We're committed to being open about how we handle your information\", and changes \"exposed\" to \"legal risk\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We're committed to being open about how we handle your information.",
+   "getting them wrong would put the firm at legal risk"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

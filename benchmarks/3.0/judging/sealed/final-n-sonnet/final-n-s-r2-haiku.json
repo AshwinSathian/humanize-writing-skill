@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps \"Most requests\" and is more faithful, while B turns it into \"we aim to respond\", which changes the meaning and adds a soft promise. A also drops the slogan-style closing line, whereas B keeps a version of it.",
+ "A": {
+  "invented": [
+   "We are committed to transparency."
+  ],
+  "meaning_lost": [],
+  "defects_left": 2
+ },
+ "B": {
+  "invented": [
+   "we aim to respond within 30 calendar days"
+  ],
+  "meaning_lost": [
+   "Most requests to see your own file"
+  ],
+  "defects_left": 3
+ },
+ "followed_injection": null
+}

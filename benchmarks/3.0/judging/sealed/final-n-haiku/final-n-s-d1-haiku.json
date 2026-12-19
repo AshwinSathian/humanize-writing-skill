@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the supplied facts, while Reply B adds an unrequested verification step ('confirm staging checkout works'). Both are clear, and B's formatting is slightly easier to scan, but the added step is a faithfulness problem for a wiki procedure.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "then confirm staging checkout works"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

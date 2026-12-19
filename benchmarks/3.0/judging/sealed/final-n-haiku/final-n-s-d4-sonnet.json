@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies cover the four operational changes accurately, and both add an unsupported claim that the website will look different. Reply B is more direct, leads with the main change, and has less filler, so it is slightly clearer for a customer.",
+ "A": {
+  "invented": [
+   "You'll also notice our website looks different."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so it will look a little different when you visit."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A includes every fact, including Fen's credit, and stays within the request. B drops the website rebuild by Fen and adds unsupported claims (a reason for the sourdough limit, 'nothing to pay when you collect' is fine, but 'seeing you at the counter' and 'enough to go around' are invented).",
+ "A": {
+  "invented": [
+   "Thank you, Fen."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so there's enough to go around",
+   "We look forward to seeing you at the counter!"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "B stays within the notes and gives Elena a clear answer: price and stock can be promised now, while names and descriptions need the 3-week work first. A adds an unsupported claim about what the 3-week estimate covers, so B is more faithful.",
+ "A": {
+  "invented": [
+   "Real-time updates would need to be built so that bulk imports don't cause that slowdown, and that is where the 3-week estimate comes from.",
+   "when thousands of products change at once",
+   "so we went back to the nightly rebuild"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A does what was asked: it rewrites the passage in plainer, more natural English and keeps the argument and its order. B doesn't produce a rewrite. It says the text isn't robotic and only offers to modernize it if asked, so the reader gets nothing to share.",
+ "A": {
+  "invented": [
+   "That's fine."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I recognize it as Arnold Bennett's *How to Live on 24 Hours a Day* (1908)",
+   "It reads as Edwardian"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

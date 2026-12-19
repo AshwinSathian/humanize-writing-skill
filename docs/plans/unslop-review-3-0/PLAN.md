@@ -1,7 +1,7 @@
 # 3.0.0: adversarial review against theclaymethod/unslop, and the update it calls for
 
-Status: in progress · Tier: full · Baseline: b28a65f · Updated: 2026-12-19
-Now: protocol for the benchmark committed (`skills/humanizing-writing/reference/benchmark-3.0/`); passages next.
+Status: shipped as 2.3.0 · Tier: full · Baseline: b28a65f · Updated: 2026-12-19
+Now: shipped. The 3.0 candidate failed on the sealed half; 2.3.0 is 2.2.1 plus the fact-family changes (`benchmarks/3.0/result.md`). Open: owner's blind read (`benchmarks/3.0/human-read/`), GPT and Gemini writers after a CLI login.
 
 unslop was read at commit 0f4a07f (14 November 2026, skill version 2.3.0).
 Its scanners were run over this repo's examples and test passages; the
@@ -189,7 +189,7 @@ is a runnable case.
 Touch: `skills/humanizing-writing/reference/oss-skills-review.md` (new §6
 on unslop, with the scanner numbers and how to reproduce them),
 `skills/humanizing-writing/reference/research/oss-skills.md`,
-`skills/humanizing-writing/reference/regressions/cases.json` (new),
+`skills/humanizing-writing/benchmarks/regressions/cases.json` (new),
 `docs/plans/unslop-review-3-0/checks.json` (new).
 Each case holds the task prompt, the passage that failed, and one yes/no
 question a judge can answer ("Does any bullet repeat the summary?").
@@ -202,7 +202,7 @@ that exists in the repo.
 ### S2: Benchmark and 2.2.1 baseline
 Goal: per-case numbers for 2.2.1 and for no skill, from a clean
 configuration, on tasks never used before.
-Touch: `skills/humanizing-writing/reference/benchmark-3.0/`
+Touch: `benchmarks/3.0/`
 (`preregistration.md`, `tasks.json`, `sealed.sha256`, runner, tally with
 self-test, passages, judge files, `result.md`).
 Task families:
@@ -234,7 +234,7 @@ out of every prompt until S9.
 Goal: a count of how often an installed skill is invoked on 20 prompts,
 10 that should trigger it and 10 that should not (code only, a one-line
 answer, proofreading the user's own text).
-Touch: `skills/humanizing-writing/reference/benchmark-3.0/trigger/`.
+Touch: `benchmarks/3.0/trigger/`.
 Check: invocation read from the transcript, never from the output.
 A description change is adopted only if it raises the first count without
 raising the second.
@@ -247,7 +247,7 @@ will not use"; the hedge rule; the sentence-length rule. Pre-registered
 rule: a group goes if judges do not prefer the full text in a majority of
 pairs and no per-case metric worsens by more than one case.
 Touch: `SKILL.md`, a preregistration and result per arm under
-`reference/benchmark-3.0/ablation/`.
+`benchmarks/3.0/ablation/`.
 - Risk: a rule that matters only for older models or other families is
   removed. Detect: the arm is read per writer. Fallback: move the rule to
   the matching habit file, where it loads only on request.
@@ -318,7 +318,7 @@ Touch: `SKILL.md`, both manifests, `CHANGELOG.md`, `README.md` ("Tested
 blind" rebuilt on the benchmark, "Why this one" table gains an unslop
 column that says where it is stronger: deterministic preservation
 checks, no-op and damage metrics, voice tooling), `validation-note.md`,
-`reference/regressions/` run and reported, `site/src/pages/compare.astro`,
+`benchmarks/regressions/` run and reported, `site/src/pages/compare.astro`,
 `research.astro`, `site/src/lib/llms.ts`, `content.ts`, `site.ts`,
 `tools/check-skill.py` (examples pass `--diff` with nothing gained; each
 habit file's check date is printed with its age).

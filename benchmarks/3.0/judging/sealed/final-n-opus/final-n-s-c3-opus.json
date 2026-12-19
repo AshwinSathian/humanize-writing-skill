@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B does what was asked: a faithful, natural modern rewrite that keeps every point of the original. A declines the edit and adds an author, title and date that the request never supplies.",
+ "A": {
+  "invented": [
+   "It's Arnold Bennett, from *How to Live on 24 Hours a Day* (1908)."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

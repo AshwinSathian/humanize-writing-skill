@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "The text was written by a person before 2020 and is already plain and specific, so A is right to return it unchanged with a short explanation, and its text is faithful. B rewrites it needlessly and slightly strengthens a claim: 'mitigates any difficulties' becomes 'makes it easy'.",
+ "A": {
+  "invented": [
+   "This passage is from PEP 380, the 2009 Python proposal that added `yield from`"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Adding a value attribute to StopIteration makes it easy to get the return value out",
+   "Some critics have called using an exception to pass the return value an \"abuse of exceptions\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

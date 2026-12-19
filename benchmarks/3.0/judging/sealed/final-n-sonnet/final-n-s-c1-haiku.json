@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B stays faithful to the original's impersonal stance and claims. A adds a first-person voice and some stronger claims the text does not support, such as \"I haven't seen\" and \"the main problem\". B is closer to the original but reads a little stiffly, and its \"even though\" clause is slightly muddled.",
+ "A": {
+  "invented": [
+   "I haven't seen a convincing practical reason for that.",
+   "Adding a value attribute to StopIteration takes care of the main problem",
+   "Another mechanism would work just as well",
+   "A separate exception would also break something"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

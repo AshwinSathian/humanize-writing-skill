@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "Both replies use the facts faithfully and rightly leave out the cat. A adds an unsupported retention claim ('keep them coming back') and asserts details about the role and its visitors that the request does not give; B's additions are milder and its closing ties the facts to Gwen's question.",
+ "A": {
+  "invented": [
+   "so I know how to bring people up to speed quickly and keep them coming back",
+   "which I would bring to the food handling side of the role",
+   "so I can work with volunteers and visitors in either language"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I know how to bring people in and get them confident quickly",
+   "a proper welcome for every new volunteer"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

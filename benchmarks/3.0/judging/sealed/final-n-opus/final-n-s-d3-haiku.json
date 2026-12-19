@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "Both replies rightly leave out the cat. A adds more unsupported claims, including a reliable schedule, a lesson about volunteer retention and families served, and it recasts no-shows as uncovered shifts. B stays closer to the facts and adds only one unsupported claim.",
+ "A": {
+  "invented": [
+   "where I built a schedule that volunteers could rely on",
+   "about one in five shifts went uncovered",
+   "which taught me that people stay when they feel prepared and supported from their first shift",
+   "the families you serve"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so I know how to take someone from their first shift to working independently"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}
