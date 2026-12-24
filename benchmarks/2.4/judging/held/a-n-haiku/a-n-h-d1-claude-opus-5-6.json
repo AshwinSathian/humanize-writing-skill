@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful to the facts and cover every point. B's bold labels, explicit 'currently 16:30' and 'Bay 2: no change' make it faster to scan on a phone between jobs, and its reply guidance is clearer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

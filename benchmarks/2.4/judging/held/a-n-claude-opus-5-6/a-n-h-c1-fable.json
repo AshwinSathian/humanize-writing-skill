@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both correctly say the message is already human and best left alone, but B makes only one sentence split and keeps the original wording, while A reorders the paragraph and shifts meaning slightly (\"a lot of good infrastructure\" becomes \"good infrastructure\"). B also gives concrete reasons from the text that the person can take back to the reviewer.",
+ "A": {
+  "invented": [
+   "That message is the first commit in the Linux kernel's git history, written by Linus Torvalds in 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

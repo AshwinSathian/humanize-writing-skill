@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the uncertainty in the notes, saying a follow-up PR 'may' happen and Lena hasn't agreed, and it is more concise. Reply B is better structured but states the follow-up as settled and drops the 'maybe'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

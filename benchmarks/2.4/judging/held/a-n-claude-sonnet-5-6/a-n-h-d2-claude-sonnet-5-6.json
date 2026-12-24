@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A is leaner and adds almost nothing beyond the brief, while B commits the office to help with reading the letter and adds a checklist that repeats what was already said. A does appear to fall slightly short of the 150-word minimum, which B meets, and A's closing sentence about the new form is redundant.",
+ "A": {
+  "invented": [
+   "If you have any questions, please ask at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before.",
+   "If you have any questions, or if this letter is difficult to read, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

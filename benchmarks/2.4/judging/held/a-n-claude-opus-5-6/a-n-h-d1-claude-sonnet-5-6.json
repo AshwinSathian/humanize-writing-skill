@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both cover every fact clearly in nearly the same layout, but B's \"From that date\" puts a start date on the yellow label rule that the request never gives, so staff could wait until 11 January to use the labels. A also uses Slack's single-asterisk bold, while B's double asterisks are likely to show as stray symbols when pasted into the channel.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "From that date: [...] every Bay 4 pallet needs the new **yellow DL-27 label**"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

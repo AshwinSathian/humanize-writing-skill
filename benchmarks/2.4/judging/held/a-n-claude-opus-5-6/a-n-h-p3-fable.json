@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and decode all the working labels, but A puts the 79% figure and the unconfirmed cause in the subject line and opening, and its headings answer the reader's questions about certainty and next steps directly. B is equally careful about cause, but it opens without figures and gives the abandoned attempts more prominence before reaching what comes next.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "unclear_terms": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "unclear_terms": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

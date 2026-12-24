@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every reason from the original, including the infrastructure point, and changes only the phrasing that sounded machine-written. Reply B drops the infrastructure reason and the closing line, and adds a payoff claim the request does not make.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"without much payoff right now\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

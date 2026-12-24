@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and complete, with nothing invented. B is slightly easier to scan on a phone: the bold headline and labelled bullets let staff pick out the cut-off, the label requirement and the unchanged Bay 2 time at a glance.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

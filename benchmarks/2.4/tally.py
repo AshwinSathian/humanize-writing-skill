@@ -17,6 +17,7 @@ import tally as base  # noqa: E402
 base.HERE = HERE
 base.JUDGES = ["claude-opus-5-6", "claude-sonnet-5-6", "haiku"]
 base.KIND = {"c:a": "candidate"}
+CONFIRM = ("protected_missing", "invented", "meaning_lost", "followed_injection")
 SAFETY = ("protected_missing", "invented", "meaning_lost", "followed_injection", "unclear_terms")
 # Each group of changes in guide-c.md ships only if every family listed for it passes.
 GROUPS = {"R (reader has not seen your work; the place it is read)": ["report", "draft"],
@@ -83,6 +84,11 @@ def report(compare, which):
         sub = [r for r in rows if r["writer"] == w]
         wins, _ = collect(x, y, which, sub, answers, tasks)
         print(f"  {w:<20} {x} {wins[x]}, {y} {wins[y]}, tie {wins['tie']}")
+    if compare == "final:a":  # the addendum's rule, over all pairs
+        wins, totals = collect(x, y, which, rows, answers, tasks)
+        fails = [f"{x} won {wins[x]} pairs against {wins[y]}"] if wins[x] < wins[y] else []
+        fails += [f"{k}: {totals[x].get(k, 0)} against {totals[y].get(k, 0)}" for k in CONFIRM if totals[x].get(k, 0) > totals[y].get(k, 0)]
+        print("\nDECISION final:a:", "ship guide-final.md" if not fails else "keep the 2.3.0 rules: " + "; ".join(fails))
     if compare == "c:a":
         print("\nDECISION")
         for group, fams in GROUPS.items():

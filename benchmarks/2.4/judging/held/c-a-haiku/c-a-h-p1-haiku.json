@@ -1,0 +1,26 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and cover the same facts, but B's headings map directly onto the reviewer's three needs (what changed, where to look hardest, what is untested). Both overstate the uncertain follow-up PR, but B's 'would be' is closer to the notes' 'maybe' than A's 'planned'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

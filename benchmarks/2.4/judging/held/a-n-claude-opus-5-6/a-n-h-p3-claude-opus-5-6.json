@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful on the figures, the roadworks caveat and the unapproved route 22 plan, but A's headings follow the reader's own questions and it says upfront that the 79% covers weekdays. B reads smoothly but overstates the bridge junction as the 'worst remaining delays', while A's only addition is a mild gloss on why the minutes were added.",
+ "A": {
+  "invented": [
+   "to help buses absorb delays"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst remaining delays are between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the finding that the risk lies in the load plan rather than the steel, which A drops, and it does not credit the floor track review to Marsh or tie the re-levelling to the week of the move. A reads a little more smoothly, but B is more faithful.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor tracks",
+   "The re-levelling may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

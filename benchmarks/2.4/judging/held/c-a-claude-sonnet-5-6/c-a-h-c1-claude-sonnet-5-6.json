@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "Both decline to rewrite a human-written message, give the same accurate attribution and offer further help. A explains more and invites the reviewer's specific concern, while B is tighter but refers vaguely to a \"loose second sentence\", so neither is clearly better.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' first commit in the Linux git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' initial commit message for the Linux git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A's explicit 'What changed' section and 'Where to look hardest' heading map directly onto the reviewer's three questions, and it says 'invoice lines' where the notes say 'lines', which is more precise. Both replies are faithful and keep every item from the notes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

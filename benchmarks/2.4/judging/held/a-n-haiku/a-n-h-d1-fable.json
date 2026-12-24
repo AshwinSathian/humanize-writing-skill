@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply B adds \"This applies to both shifts,\" which the request never states. Reply A stays within the supplied facts and its bolded headline and bullets are easier to scan on a phone between jobs.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This applies to both shifts."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

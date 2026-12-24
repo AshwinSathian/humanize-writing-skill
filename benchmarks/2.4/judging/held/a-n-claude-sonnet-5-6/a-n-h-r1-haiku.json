@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the facts without adding anything, while B says \"we\" did the inspection and adds a wish to schedule soon that the request never made. B reads a little more naturally, but A is the safer version to send to someone approving the move, though it still keeps several stiff phrases.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We inspected the mobile racking in Store 2 on 9 October.",
+   "We also reviewed the floor track wear pattern",
+   "so I'd like to get this scheduled soon"
+  ],
+  "meaning_lost": [
+   "may be done in the same week"
+  ],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

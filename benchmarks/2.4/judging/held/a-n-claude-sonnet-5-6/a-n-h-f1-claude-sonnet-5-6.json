@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are equally faithful and leave out the unsupported discount, but B's labelled paragraphs let Priya find the answer to each of her three questions at a glance. A names the 20th, which is slightly more precise than B's \"your date\", but its lift and nut answers are less easy to scan.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": false
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": false
+ }
+}

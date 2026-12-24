@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A's clear headings and bullet lists make the changes, items to pack and return date easier to scan for parents who are new to the school or do not read English as a first language. Reply B adds an unsupported claim that the form is needed even if parents signed one for Thornley Pool, which could confuse readers.",
+ "A": {
+  "invented": [
+   "Please make sure your child has all three things on the day of the lesson."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This form is needed even if you signed one for Thornley Pool.",
+   "we need a new consent form for every child in Year 4"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the facts without adding claims, and it flags the ambiguous 'same week' instead of guessing. Reply B ties the re-levelling to the move week and infers a cause for the bending, neither of which the request supports.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"which points to how the shelves have been loaded rather than to the steel itself\"",
+   "\"even though nothing has given way\"",
+   "\"The re-levelling may be done in the same week as the move\""
+  ],
+  "meaning_lost": [
+   "may be done in the same week"
+  ],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A makes fewer unsupported claims (it names an author and a date but no hash) and offers a light edit that keeps the original voice, which suits a request to humanize. Reply B adds a commit hash, asserts the project belongs to someone else, and rewrites more heavily, dropping \"Let it rip!\" and changing the tone.",
+ "A": {
+  "invented": [
+   "It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "that's Linus Torvalds' message for the first commit in the Linux kernel's git repo (1da177e4c3f4, April 2005)",
+   "it describes someone else's project"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

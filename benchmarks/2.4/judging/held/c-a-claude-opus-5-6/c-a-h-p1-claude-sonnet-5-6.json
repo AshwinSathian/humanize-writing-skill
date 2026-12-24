@@ -1,0 +1,18 @@
+{
+ "prefer": "tie",
+ "reason": "Both replies carry the same facts, structure and caveats with nothing invented or lost, and both tell Tomasz what changed, where to look and that credit notes are untested. The differences are only small wording and formatting choices, such as B's bolded review items and A's clearer 'This branch joins'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

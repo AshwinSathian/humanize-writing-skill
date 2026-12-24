@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A gives the reader a clear order of action (agree downtime, check the position 6 sensor, then swap) and keeps every key point from the notes. Its main weakness is speculation about possible causes that the notes don't support, but Reply B leaves the unchecked sensor as a caveat rather than a first step.",
+ "A": {
+  "invented": [
+   "such as its supply, controls or alignment"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

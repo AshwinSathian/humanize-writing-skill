@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A makes a minimal split that keeps the original order and \"in the meantime\", and it describes its change accurately. B moves the archive sentence, so \"that\" no longer clearly refers to the full history, drops \"in the meantime\", and wrongly says its only edit was splitting one sentence.",
+ "A": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It is Linus Torvalds' first commit to the Linux kernel's git repository, from 2005.",
+   "The only edit was to split the one long sentence that hinged on a dash"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

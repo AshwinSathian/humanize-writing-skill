@@ -1,0 +1,29 @@
+{
+ "prefer": "A",
+ "reason": "A states that the golden test passes with identical output and puts the review focus and untested areas right after the summary, though it overstates the helper deletion as \"planned\". B handles that follow-up more faithfully, but it never says the golden test passed, blurs the 10,000-line threshold with \"about\", and adds its own judgement that credit notes are \"the main gap\".",
+ "A": {
+  "invented": [
+   "Deleting it is planned as a follow-up PR"
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "more than about 10,000 lines",
+   "This is the main gap."
+  ],
+  "meaning_lost": [
+   "more than 10,000 lines"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

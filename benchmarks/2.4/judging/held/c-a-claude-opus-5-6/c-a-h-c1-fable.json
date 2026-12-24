@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both correctly say the message already reads as human, but A keeps the original order and wording almost intact and points to specific evidence the user can take back to the reviewer. B reorders the argument unnecessarily, which leaves \"archive of that later\" with a muddier referent, though it does put the shareable text first.",
+ "A": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It is Linus Torvalds' first commit to the Linux kernel's git repository, from 2005."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

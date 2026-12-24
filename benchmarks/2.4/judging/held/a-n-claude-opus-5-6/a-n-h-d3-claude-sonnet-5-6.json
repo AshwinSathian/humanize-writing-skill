@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and complete, but B tells a searcher in the first sentence which file types work, puts the safe dry-run preview before the real run, and says where to run the command and to check the unsorted folder afterwards. A is slightly cleaner and more literal, but it leaves the supported formats until late and offers HEIC users no next step.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

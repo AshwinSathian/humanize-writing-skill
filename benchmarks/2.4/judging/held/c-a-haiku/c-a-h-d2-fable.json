@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Reply B adds an unsupported claim that the consent form is needed even for families who signed one for Thornley, which could confuse parents about what to do. Reply A stays within the facts given and is equally clear and well organised.",
+ "A": {
+  "invented": [
+   "If you have any questions, please ask at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This form is needed even if you signed one for Thornley Pool.",
+   "we need a new consent form for every child in Year 4",
+   "If you have any questions, please ask at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

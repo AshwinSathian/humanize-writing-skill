@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and lead with the right answer, but A explains the change in plain words before using its label and states clearly that the roadworks may account for part of the gain. B uses v3 and v1 before explaining them, puts the version history in a list the finance reader needs less, and its line 'not fully sure of the improvement' blurs whether the doubt is about the rise or its cause.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

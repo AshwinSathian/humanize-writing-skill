@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the supplied facts, and its headings let parents, including those with limited English, quickly find the coach times, what to pack and what to return. B meets the 150-200 word range, while A falls slightly short and has an email-style 'Subject:' line, but B adds an instruction about arriving on time that the office did not ask for and says 'From now on' about a change that starts on 4 February.",
+ "A": {
+  "invented": [
+   "If you need help with any of these items, please ask the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day.",
+   "From now on, lessons will take place at Eastgate Leisure Centre",
+   "If you have any questions, please visit the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

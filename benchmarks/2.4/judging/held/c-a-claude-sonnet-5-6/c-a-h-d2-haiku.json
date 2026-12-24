@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A's headings let a parent find what is changing, what to pack and what to send back at a glance, and it adds less than B, which introduces a new instruction about arriving on time. A's weakness is that it appears to fall slightly short of the 150-word minimum, while B is within range but wordier and more repetitive.",
+ "A": {
+  "invented": [
+   "If you need help with any of these items, please ask the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day.",
+   "If you have any questions, please visit the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

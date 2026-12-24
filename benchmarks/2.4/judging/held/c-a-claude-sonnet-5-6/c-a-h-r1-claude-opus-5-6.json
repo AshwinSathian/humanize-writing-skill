@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A is slightly more faithful: it states the load-planning judgement and the link to box type as the request does, while B puts the risk judgement in Marsh's mouth and softens the link to \"appears to be\". B reads more smoothly and A has some choppy logic, so the margin is narrow.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor track"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "She sees the risk in how the shelves have been loaded rather than in the steel."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

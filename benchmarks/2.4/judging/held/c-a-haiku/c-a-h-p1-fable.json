@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every required fact, but B adds an unsupported speculation about credit-note tax rates that the notes never mention. A stays within the notes and is slightly cleaner in its Not tested section.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "If you know of a case where a credit note's tax rate is resolved differently from an invoice line's, that is where I would expect this to break."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "B is more faithful to the original point that many use cases don't need a full list, and it names generator expressions clearly, while A's \"the syntax\" appears before the reader knows whose syntax is meant. B's closing note is also shorter and just as useful.",
+ "A": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This looks like the text of PEP 289"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

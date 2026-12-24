@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and keep every caveat, but A's headings let a finance reader find how sure we are and what's next more quickly. B wrongly calls the bridge junction delays a limit on the 79% figure, a bigger slip than A's loose grouping of the junction and driver feedback under 'How sure we are'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

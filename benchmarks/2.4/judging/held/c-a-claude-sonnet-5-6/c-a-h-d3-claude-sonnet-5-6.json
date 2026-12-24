@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and complete, but A puts the Python version and the PDF/JPEG-only limit (no HEIC) together before installation, so a newcomer can tell early whether the tool suits them. It is also slightly tighter, while B leaves the HEIC limitation until after the usage instructions.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

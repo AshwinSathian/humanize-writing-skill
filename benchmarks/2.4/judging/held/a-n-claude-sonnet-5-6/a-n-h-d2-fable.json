@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps to the facts given, fits the length, and sets out dates, kit and the form so they are easy to scan. B adds a reason for the new consent form and a rule about earlier Thornley Pool forms, neither of which the request states.",
+ "A": {
+  "invented": [
+   "We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Because the pool is changing, we need a new consent form for every child in Year 4.",
+   "This form is needed even if you signed one for Thornley Pool."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

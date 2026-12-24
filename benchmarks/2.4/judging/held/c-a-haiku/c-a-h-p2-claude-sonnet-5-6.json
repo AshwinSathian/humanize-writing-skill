@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both keep every tracked caveat, but A adds an unrequested fallback instruction and a settle-with-Marek step, while B stays closer to the notes and leads with the action the reader needs first.",
+ "A": {
+  "invented": [
+   "If it stays at position 6, look for a cause other than the head itself.",
+   "so that needs settling with him first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

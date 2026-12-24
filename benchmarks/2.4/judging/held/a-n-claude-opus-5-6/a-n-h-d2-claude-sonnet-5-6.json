@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A gives every fact accurately in short, plain steps, keeps \"by 11:40\", and adds almost nothing, though at about 140 words it falls slightly short of the requested 150. B meets the length, but it does so with an unsupported offer of reading help, an added instruction about earlier forms and a repetitive checklist, and it turns \"by 11:40\" into a fixed return time.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before.",
+   "if this letter is difficult to read, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

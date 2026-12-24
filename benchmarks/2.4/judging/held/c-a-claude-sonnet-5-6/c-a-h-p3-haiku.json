@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and reach the same cautious conclusion, but B puts confidence and the remaining problem ahead of the history and sets the earlier versions out in a short list, so this reader can scan it more easily. A is nearly as good, though denser, and its \"Two earlier options didn't work\" is a slightly loose summary.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

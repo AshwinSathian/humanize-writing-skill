@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and decode all the working labels, but B opens with the leading cause, its unproven status and the first action, then ends with a clear ordered plan that includes repeating the squeeze test and recording pot positions. A is nearly as good and usefully puts the sensor check before the head move, but its actions and the interpretation of the test are split across sections.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

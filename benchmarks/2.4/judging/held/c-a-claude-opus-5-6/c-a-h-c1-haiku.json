@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B stays very close to the original, keeping the first-person voice and every fact while only splitting one long sentence. A flattens the author's casual voice into impersonal prose ('This commit imports the tree without its full history'), which makes it sound more machine-written, the opposite of what was asked.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

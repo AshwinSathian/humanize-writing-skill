@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every fact and hedge from the request without adding anything, while Reply B adds an unrequested scheduling ask ('I'd like to get this scheduled soon') and placeholder greetings. Reply B reads more like a personal email, but faithfulness comes first.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "I'd like to get this scheduled soon."
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

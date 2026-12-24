@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B reads more like a neighbour wrote it, drops the strained kettle line and words the bookings link cautiously, which fits the fact that nobody has asked. A is faithful but keeps the kettle flourish and states the café connection flatly, though B's \"Plenty of people\" and softened \"may\" are slight departures from the original.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

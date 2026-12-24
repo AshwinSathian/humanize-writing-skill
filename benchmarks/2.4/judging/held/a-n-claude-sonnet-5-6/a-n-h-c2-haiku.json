@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B stays faithful to the original while reading plainly and naturally. A adds details such as swapping brackets for parentheses and not filling up memory, and turns \"as data volumes grow larger\" into \"with really large data.\"",
+ "A": {
+  "invented": [
+   "you can often switch from one to the other by changing a pair of brackets to parentheses",
+   "They don't fill up memory or push everything else out of the cache"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A stays within the facts supplied and explains the change, consent form, times and kit in short, plain sentences, though its opening is slightly repetitive. B is equally clear and puts the parents' action under a more helpful heading, but it adds a reason for the new form and a statement about earlier Thornley Pool forms that the office manager did not supply.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Because the pool is changing, we need a new consent form for every child in Year 4.",
+   "This form is needed even if you signed one for Thornley Pool."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

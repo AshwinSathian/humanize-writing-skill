@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and adds nothing, though it leaves most of the stiff, machine-like phrasing in place. B reads a little more naturally, but it has the sender's team carrying out the inspection and adds a request to schedule the work soon, neither of which the source supports.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 6,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We inspected the mobile racking in Store 2 on 9 October.",
+   "so I'd like to get this scheduled soon"
+  ],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

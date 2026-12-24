@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the point that the risk lies in how the shelves are loaded rather than in the steel, which A drops, and it reads more naturally, with the findings leading into the recommendation. A does put the decision up front, but it keeps more of the stiff phrasing.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor tracks and found no cracks. (the request does not say who did the review)",
+   "in the same week as the move (the request does not say which week)"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor tracks and found no cracks. (the request does not say who did the review)",
+   "The inspecting engineer, Helen Marsh, linked the bending to the box type (the request does not say she made this link)",
+   "in the same week as the move (the request does not say which week)"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

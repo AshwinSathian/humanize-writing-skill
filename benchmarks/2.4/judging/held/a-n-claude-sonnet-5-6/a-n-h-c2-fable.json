@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful, but A is tighter and keeps the measured technical register of the original while still reading naturally. B is slightly more faithful on \"widespread utility\", but its chatty second-person phrasing (\"you don't actually need\", \"walk through\") shifts the tone more than a shareable technical text needs.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

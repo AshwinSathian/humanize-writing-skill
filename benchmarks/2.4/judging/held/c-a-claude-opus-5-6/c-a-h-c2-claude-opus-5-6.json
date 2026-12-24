@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both rewrites keep the facts and the caveats, but B names generator expressions clearly in the second paragraph, where A leaves \"the syntax\" without a clear referent. B also stays closer to the original's point that many use cases don't need a full list, and its closing note is shorter and less lecturing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

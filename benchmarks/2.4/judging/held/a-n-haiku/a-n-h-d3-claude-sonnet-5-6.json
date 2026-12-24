@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the supplied facts and covers install, one run, dry-run and the unsorted folder. Reply B adds a JPEG-conversion recommendation and a 'check there after a run' instruction that the request does not support, and its 'From the folder that contains it' wording is confusing.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"If your receipts are in HEIC format, convert them to JPEG first.\"",
+   "\"so check there after a run\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

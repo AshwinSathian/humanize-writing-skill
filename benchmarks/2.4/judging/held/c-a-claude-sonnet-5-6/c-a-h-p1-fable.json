@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both keep every key fact and are clear to a reviewer new to the branch. A stays closer to the notes, while B adds a speculation about where the change would break and turns a tentative cleanup into the author's stated wish.",
+ "A": {
+  "invented": [
+   "Timing in production, or anywhere with the timeout on."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "If you know of a case where a credit note's tax rate is resolved differently from an invoice line's, that is where I would expect this to break.",
+   "I'd like to delete it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

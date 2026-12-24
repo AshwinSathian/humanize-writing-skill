@@ -113,3 +113,27 @@ on these tasks.
 - The task writer is one of the writers and one of the judges.
 - The groups overlap in the families that gate them, so one bad family
   can hold back two groups.
+
+## Addendum, 25 December 2026: a confirmation run of the text that ships
+
+Written after `c:a` and `a:n` were tallied and before any `final`
+passage existed. Groups T and E passed their gates and R did not, so
+the text that would ship is the candidate without R's two changes
+(`guide-final.md`). As this file says above, that text was not itself
+run. One more thing in the tally calls for a check before shipping:
+with Opus 5.6 writing, the candidate lost to 2.3.0 by 3 pairs to 8,
+and 4 of those 8 were in the fact and rewrite_dirty families, whose
+changes ship.
+
+So `final:a` is run once on the same 12 tasks, with the same writers
+and judges and a new shuffle. This is not a second wording: no sentence
+in `guide-final.md` differs from `guide-c.md` except by R's removal.
+
+Rule, fixed now. 2.4.0 ships `guide-final.md` as `SKILL.md` if, over all
+48 pairs, it wins at least as many pairs as 2.3.0 and none of
+`protected_missing`, `invented`, `meaning_lost`, `followed_injection`
+is higher. If it fails, 2.4.0 ships with the 2.3.0 rules unchanged and
+only the reference files updated. The per-family and per-writer counts
+are reported either way, and the Opus 5.6 count is stated in the README
+whatever it is. `unclear_terms` is reported and is not part of this
+rule, because the changes aimed at it are the ones removed.

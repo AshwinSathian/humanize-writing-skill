@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A keeps to the facts and fixes the clumsiest phrasing in short, clear paragraphs, though it leaves some stock lines in place. B sounds warmer and more local, but it adds claims the request does not support, such as what the volunteers are proudest of and people chatting for an hour.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so that's the part we're proudest of",
+   "ended up chatting for an hour",
+   "so more of us can pass on what we know"
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful on the figures and caveats, but A adds an unsupported ranking of the bridge junction as the worst remaining problem and carries working labels (v3, Phase B) the finance reader doesn't need. B is leaner and plainer, though \"the current version\" is slightly loose.",
+ "A": {
+  "invented": [
+   "The worst problem remaining is at the bridge junction"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

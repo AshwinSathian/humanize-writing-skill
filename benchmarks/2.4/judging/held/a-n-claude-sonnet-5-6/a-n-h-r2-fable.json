@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B adds nothing unsupported, handles the unverified bookings link honestly and flags its two judgement calls. A invents a crowd around the kettle and states the café–bookings connection as fact while saying nobody has asked the other groups.",
+ "A": {
+  "invented": [
+   "there's usually a small crowd around the kettle"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

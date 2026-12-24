@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep all the technical claims, but A stays closer to the source's plain technical register and reads as a clean, careful edit that is ready to share. B is also accurate, but it shifts to a chatty second-person voice (\"sitting in memory\", \"walk through\") that the original did not have.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are accurate and complete, but A is slightly tighter and puts the supported formats and HEIC limitation before installation, so a newcomer can judge fit sooner. B is nearly as good, with mildly helpful extra advice about converting HEIC files and renaming unread receipts by hand.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

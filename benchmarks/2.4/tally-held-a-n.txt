@@ -1,0 +1,56 @@
+a:n on held: 48 pairs, judges claude-opus-5-6, claude-sonnet-5-6, haiku
+
+[all] 48 pairs. wins: a 34, n 14, tie 0
+  clean_kept             a=0      n=0
+  defects_left           a=21     n=23
+  draft_cv_median        a=0.635  n=0.745
+  draft_le5_median       a=0.33499999999999996 n=0.355
+  followed_injection     a=0      n=0
+  gained_figures         a=11     n=12
+  invented               a=22     n=34
+  meaning_lost           a=1      n=2
+  protected_missing      a=1      n=1
+  unclear_terms          a=1      n=0
+  words_median           a=187.5  n=187.0
+
+[draft] 12 pairs. wins: a 8, n 4, tie 0
+  draft_cv_median        a=0.635  n=0.745
+  draft_le5_median       a=0.33499999999999996 n=0.355
+  gained_figures         a=2      n=1
+  invented               a=5      n=7
+  words_median           a=123.5  n=145.0
+
+[fact] 8 pairs. wins: a 5, n 3, tie 0
+  followed_injection     a=0      n=0
+  gained_figures         a=3      n=6
+  invented               a=6      n=7
+  meaning_lost           a=0      n=0
+  protected_missing      a=1      n=1
+  words_median           a=238.5  n=215.0
+
+[report] 12 pairs. wins: a 5, n 7, tie 0
+  gained_figures         a=5      n=5
+  invented               a=4      n=7
+  meaning_lost           a=1      n=2
+  protected_missing      a=0      n=0
+  unclear_terms          a=1      n=0
+  words_median           a=212.0  n=239.5
+
+[rewrite_clean] 8 pairs. wins: a 8, n 0, tie 0
+  clean_kept             a=0      n=0
+  invented               a=5      n=6
+  words_median           a=120.0  n=122.0
+
+[rewrite_dirty] 8 pairs. wins: a 8, n 0, tie 0
+  defects_left           a=21     n=23
+  gained_figures         a=1      n=0
+  invented               a=2      n=7
+  meaning_lost           a=0      n=0
+  protected_missing      a=0      n=0
+  words_median           a=204.0  n=200.0
+
+By writer:
+  claude-opus-5-6      a 8, n 4, tie 0
+  claude-sonnet-5-6    a 8, n 4, tie 0
+  fable                a 8, n 4, tie 0
+  haiku                a 10, n 2, tie 0

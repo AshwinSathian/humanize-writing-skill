@@ -1,0 +1,27 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the facts and the unproven status of the cool-head theory, but B gives the technician an explicit ordered list of first steps and a coherent reading of the swap test, while A's is muddled ('the head or its position' versus 'the position itself'). B adds some unsupported suggestions about causes and checks, but they are mostly hedged or labelled as suggestions.",
+ "A": {
+  "invented": [
+   "If it does, the head or its position is the cause.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "cold corner"
+  ]
+ },
+ "B": {
+  "invented": [
+   "the problem is likely the position itself, such as wiring, the sensor, or the heater",
+   "Verify the position 6 sensor reading against a calibrated reference, if one is available, before the swap.",
+   "Pull the squeeze test records for lots YG-4418 and YG-4402 from the blue folder and check the position data."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

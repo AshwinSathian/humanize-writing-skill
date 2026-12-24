@@ -1,0 +1,26 @@
+{
+ "prefer": "B",
+ "reason": "B gives the reader a clear order of first actions and states the swap-test logic correctly, though it adds some speculative possible causes. A garbles the key inference by saying that if the fault follows the head, \"the head or its position is the cause\", which would mislead someone new to the work.",
+ "A": {
+  "invented": [
+   "If it does, the head or its position is the cause.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the head or its heating is the cause",
+   "the problem is likely the position itself, such as wiring, the sensor, or the heater",
+   "Verify the position 6 sensor reading against a calibrated reference, if one is available",
+   "check the position data"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

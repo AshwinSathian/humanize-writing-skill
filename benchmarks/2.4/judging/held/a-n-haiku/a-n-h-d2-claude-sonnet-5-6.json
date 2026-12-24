@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the facts supplied, while Reply B adds an unsupported instruction about signing the form even if a parent has signed one before. B's checklist layout is somewhat clearer, but faithfulness comes first.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before.",
+   "We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

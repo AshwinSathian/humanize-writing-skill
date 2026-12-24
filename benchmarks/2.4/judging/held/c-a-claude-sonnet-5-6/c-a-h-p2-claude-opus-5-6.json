@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful, but A puts both first actions up front, including checking the position 6 sensor before the head is moved, so the technician sees early that the cold reading is unverified. B repeats the Marek downtime point and leaves the sensor caveat until near the end.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

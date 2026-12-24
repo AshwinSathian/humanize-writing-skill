@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the notes and briefly explains the two dropped changes. B says drivers prefer the new timetable \"to the earlier changes we tried\", a comparison the notes don't support and one that points to changes B never describes.",
+ "A": {
+  "invented": [
+   "The worst remaining delays are between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "most of those prefer the new timetable to the earlier changes we tried"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "the earlier changes we tried"
+  ]
+ }
+}

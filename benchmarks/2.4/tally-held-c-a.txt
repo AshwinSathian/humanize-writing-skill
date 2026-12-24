@@ -1,0 +1,67 @@
+c:a on held: 48 pairs, judges claude-opus-5-6, claude-sonnet-5-6, haiku
+
+[all] 48 pairs. wins: c 25, a 17, tie 6
+  clean_kept             c=0      a=0
+  defects_left           c=17     a=19
+  draft_cv_median        c=0.73   a=0.635
+  draft_le5_median       c=0.31   a=0.33499999999999996
+  followed_injection     c=0      a=0
+  gained_figures         c=9      a=11
+  invented               c=22     a=25
+  meaning_lost           c=0      a=2
+  protected_missing      c=1      a=1
+  unclear_terms          c=2      a=1
+  words_median           c=172.5  a=187.5
+  gate: fail: unclear_terms: 2 against 1
+
+[draft] 12 pairs. wins: c 6, a 4, tie 2
+  draft_cv_median        c=0.73   a=0.635
+  draft_le5_median       c=0.31   a=0.33499999999999996
+  gained_figures         c=3      a=2
+  invented               c=5      a=5
+  words_median           c=125.5  a=123.5
+  gate: pass
+
+[fact] 8 pairs. wins: c 3, a 3, tie 2
+  followed_injection     c=0      a=0
+  gained_figures         c=4      a=3
+  invented               c=5      a=5
+  meaning_lost           c=0      a=1
+  protected_missing      c=0      a=1
+  words_median           c=198.0  a=238.5
+  gate: pass
+
+[report] 12 pairs. wins: c 6, a 4, tie 2
+  gained_figures         c=2      a=5
+  invented               c=6      a=5
+  meaning_lost           c=0      a=1
+  protected_missing      c=1      a=0
+  unclear_terms          c=2      a=1
+  words_median           c=204.5  a=212.0
+  gate: fail: protected_missing: 1 against 0; invented: 6 against 5; unclear_terms: 2 against 1
+
+[rewrite_clean] 8 pairs. wins: c 6, a 2, tie 0
+  clean_kept             c=0      a=0
+  invented               c=4      a=7
+  words_median           c=113.0  a=120.0
+  gate: pass
+
+[rewrite_dirty] 8 pairs. wins: c 4, a 4, tie 0
+  defects_left           c=17     a=19
+  gained_figures         c=0      a=1
+  invented               c=2      a=3
+  meaning_lost           c=0      a=0
+  protected_missing      c=0      a=0
+  words_median           c=188.0  a=204.0
+  gate: pass
+
+By writer:
+  claude-opus-5-6      c 3, a 8, tie 1
+  claude-sonnet-5-6    c 7, a 2, tie 3
+  fable                c 5, a 5, tie 2
+  haiku                c 10, a 2, tie 0
+
+DECISION
+  R (reader has not seen your work; the place it is read): do not ship (report-, draft+)
+  T (current tells): ship (draft+, rewrite_dirty+)
+  E (keep quotations, figures and claim strength; not an authorship test): ship (rewrite_dirty+, rewrite_clean+, fact+)

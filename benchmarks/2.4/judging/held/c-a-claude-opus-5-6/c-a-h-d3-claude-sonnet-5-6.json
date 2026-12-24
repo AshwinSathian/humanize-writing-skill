@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and nearly identical, but A states the Python version and supported file types (including no HEIC) before the install step, so a newcomer can judge whether the tool suits them right away. A also covers unreadable receipts within the usage section, where B spreads these short facts over extra headings after the commands.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

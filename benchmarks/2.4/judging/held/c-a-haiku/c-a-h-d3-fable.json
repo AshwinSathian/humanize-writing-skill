@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are accurate and cover the required facts, but Reply A invents a sample input filename (`scan_0042.pdf`) that the request never gives. Reply B stays within the facts and states requirements and the unsorted-folder behaviour more clearly.",
+ "A": {
+  "invented": [
+   "A scan called something like `scan_0042.pdf` comes out as:"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are accurate and cover every fact, but A is tighter and puts the supported file types up front under Requirements, so a newcomer can judge fit before installing. B explains the example paths a little more fully, but it leaves the file-type limits until after usage and adds unrequested filler advice about converting HEIC files and renaming by hand.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

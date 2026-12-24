@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both rightly say a person wrote it, but A's optional edit only splits the long sentence and keeps the content and voice. B's rewrite drops \"Let it rip!\" and the first-person stance, and changes \"infrastructure\" to \"tooling\", flattening the text the reader wanted back.",
+ "A": {
+  "invented": [
+   "It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "that's Linus Torvalds' message for the first commit in the Linux kernel's git repo (1da177e4c3f4, April 2005)",
+   "people recognize it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

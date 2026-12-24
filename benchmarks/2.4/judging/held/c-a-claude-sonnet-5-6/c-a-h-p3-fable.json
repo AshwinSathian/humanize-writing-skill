@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B states the key uncertainty correctly, saying the rise could come from the timetable, the roadworks ending, or both, while A's \"how much of the gain\" and \"the two effects\" assume the timetable change contributed. B's \"unchanged\" goes slightly beyond the notes, but it matters less for a reader judging how sure the improvement is.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "can't say v3 caused the rise"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst delays are unchanged."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

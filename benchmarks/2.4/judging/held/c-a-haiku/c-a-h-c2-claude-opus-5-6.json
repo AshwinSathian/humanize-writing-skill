@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both humanize the passage faithfully, but Reply A adds an unsupported early-2000s date for the author, while Reply B hedges its PEP 289 identification without adding dates or other claims.",
+ "A": {
+  "invented": [
+   "This passage appears to come from PEP 289",
+   "written by a person in the early 2000s"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This looks like the text of PEP 289"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

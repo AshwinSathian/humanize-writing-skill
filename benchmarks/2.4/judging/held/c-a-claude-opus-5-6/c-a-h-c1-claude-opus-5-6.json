@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both replies rightly say a person wrote this and advise leaving it alone, but A keeps the historic message verbatim and gives the reader a short note to send the reviewer. B undercuts its own advice by offering a reworded version of a well-known commit message that needed no changes.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git repository (1da177e4c3f4, April 2005), years before AI writing tools existed.",
+   "This is Linus's original 2005 commit message for the initial Linux git import (1da177e4c3f4)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005, long before AI writing tools."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}
