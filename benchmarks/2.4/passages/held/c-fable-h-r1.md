@@ -1,0 +1,5 @@
+Three bays in the north aisle of Store 2 are over the shelf load limit. The inspecting engineer, Helen Marsh, recommends moving at least 36 boxes to the ground-level shelves, which are rated for 400 kg. "I would not add another box to those bays until they have been re-levelled," she said. The re-levelling may be done in the same week, but no date has been booked.
+
+The mobile racking was inspected on 9 October. Each steel shelf carries a load of up to 240 kg, and most bays were within that limit. The boxes in the three bays that were not hold glass plate negatives, which weigh roughly twice as much as paper files of the same size. The shelves in those bays are bending, and an overloaded shelf can bend long before it fails. The bending is associated with the box type, though the inspector could not rule out an installation fault. The risk comes from the load plan, not from the steel.
+
+The wear pattern on the floor tracks was also reviewed, and no cracks were found. The other bays stay as they are, and nothing else changes.
