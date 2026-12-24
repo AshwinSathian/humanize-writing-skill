@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and cover the three questions, but A names the two dropped options and why they failed, which explains why the current timetable is the one in use. B refers only to \"earlier changes we tried\", which leaves the reader without that context.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

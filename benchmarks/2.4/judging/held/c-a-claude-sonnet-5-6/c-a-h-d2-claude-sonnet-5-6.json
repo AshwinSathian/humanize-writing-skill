@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A meets the 150 to 200 word limit, while B comes in at about 140 words even with a redundant sentence about signing the form. A's small additions, an offer of help and a gloss on the consent form, are low-risk and useful to new families and those reading in a second language, though its third action step repeats the kit list.",
+ "A": {
+  "invented": [
+   "This form gives permission for your child to go swimming.",
+   "if you need help to understand this letter or the form, please speak to us at the school office"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

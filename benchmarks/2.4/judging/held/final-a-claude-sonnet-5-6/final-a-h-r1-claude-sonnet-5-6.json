@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both keep all the key facts, but A says \"The boxes are being redistributed\" as though the move were already under way, when the head of collections still has to approve it. B opens clearly with the finding and recommendation and keeps the move as a proposal, though it retains more of the stilted phrasing.",
+ "A": {
+  "invented": [
+   "The boxes are being redistributed, not taken off the racking altogether."
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

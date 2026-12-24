@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both cover the change, the join risk and the untested credit notes clearly, but B states in the author's voice that the export was not tested with the production timeout in place, which the notes only hint at. A stays closer to the notes and also records the rejected 120 s timeout option, which B omits.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "I also haven't tested the export with the production timeout in place."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

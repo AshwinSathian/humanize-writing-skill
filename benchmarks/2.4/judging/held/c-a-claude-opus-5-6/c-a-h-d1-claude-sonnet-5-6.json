@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and nearly identical, but A bolds the actual actions (the 15:15 cut-off and the DL-27 label), so someone skimming on a phone gets what to do from the bold text alone. B bolds only topic labels, and its Bay 2 line says the same thing twice.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

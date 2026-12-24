@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "The message is human-written and already specific and plain, so B rightly leaves it alone, explains why, and offers to look at any line the reviewer names. A reaches the same verdict but still rewrites a sentence that had no real fault, smoothing the author's voice, and its claim of 'nothing else changed' is slightly off because it also reworded the dash clause and dropped a comma.",
+ "A": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds's commit message from April 2005, the first commit in the Linux kernel's git history"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

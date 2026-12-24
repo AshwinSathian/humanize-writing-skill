@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both cover the result, the roadworks caveat, the Saturday gap and the unapproved route 22 plan, but B adds a claim about what drivers compared v3 with and files the bridge junction and driver feedback under 'How sure we are', where they don't belong. A stays slightly closer to the notes and explains the labels it uses, though 'v3' and 'Phase B' are unnecessary for this reader and 'worst' is a small overstatement.",
+ "A": {
+  "invented": [
+   "The worst problem remaining is at the bridge junction"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "most of those prefer the new timetable to the earlier versions"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

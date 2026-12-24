@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies correctly decline to humanize a human-written message and explain why, but B also gives the user a concrete, minimal edit (splitting the long sentence) that answers the reviewer's concern. A adds an unsupported commit hash.",
+ "A": {
+  "invented": [
+   "\"1da177e4c3f4, April 2005\"",
+   "\"Linus Torvalds' message\"",
+   "\"years before AI writing tools existed\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005, long before AI writing tools.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep all the technical claims, but A stays closer to the original's measured documentation register and reads cleanly. B shifts into a chatty second-person voice (\"sitting in memory\", \"You just want to walk through\") that the person did not ask for, and it slightly inflates wording such as \"well ahead\" and \"look so much like\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and keep every caveat, but A's headed sections (what changed, how sure we are, what's next) map directly onto the reader's three questions, while B's paragraph on the bridge junction adds a 'most time lost' claim the notes don't support.",
+ "A": {
+  "invented": [
+   "The worst delays are still between 17:00 and 18:00 at the bridge junction"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the bridge junction between 17:00 and 18:00 is still where buses lose the most time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

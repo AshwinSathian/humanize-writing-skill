@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the original's claims and technical register while smoothing the prose, whereas B loosens some wording (\"a lot faster\", \"turn up all over Python code, and for good reason\") and shifts to a chattier second-person voice the source doesn't have. B sounds slightly more casual and is more direct that the original wasn't AI-written, but both give the same useful advice on citation and dated performance claims.",
+ "A": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It's from [PEP 289](https://peps.python.org/pep-0289/), Raymond Hettinger's proposal that added generator expressions to Python."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

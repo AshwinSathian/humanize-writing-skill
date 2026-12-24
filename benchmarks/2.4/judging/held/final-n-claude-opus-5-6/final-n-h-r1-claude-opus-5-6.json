@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A opens with the finding and the move the reader must approve, and it stays within the source facts. B reads slightly more naturally, but it adds an unsupported assurance that nothing has given way and holds the recommendation until the third paragraph.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so this needs dealing with even though nothing has given way"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

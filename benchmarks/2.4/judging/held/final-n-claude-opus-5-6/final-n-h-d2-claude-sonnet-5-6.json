@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A gives every fact accurately, including \"back by 11:40\", in short plain sentences, with the deadline near the top and helpful glosses for \"consent form\" and \"coach\". B is also clear, but it adds an unsupported instruction about earlier forms, turns \"by 11:40\" into a fixed time, and pads the note with a checklist that repeats itself and blurs the 29 January deadline.",
+ "A": {
+  "invented": [
+   "if you need help reading this letter or the form, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before.",
+   "if this letter is difficult to read, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

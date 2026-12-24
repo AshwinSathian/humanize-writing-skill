@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and nearly identical, but A states the supported formats in the opening line, so a searcher can judge fit at once, and it tells HEIC users what to do. B is slightly leaner and leads with the basic command, but mentions PDF/JPEG only in the usage section and leaves HEIC users without a next step.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the request and opens with the recommendation the head of collections has to approve. A reads somewhat more naturally, but it credits Marsh with the floor track review, which the request does not say, and adds that the steel \"appears sound\".",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor tracks and found no cracks.",
+   "The steel itself appears sound"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

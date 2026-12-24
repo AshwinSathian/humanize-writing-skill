@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and readable, but A's headings ('How sure we are', 'What's next') map directly onto the three questions Graham asked. A's one unsupported rationale ('to help buses absorb delays') is minor, and B has a similar small overstatement ('worst remaining delays').",
+ "A": {
+  "invented": [
+   "to help buses absorb delays"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst remaining delays are between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

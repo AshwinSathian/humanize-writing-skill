@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B makes no offers or claims beyond the request, while Reply A adds a promise of help with the letter and form that the school did not ask for. Both cover the same facts clearly, and B is simpler for readers who are new to the school or do not read English as a first language.",
+ "A": {
+  "invented": [
+   "If you need help to understand this letter or the form, please speak to us at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

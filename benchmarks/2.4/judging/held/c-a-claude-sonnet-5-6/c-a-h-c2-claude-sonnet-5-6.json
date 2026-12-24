@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A gives a faithful, plain version that can be shared as is. B's body is nearly identical, but it opens with a preface the reader has to delete, which includes an attribution the request never gives (though its note that the original already reads as human is useful).",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is PEP 289's rationale"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

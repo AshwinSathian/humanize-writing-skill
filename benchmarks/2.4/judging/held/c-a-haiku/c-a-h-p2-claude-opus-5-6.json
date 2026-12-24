@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every key fact and the uncertainty markers, but B adds a squeeze-test repeat procedure the notes never mention and calls position 6 the \"most likely cause\" where the notes say \"best guess.\" A stays closer to the notes while giving the same priorities in a clear order.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "\"repeat the squeeze test and note which position each failed pot came from\"",
+   "\"the most likely cause of the lifting lids is that the sealing head at position 6 on line 2 is running cool\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

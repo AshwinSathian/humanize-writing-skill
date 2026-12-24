@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and keep every caveat, but B serves an outside reviewer better: it separates what changed from the cause and says what to check in the tax_rates join (same rate, no dropped or duplicated lines), where A only names the join. B's extra guidance is a review request rather than a factual claim, though it goes slightly beyond the notes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

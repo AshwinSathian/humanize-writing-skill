@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and keep every caveat, but B is easier to scan and gives a payments reviewer a concrete second place to check (whether the join picks the same rate and can't drop or duplicate lines), phrased as a request rather than a claim. A is slightly tighter but points only to credit notes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

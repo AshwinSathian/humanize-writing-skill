@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every caveat and the roadworks timing accurate, and explains each working label. Reply B garbles the roadworks timing ('ended the same week it started'), which weakens the key point about whether the timetable caused the rise.",
+ "A": {
+  "invented": [
+   "Ashwin\" (sign-off name, not in the request; it comes from account context)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "\"Roadworks on Canal Street ended the same week it started\""
+  ],
+  "meaning_lost": [
+   "\"can't say v3 caused the rise\" (the timing link to the timetable start is garbled)"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

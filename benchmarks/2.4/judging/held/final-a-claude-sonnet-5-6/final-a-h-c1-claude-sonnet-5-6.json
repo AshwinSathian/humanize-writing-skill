@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "Both rightly leave the message unchanged and give the same attribution and date from outside the request. B gives somewhat more concrete evidence to answer the reviewer, while A is tighter and its closing offer is slightly more relevant than B's guess that the user is using the text as a model.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' initial commit message for the Linux git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git history, written in April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

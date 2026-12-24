@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B keeps to the facts and reads plainly, while A adds unsupported claims about pride, hour-long chats and the purpose of the rota. A sounds warmer and more local, but it also keeps the slogan ending and the 'not a service' line.",
+ "A": {
+  "invented": [
+   "so that's the part we're proudest of",
+   "ended up chatting for an hour",
+   "as much as a machine to fix",
+   "so more of us can pass on what we know"
+  ],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

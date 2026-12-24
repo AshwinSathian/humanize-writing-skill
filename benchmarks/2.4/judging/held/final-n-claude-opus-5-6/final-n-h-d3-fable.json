@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Both cover every fact and are easy to follow, but A stays strictly within the facts and is tighter, putting the supported formats up front where a searcher can judge fit. B adds small pieces of unrequested advice (convert HEIC to JPEG, rename by hand) and spreads short content over more headings, though its explanation of the two folders is slightly clearer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so convert those to JPEG first",
+   "You can then rename those by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

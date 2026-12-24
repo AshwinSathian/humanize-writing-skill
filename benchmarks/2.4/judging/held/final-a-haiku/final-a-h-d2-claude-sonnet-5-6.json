@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A meets the 150–200 word requirement (about 165 words), while Reply B is closer to 130 and falls short. A also adds a permission-form gloss and an offer of help with reading, which suit families who don't read English as a first language, though the help offer goes slightly beyond the request.",
+ "A": {
+  "invented": [
+   "\"or if you need help reading this letter or the form, please speak to us at the school office. We are happy to help.\"",
+   "\"The coach (bus)\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

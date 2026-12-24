@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A has a title that shows the change and date at once, and groups the parents' two tasks in a numbered list with the return deadline near the top. B's headings are also easy to scan, but it adds a reason for the new form that the request does not give, and A's slightly choppy, repetitive opening is a smaller flaw.",
+ "A": {
+  "invented": [
+   "please sign it even if you signed one for Thornley Pool",
+   "If you have any questions, please ask at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Because the pool is changing, we need a new consent form for every child in Year 4.",
+   "This form is needed even if you signed one for Thornley Pool.",
+   "If you have any questions, please ask at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

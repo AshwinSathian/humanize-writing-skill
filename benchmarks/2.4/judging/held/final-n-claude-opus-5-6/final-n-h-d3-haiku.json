@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both cover every fact, but A puts the original-files guarantee and supported formats near the top, where a stranger deciding whether the tool suits them will look, and it introduces the example filename clearly. B adds unrequested advice to convert HEIC to JPEG, shows the example name without a label, and spreads short facts over more sections.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "convert them to JPEG first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

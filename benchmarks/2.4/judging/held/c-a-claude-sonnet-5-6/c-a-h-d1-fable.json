@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B groups the two Bay 4 rules under a clear heading and keeps the unchanged Bay 2 time separate, which is easier to scan on a phone. A mixes Bay 2 into the list of changes and adds a claim about both shifts that the request doesn't state.",
+ "A": {
+  "invented": [
+   "This applies to both shifts."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

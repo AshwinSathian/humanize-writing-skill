@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and complete, but B groups the Bay 4 actions together and keeps the unchanged Bay 2 time separate, while A lists 'Bay 2 collections stay at 17:00' under 'What's changing', which could confuse someone skimming on a phone. B also leads with the change itself and avoids the decorative emoji and scattered bolding.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

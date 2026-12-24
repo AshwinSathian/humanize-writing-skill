@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and contain everything needed to install and run the tool. B is slightly easier for a newcomer: clear headings, an explanation of the two paths in the command, and practical next steps for HEIC and unreadable files that follow from the facts without adding claims about the tool.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

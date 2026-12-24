@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and cover the same facts, but A gives the untested credit notes their own bold \"Not tested\" line and separates what changed under clear headings, so a reviewer new to the work finds all three things he needs faster. B is slightly tighter, but it splits the credit-note gap across two sections and has no explicit untested label.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

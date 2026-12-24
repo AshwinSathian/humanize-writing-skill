@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies rely on the same unsupported attribution to Linus Torvalds and April 2005, but A also gives the reader a lightly revised version of the message, which is closer to the requested humanizing. B offers no revised text.",
+ "A": {
+  "invented": [
+   "\"It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005\"",
+   "\"long before AI writing tools\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"This is Linus Torvalds' first commit to the Linux kernel's git repository, from April 2005\"",
+   "\"long before AI writing tools existed\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

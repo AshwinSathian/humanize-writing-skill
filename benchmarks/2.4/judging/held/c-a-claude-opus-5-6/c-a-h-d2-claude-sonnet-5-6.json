@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A meets the 150-200 word limit (about 180 words) and explains the consent form in plain words, which helps new families and those with limited English, though its offer of help understanding the letter goes slightly beyond the brief. B is accurate and clean but falls short at about 140 words, and its line about signing the new form is repetitive and oddly placed after the numbered steps.",
+ "A": {
+  "invented": [
+   "if you need help to understand this letter or the form, please speak to us at the school office"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

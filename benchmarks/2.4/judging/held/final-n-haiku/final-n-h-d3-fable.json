@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Both replies cover the request's facts clearly, but B adds advice the request does not support: converting HEIC files to JPEG and renaming unsorted receipts by hand. A stays within the supplied facts and is equally clear for a reader arriving from a search.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so convert those to JPEG first",
+   "You can then rename those by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and nearly identical in content, but B lists the Python version and supported file types before the install step, so a stranger can judge fit sooner, and it states exactly where renamed and unreadable files end up. A's before-and-after example is helpful, but it relies on a made-up input filename and leaves the HEIC limit until near the end.",
+ "A": {
+  "invented": [
+   "A scan called something like `scan_0042.pdf` comes out as:"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

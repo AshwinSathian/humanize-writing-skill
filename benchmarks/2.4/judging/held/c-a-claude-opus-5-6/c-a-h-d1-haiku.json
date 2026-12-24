@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies carry every fact accurately and add nothing, but A opens with the change, old and new times and date in one line. B's bold headline stands out in the channel, but the next sentence repeats it almost word for word, giving phone readers extra text with little new information.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

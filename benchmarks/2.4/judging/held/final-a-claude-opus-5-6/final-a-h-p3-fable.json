@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful on the figures and caveats, and both slightly overstate the bridge junction problem. B says more directly that the rise can't be credited to the timetable change and keeps the cautions separate from the remaining problem, while A oddly lists the junction delays as a limit on the 79% figure; B's unfilled name placeholder is a minor flaw.",
+ "A": {
+  "invented": [
+   "The worst delays are also still there, between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the bridge junction between 17:00 and 18:00 is still where buses lose the most time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are accurate and complete, but B puts the Python version and file-format limits together up front so a newcomer can quickly judge fit, and it adds no made-up original filename. The difference is small.",
+ "A": {
+  "invented": [
+   "A scan called something like `scan_0042.pdf` comes out as"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

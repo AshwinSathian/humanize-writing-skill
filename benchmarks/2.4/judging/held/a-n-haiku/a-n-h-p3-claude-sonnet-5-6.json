@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every caveat from the notes and avoids the working labels (v3, Phase B) that Graham would have to decode, so it reads more clearly for a finance manager who has never seen the timetable work. Reply B is also faithful but adds a few embellishments and relies on the 'v3' label.",
+ "A": {
+  "invented": [
+   "Driver feedback is encouraging"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst problem remaining is at the bridge junction",
+   "bunched together further along the route"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

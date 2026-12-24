@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B stays within the notes, while Reply A adds an unsupported reason for the four-minute change. Both keep every caveat and next step, and Reply A's headings are only a small clarity advantage.",
+ "A": {
+  "invented": [
+   "to help buses absorb delays"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

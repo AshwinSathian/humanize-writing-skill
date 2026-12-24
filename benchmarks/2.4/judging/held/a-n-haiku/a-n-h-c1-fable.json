@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies correctly judge the text as human-written and make only light edits, but both attribute it to Linus Torvalds in 2005, which the request does not support. Reply B adds an even more specific unsupported date (April 2005) and misdescribes its sentence as containing a dash, so Reply A is more faithful and accurate.",
+ "A": {
+  "invented": [
+   "That message is the first commit in the Linux kernel's git history, written by Linus Torvalds in 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

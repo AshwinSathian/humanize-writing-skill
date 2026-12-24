@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and contain the same facts. A is slightly easier for a newcomer deciding whether the tool suits them, because the Python version and supported file types, including the HEIC limitation, are gathered under Requirements before installation.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

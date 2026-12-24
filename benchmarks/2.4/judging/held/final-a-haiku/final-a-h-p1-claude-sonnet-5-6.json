@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every caveat and are clear for the reviewer, but B adds a 'look hardest' pointer to the join that the notes never mention, while A sticks to what the notes support.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "The join on `tax_rates`, which replaces the per-line lookup."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

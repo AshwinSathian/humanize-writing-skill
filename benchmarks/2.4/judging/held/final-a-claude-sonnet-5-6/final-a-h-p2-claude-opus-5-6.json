@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and complete, but B states early that the cause is unconfirmed, names the first action, and gives a clean ordered next-steps list without extra advice. A is also clear, but adds its own guidance on sequencing and on how to judge the head move, and is a little more repetitive.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

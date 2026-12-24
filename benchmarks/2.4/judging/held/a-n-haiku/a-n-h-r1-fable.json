@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both replies drop the 'rebalancing' framing and the 'load plan' point, but B adds an unsupported conclusion that the steel is sound and the problem is how the shelves were loaded, which conflicts with the inspector's unresolved installation-fault caveat. A stays closer to the source facts and avoids that invented claim.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [
+   "may be done in the same week"
+  ],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"The steel itself appears sound, and the problem is how the shelves have been loaded.\""
+  ],
+  "meaning_lost": [
+   "may be done in the same week"
+  ],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

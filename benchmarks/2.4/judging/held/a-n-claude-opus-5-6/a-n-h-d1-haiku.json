@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both carry every fact, but A's headline gives the new time and date at a glance, which suits staff reading on a phone. B lists the unchanged Bay 2 time under \"What's changing\", which could mislead newer staff, and its emoji and scattered bold add clutter.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

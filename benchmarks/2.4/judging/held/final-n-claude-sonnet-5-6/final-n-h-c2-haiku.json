@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the original and adds nothing, while still reading plainly. A is livelier but adds a brackets-to-parentheses instruction and cache and memory detail that the source doesn't give, though B's \"had been heavily optimized\" slightly blurs the order of events.",
+ "A": {
+  "invented": [
+   "you can often switch from one to the other by changing a pair of brackets to parentheses",
+   "They don't fill up memory or push everything else out of the cache"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

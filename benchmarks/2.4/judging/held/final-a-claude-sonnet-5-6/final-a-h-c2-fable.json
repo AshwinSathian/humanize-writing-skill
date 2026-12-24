@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the original, keeping the point that experience has shown list comprehensions to be useful and that their syntax is \"similar\". A flattens the first into a bare statement that they are used throughout Python, while both read about equally naturally.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

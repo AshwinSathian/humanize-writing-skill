@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A makes a light, faithful edit that keeps the original's technical register, and its short note usefully and correctly says the passage is PEP 289's rationale and already reads as human-written. B is clean and ready to paste, but its chattier second-person phrasing (\"you don't actually need\", \"looks so much like\") shifts the tone and emphasis of the original more than necessary.",
+ "A": {
+  "invented": [
+   "This is PEP 289's rationale"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

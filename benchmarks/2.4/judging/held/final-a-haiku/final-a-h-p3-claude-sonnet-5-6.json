@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Reply B's 'How sure we are' and 'What's next' headings map directly onto Graham's three questions, and it keeps every caveat from the notes. Reply A is also faithful but calls the bridge junction the 'worst' problem, which the notes do not say.",
+ "A": {
+  "invented": [
+   "The worst problem remaining is at the bridge junction between 17:00 and 18:00"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

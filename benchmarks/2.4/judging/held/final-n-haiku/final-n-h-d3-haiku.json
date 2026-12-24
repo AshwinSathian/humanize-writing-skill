@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the supplied facts and explains the example name clearly for a stranger. Reply B adds an instruction to convert HEIC files to JPEG, which the request does not support, and opens with a bare filename that is harder to read as an example.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "convert them to JPEG first",
+   "receiptsort only writes copies to the output folder"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

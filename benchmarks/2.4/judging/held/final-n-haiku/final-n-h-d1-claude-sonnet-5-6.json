@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and scannable for a phone reader, with the same facts and the same structure. A is slightly preferable because it uses the request's own wording ('the carrier') where B adds 'Our carrier', a small possessive the request does not state.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

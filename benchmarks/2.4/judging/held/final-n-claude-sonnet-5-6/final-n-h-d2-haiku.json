@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "B adds a task the office manager never asked for (labelling the swimming kit), which parents would take as a school requirement. A's additions are minor, and its clear headings make the changes, kit list and form deadline easy to find.",
+ "A": {
+  "invented": [
+   "keep it for your records",
+   "Because the lessons are at a new pool, we need a new consent form for every child."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please label your child's swimming kit with their name so it is easy to find."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

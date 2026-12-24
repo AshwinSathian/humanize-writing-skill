@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every point in the notes and adds only light, reasonable next-step suggestions. Reply B is more structured, but it invents specifics such as checking supply, controls or alignment at position 6, and an independent temperature reference.",
+ "A": {
+  "invented": [
+   "If it stays at position 6, look for a cause at that position.",
+   "ideally before the swap"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the sealing head at position 6 is running cool on one side",
+   "Check the position 6 sensor against an independent temperature reading.",
+   "look at what stays behind at that position, such as its supply, controls or alignment",
+   "ideally before the swap"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

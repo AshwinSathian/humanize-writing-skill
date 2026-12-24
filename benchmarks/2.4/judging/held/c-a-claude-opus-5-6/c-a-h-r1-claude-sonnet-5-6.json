@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the key facts, but A adds an unsupported claim that the boxes are not being taken off the racking altogether, and words the move as already under way when it still needs the reader's approval. B stays closer to the source and opens with the main finding and recommendation, though it is slightly less explicit that the 36 boxes come from the three overloaded bays.",
+ "A": {
+  "invented": [
+   "The boxes are being redistributed, not taken off the racking altogether."
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

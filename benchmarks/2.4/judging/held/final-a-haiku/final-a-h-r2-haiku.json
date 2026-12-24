@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every fact, the quote, and the key caveats. Reply A removes more of the machine-style phrasing, dropping the slogan 'One screw at a time' and rewording the 'neighbour, not a service' contrast, while Reply B keeps both.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

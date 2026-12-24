@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both keep the facts and the quote and remove the machine-sounding lines, but A stays closer to the source, while B adds that people chatted \"usually\" around the kettle and that \"some\" became volunteers, and blurs the microwave rule into \"can't take\". A's \"we\" also sounds more like a local wrote it, and its notes disclose the line it cut.",
+ "A": {
+  "invented": [
+   "Some picked up new skills too."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "usually around the kettle",
+   "Some have ended up volunteering."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful on the figures, the roadworks caveat and the unapproved route 22 plan, but A is easier for a finance reader to scan, with the numbers set against the target and the remaining problem in its own section. B files the bridge junction problem and driver feedback under \"How sure we are\", where they don't belong, and adds a comparison with \"the earlier versions\" that the notes don't state.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "most of those prefer the new timetable to the earlier versions"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

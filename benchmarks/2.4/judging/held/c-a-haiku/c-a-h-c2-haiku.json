@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays faithful to the source, while Reply B overstates the performance shift by claiming the gap has closed even though generator expressions still perform better on larger data. Both are clear, so faithfulness decides it.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"clearly ahead\"",
+   "\"That gap has closed.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

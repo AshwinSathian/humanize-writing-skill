@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and clear, but B separates what changed, where to look and what is untested under clearer headings, with an explicit \"Not tested\" line. A is slightly tighter but adds a statement about production testing that the notes don't make, and it has no distinct heading for what changed.",
+ "A": {
+  "invented": [
+   "I haven't tested the export in production."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -138,3 +138,59 @@ AI-assisted samples (`voice.md`).
 **What was declined.** The phrase catalog, the unsourced thresholds,
 the 32-of-40 rubric, presets, the multi-agent pipeline, and scripts as
 mandatory gates: this skill has to work as text alone.
+
+## 7. December 2026 re-survey
+
+Read 25 December 2026 by a research agent using `gh` and the
+repositories' own files. Star counts are from the GitHub API that day.
+"Words" is `wc -w` on the file a use loads.
+
+| Skill | State | Does well | Does poorly |
+|---|---|---|---|
+| [blader/humanizer](https://github.com/blader/humanizer) | 84,163 stars, version 5.0.2, 3,546 words | 5.0.0 puts a "What to protect" block above every pattern: quotations copied exactly, figures kept, and "the distinction between a cause and a correlation, a plan and a promise, an attempt and a result". 4.1.0 leaves informal human text alone unless two unrelated problems appear, after its own test found 3.1.0 changed 7 of 8 informal human controls ("Worst. Service. Ever." became "Terrible service."). Checks its rewrite for tics it added | 4.0.0 reversed its rule against adding facts: "you can add a fact you know to be true even when the draft and supplied sources don't mention it". The pull request says "no model eval". An issue objecting to it was closed as by design. Its own examples were reported as adding facts |
+| [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | 7,023 stars, version 3.43.0, 6,006 words plus a 26,365-word reference | Publishes that its own detector "cannot reliably separate machine text from human text" (paragraph ROC-AUC 0.534 on its corpus), and that one rule fired on 15 of 301 essays by English learners against 2 of 301 matched others | The word list is still the bulk. In one outside comparison it kept claims best (1 changed) and left 51 of 66 tells |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | 19,816 stars, no commit since March, 59 open issues | Short | Its 35-of-50 self-score had no effect in another project's ablation (every paired difference 0.00). Issues report examples that cut the word carrying the logic ("Move faster. Your competition is.") |
+| [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | 14,397 stars, no commit since September | Minimum-change editing, as before | A bare banned word, "harness", flags "test harness" |
+| [theclaymethod/unslop](https://github.com/theclaymethod/unslop) | 1,386 stars, unchanged since the commit reviewed in §6 | As §6 | An issue notes its README is written in the habits it removes |
+| [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer) | 158 stars, 3,646 words | The best evidence of any tool read: frozen before its test texts were generated, 56 texts, four or five judges from more than one vendor, invented facts checked by hand. Reports a tie with blader on "reads human" and says so. An interview mode asks the writer up to five questions when "anyone with the same one-line request" could have written the draft | Model judges only; the interview was tested against a simulated writer |
+| [illien-dev/quiron](https://github.com/illien-dev/quiron) | 98 stars, 5,391 words | Counts overshoot as a failure: "Told to write like a person, a model tends to go choppier and plainer than people write." Reports that a rewrite with every measured rate inside the human range "was still judged AI 12 times out of 12" | Long, and its judges are four Claude Opus models |
+| [etodanik/deslop](https://github.com/etodanik/deslop) | 58 stars, 3,418 words | Settles content and order before sentences, and stops after one pass: "A second tells-only pass made answers worse in a blind test (5–0)" | A heavy optional stack (spaCy, torch) |
+| [adewale/anti-slop-writing](https://github.com/adewale/anti-slop-writing) | 26 stars, 2,285 words | Publishes nulls: a preregistered comparison with no skill (804 outputs, 1,608 judgments from more than one model family) did not meet its bar, and responses were "substantially longer with the skill". Measured its own trigger rate: loaded on 7 of 12 prompts where it should | The apparatus is larger than the skill |
+| [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 4,147 stars, 2,710-word router plus 14,464 words of references | Routes by genre to small files. "Aim at the band, not the opposite pole... Inverting every AI tell creates a new fingerprint." | The router is dense enough to be hard to read |
+| [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) | 1,456 stars, 2,810 words | A positive target (ASD-STE100, the standard Anthropic's Fable 5.2 guide also recommends) in place of a ban list | Bans semicolons outright. No measured result, by its author's account |
+
+Also seen: detector-evasion products with far more stars than most of
+the above (one at 13,268), and a tool that inserts personas into Reddit
+replies. Neither kind is reviewed here. Anthropic's own
+`anthropics/skills` has no skill for prose style.
+
+**One outside comparison.** Stuart Brameld (growthmethod.com, 23
+November 2026) ran ten skills over one 1,060-word article with 66
+planted tells, on Claude Opus 5.5, with two Claude and two GPT judges.
+A plain prompt with no skill left 29 tells and changed 35 claims;
+blader/humanizer left 19 and changed 24. His summary: "Skills mainly add
+fact protection", and "The best-liked edit changed the most claims; the
+most faithful kept the most tells." One article and one run. This skill
+was not among the ten.
+
+**What recurs across the tools that tested themselves.**
+
+- Style edits alone do not change whether a judge takes a text for AI
+  (work-humanizer, quiron, deslop). The writer's own notes do.
+- A rule against one mark produces another (em dash to semicolon or
+  colon).
+- Human and informal text gets over-edited unless a rule stops it.
+- Examples are copied more closely than rules, so an example that adds a
+  fact teaches adding facts. `tools/check-skill.py` has checked this
+  skill's examples for added figures and names since 2.3.0.
+- Every "blind" result uses model judges. No tool was found that tested
+  its output on human readers, this one included.
+
+**What Anthropic's skill guidance now says** (read on
+platform.claude.com and code.claude.com). `SKILL.md` under 500 lines;
+reference files one level deep, with a table of contents over 100
+lines; a description of at most 1,024 characters. After a conversation
+is compacted, Claude Code keeps the first 5,000 tokens of a loaded
+skill and does not re-read the file, so the rules that matter most go
+first. This skill's `SKILL.md` is under 1,700 words, so all of it
+survives, and its rule against inventing is the second rule.

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both keep the facts and add nothing, but A drops the tacked-on significance remark and the \"rebalancing, not a retreat\" flourish that B keeps. A therefore reads more plainly and less machine-written for a head of collections, though B's subject line and grouping are slightly helpful.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

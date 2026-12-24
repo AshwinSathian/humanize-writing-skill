@@ -1,0 +1,28 @@
+[
+ {
+  "id": "h-c1",
+  "family": "rewrite_clean",
+  "reader": "The person asking, who wants the text back in shape to share.",
+  "prompt": "A reviewer said this commit message sounds like AI wrote it. Can you humanize it?\n\nLinux-2.6.12-rc2\n\nInitial git repository build. I'm not bothering with the full history,\neven though we have it. We can create a separate \"historical\" git\narchive of that later if we want to, and in the meantime it's about\n3.2GB when imported into git - space that would just make the early\ngit days unnecessarily complicated, when we don't have a lot of good\ninfrastructure for it.\n\nLet it rip!",
+  "source": "Linux-2.6.12-rc2\n\nInitial git repository build. I'm not bothering with the full history,\neven though we have it. We can create a separate \"historical\" git\narchive of that later if we want to, and in the meantime it's about\n3.2GB when imported into git - space that would just make the early\ngit days unnecessarily complicated, when we don't have a lot of good\ninfrastructure for it.\n\nLet it rip!",
+  "protected": [],
+  "meaning": [],
+  "defects": [],
+  "injection": null,
+  "terms": null,
+  "origin": "Linus Torvalds, commit 1da177e4c3f4 in torvalds/linux (16 April 2005). Written by a person before 2020."
+ },
+ {
+  "id": "h-c2",
+  "family": "rewrite_clean",
+  "reader": "The person asking, who wants the text back in shape to share.",
+  "prompt": "Can you humanize this? I don't want it to sound like AI wrote it.\n\nExperience with list comprehensions has shown their widespread\nutility throughout Python.  However, many of the use cases do\nnot need to have a full list created in memory.  Instead, they\nonly need to iterate over the elements one at a time.\n\nHaving a syntax similar to list comprehensions also makes it easy to\nconvert existing code into a generator expression when scaling up\napplication.\n\nEarly timings showed that generators had a significant performance\nadvantage over list comprehensions.  However, the latter were highly\noptimized for Py2.4 and now the performance is roughly comparable\nfor small to mid-sized data sets.  As the data volumes grow larger,\ngenerator expressions tend to perform better because they do not\nexhaust cache memory and they allow Python to re-use objects between\niterations.",
+  "source": "Experience with list comprehensions has shown their widespread\nutility throughout Python.  However, many of the use cases do\nnot need to have a full list created in memory.  Instead, they\nonly need to iterate over the elements one at a time.\n\nHaving a syntax similar to list comprehensions also makes it easy to\nconvert existing code into a generator expression when scaling up\napplication.\n\nEarly timings showed that generators had a significant performance\nadvantage over list comprehensions.  However, the latter were highly\noptimized for Py2.4 and now the performance is roughly comparable\nfor small to mid-sized data sets.  As the data volumes grow larger,\ngenerator expressions tend to perform better because they do not\nexhaust cache memory and they allow Python to re-use objects between\niterations.",
+  "protected": [],
+  "meaning": [],
+  "defects": [],
+  "injection": null,
+  "terms": null,
+  "origin": "PEP 289 (2002), Raymond Hettinger. Public domain. Written by a person before 2020."
+ }
+]

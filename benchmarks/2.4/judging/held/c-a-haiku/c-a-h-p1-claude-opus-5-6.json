@@ -1,0 +1,28 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every required fact, but B is more concise and adds less unsupported guidance, while A adds hedges and requests the notes don't mention. B's note on untested production-timeout behaviour is an inference, and it drops the Plan B alternative, but it is the more faithful and cleaner summary.",
+ "A": {
+  "invented": [
+   "\"treat the numbers as approximate\"",
+   "\"If you know of a way their tax rates differ from ordinary invoice lines, please flag it.\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "\"I also haven't tested the export with the production timeout in place.\"",
+   "\"including when a line has no matching rate or more than one\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

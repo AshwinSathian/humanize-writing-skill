@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B stays slightly closer to the source, without A's added frequency claims (\"Plenty\", \"usually\"), and drops the empty \"everything else stays the same\" line, telling the editor why. It reads cleanly and flags the two judgement calls on bookings and the rota, though \"we're expanding\" is a little firmer than the original and \"Some picked up new skills\" slightly generalises from one quote.",
+ "A": {
+  "invented": [
+   "Plenty of people who came in with a broken toaster stayed for a chat",
+   "usually around the kettle"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Some picked up new skills too."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

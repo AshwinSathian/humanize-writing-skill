@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact and caveat, drops the needless H1-H3 labels, and tells Beatriz plainly that the cause is unproven and that Marek's agreement comes first. A is easy to scan, but it adds troubleshooting advice in the author's voice that the notes don't contain, and it says to check the sensor first while listing it second.",
+ "A": {
+  "invented": [
+   "I suggest checking it first, ideally before the swap",
+   "against an independent temperature reading",
+   "look at what stays behind at that position, such as its supply, controls or alignment"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

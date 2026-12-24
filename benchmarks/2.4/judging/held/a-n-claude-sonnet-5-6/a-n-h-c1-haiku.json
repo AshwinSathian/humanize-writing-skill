@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the title, the reason about missing infrastructure and the author's \"Let it rip!\" sign-off, though its prose is somewhat stiffer than the original. B drops the infrastructure point and the sign-off, alters the title, and adds a judgment about payoff that the original never makes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "without much payoff right now"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

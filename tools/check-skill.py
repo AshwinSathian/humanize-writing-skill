@@ -59,6 +59,8 @@ def skill_refs():
     for f in [SK / "SKILL.md", *sorted((SK / "reference").glob("*-tics.md"))]:
         for p in re.findall(rf"`({PATHLIKE})`", f.read_text()):
             need((SK / p).exists(), f"{f.relative_to(ROOT)}: `{p}` does not exist in {SKILL}/")
+        # Wikipedia's "Signs of AI writing" has carried a hidden fake sign since 21 Dec 2026, as bait for scrapers.
+        need("penguin" not in f.read_text().lower(), f"{f.relative_to(ROOT)}: carries Wikipedia's planted 'penguin' sign")
 
 
 def readme_links():
@@ -118,6 +120,7 @@ def examples():
 
 def selftests():
     for cmd in ([f"{SKILL}/scripts/measure.py", "--selftest"], ["benchmarks/3.0/tally.py", "--selftest"],
+                ["benchmarks/2.4/tally.py", "--selftest"],
                 ["benchmarks/regressions/check.py"]):
         r = subprocess.run([sys.executable, "-I", *cmd], cwd=ROOT, capture_output=True, text=True)
         need(r.returncode == 0, f"{' '.join(cmd)} failed: {(r.stderr or r.stdout).strip()[-300:]}")

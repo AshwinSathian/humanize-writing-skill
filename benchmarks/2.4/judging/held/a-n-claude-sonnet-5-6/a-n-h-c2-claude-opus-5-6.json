@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the content and flag the PEP source and dated benchmark. B reads noticeably more naturally, which is what was asked, while A stays close to the original's stiffness and has a slightly muddled first sentence; B's only extra flourish (\"for good reason\") is minor.",
+ "A": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "and for good reason",
+   "It's from [PEP 289](https://peps.python.org/pep-0289/), Raymond Hettinger's proposal that added generator expressions to Python."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

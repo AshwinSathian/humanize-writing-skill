@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "Both add the iPhone/HEIC remark and conversion advice, but B tells the author these are additions and points out the open question about HEIC files. A also invents an original filename and tells the reader to check the unsorted folder after each run and rename files by hand, without flagging any of it.",
+ "A": {
+  "invented": [
+   "A scan called `scan0042.pdf` becomes",
+   "HEIC, the default photo format on many iPhones",
+   "so convert those photos to JPEG first",
+   "Check there after each run for anything you need to rename by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "HEIC, the default photo format on many iPhones",
+   "so convert those photos to JPEG first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

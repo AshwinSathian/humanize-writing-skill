@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep all the key facts, but B puts a speculative prediction in the author's voice about where credit notes would break, which the notes do not support. A stays with what was given and more clearly separates what was tested from what was not, including that the timing was only measured on staging with the timeout off.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "If you know of a case where a credit note's tax rate is resolved differently from an invoice line's, that is where I would expect this to break."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the facts and the quote, but B is tighter, trims the ornamental kettle line and the closing slogan, and usefully flags that the hall-bookings claim is unsupported by the request's own caveat. A keeps more of the machine-written flourishes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

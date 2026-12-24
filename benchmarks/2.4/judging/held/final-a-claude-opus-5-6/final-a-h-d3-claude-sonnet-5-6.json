@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and nearly identical, but A gives supported formats their own findable section, stating PDF/JPEG and the HEIC limit together, and explains the unsorted folder as being inside the output folder. B splits the format information, placing the HEIC limit under 'Receipts it can't read', where it is easy to miss and could suggest HEIC files are copied to unsorted.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

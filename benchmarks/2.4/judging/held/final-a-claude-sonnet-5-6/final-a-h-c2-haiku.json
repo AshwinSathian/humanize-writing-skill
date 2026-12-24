@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the source, keeping that the two syntaxes are similar rather than identical, and reads naturally. B flows slightly better in places, but \"share the syntax\" overstates the original's \"similar\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Generator expressions share the syntax of list comprehensions"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

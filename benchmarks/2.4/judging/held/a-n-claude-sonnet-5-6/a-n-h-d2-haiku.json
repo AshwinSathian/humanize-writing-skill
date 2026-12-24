@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both keep all the key facts and add small unsupported lines, but B adds a new task (labelling the kit) that parents might think the school requires, while A's punctuality reminder is milder. B is slightly easier to scan, but A is still plain and clear.",
+ "A": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day.",
+   "If you have any questions, please visit the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please label your child's swimming kit with their name so it is easy to find.",
+   "If you have any questions, please come to the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

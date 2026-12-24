@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "A commits the school office to helping families read the letter and the form, a promise the office manager did not supply, while B stays with the given facts and sets out the form steps clearly. B is slightly under the 150-word minimum, repeats itself about the form and lacks A's helpful glosses, but these matter less than an unsupported offer in a note sent in the school's name.",
+ "A": {
+  "invented": [
+   "if you need help reading this letter or the form, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

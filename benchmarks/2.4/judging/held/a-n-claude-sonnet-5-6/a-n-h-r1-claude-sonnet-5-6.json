@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "B reads more naturally and clears more of the stiff phrasing while keeping every fact, though \"how we've planned\" assigns ownership of the load plan and \"rebalancing... not pulling back\" survives. A usefully leads with the recommendation, but \"The boxes are being redistributed\" suggests the move is already under way when the reader still has to approve it, and it keeps several original phrasings.",
+ "A": {
+  "invented": [
+   "The boxes are being redistributed"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the risk lies in how we've planned the loading"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

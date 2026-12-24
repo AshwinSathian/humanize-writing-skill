@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every listed fact, but A appends an unrequested editor's note to a text meant to go straight to the head of collections. B also reads more naturally, with the quotation set apart as its own paragraph.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

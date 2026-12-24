@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A stays faithful to the request and is clear and easy to follow. B adds an unsupported rule that every family must sign even if they signed before, and an offer of help the office never made; flagging these after the note does not remove them from the text that might be printed.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We need a new form from every family, even if you have signed one before.",
+   "if you would like help to read this letter or fill in the form, please speak to us at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

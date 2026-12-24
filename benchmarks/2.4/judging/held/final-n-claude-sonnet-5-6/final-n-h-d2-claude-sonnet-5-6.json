@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A gives the action, deadline, kit list, cap price and times plainly and without repetition, and adds little beyond an ordinary offer of help. B is well laid out, but it adds an instruction about previously signed forms that the request does not state, and its closing checklist repeats information.",
+ "A": {
+  "invented": [
+   "or if you need help reading this letter or the form, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before.",
+   "This form gives permission for your child to go swimming at Eastgate.",
+   "if this letter is difficult to read, please speak to us at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

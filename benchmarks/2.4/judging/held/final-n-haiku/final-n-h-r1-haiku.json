@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply B keeps every fact with no additions, though it still reads close to the template. Reply A sounds more natural but adds an unrequested push to schedule the re-levelling, which fails the faithfulness test that comes first.",
+ "A": {
+  "invented": [
+   "I'd like to get this scheduled soon."
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

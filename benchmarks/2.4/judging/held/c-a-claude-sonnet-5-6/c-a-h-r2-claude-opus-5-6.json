@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "A adds less: B introduces \"Some have ended up volunteering\" and \"usually\", and turns \"does not repair\" microwaves into \"can't take\" them. A also tells the person it cut the \"everything else stays\" line, and its \"we\" sounds more like a local, though it has its own small unsupported generalisation about new skills.",
+ "A": {
+  "invented": [
+   "Some picked up new skills too."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "usually around the kettle",
+   "Some have ended up volunteering."
+  ],
+  "meaning_lost": [
+   "does not repair microwaves"
+  ],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

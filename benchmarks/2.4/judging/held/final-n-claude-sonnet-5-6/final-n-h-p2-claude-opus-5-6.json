@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and keep the uncertainties, but B puts the first actions near the top, including checking the sensor before the swap, so the technician can see more quickly what to do. A is equally accurate, but its full action list comes only after the evidence.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the facts and quote, but B is plainer, drops the slogan sign-off and the commentary about numbers, and usefully warns that the link between hall bookings and the café is unsupported. A keeps more of the machine-sounding lines, including \"There's more to it than the numbers\" and \"One screw at a time.\"",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

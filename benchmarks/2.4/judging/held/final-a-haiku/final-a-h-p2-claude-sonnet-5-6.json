@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep the notes' key caveats, but B adds a recommendation to check the position 6 sensor before the swap, which the notes do not ask for. A stays within the notes, though B's numbered next steps are easier to act on.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "It would also be worth checking the position 6 sensor, ideally before the swap."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

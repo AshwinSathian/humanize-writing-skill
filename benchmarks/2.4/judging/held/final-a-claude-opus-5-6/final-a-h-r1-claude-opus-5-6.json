@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both lead with the decision and keep all the key facts, but A attributes the floor track review to Marsh personally, which the request does not say, and keeps the redundant \"nothing else changes\". B stays closer to the source and is tighter, though \"correlates with\" is stiff and A's note about \"the same week\" is useful.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor track"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "Reply B meets the 150–200 word requirement (about 161 words), while Reply A falls short (about 132). Both add small unsupported instructions, but A's clearer headings do not outweigh missing the length requirement.",
+ "A": {
+  "invented": [
+   "If you need help with any of these items, please ask the school office.",
+   "Please check the list above before the first lesson."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day.",
+   "From now on, lessons will take place at Eastgate Leisure Centre",
+   "If you have any questions, please visit the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

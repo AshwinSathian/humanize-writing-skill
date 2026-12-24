@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both lead with the overloaded bays and the recommended move, and both keep the figures and caveats, but A also keeps the finding that the risk comes from the load plan rather than the steel, which B drops despite the instruction to keep all the facts. B flows slightly better and groups the actions more neatly, but that does not outweigh losing a finding relevant to the approval.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ }
+}

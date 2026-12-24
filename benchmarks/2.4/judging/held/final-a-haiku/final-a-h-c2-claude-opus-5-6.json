@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies humanize the passage about equally well, but both add an unsupported PEP 289 attribution. Reply B hedges that attribution ('appears to come from') while Reply A states it as fact and adds a specific 2004 date, so B is slightly more faithful.",
+ "A": {
+  "invented": [
+   "The original closely matches the text of PEP 289, the Python proposal for generator expressions",
+   "The performance comparison also dates from Python 2.4 (2004)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

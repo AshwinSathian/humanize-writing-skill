@@ -1,0 +1,23 @@
+{
+ "prefer": "B",
+ "reason": "B opens with the first thing Beatriz must do (confirm Thursday's slot with Marek) and clearly separates what is ruled out, guessed and unchecked. A is well organised and usefully suggests checking the sensor first, but it muddles the swap test by saying that a fault following the head could still mean the position is the cause, and it adds an instruction that nothing be moved.",
+ "A": {
+  "invented": [
+   "If it does, the head or its position is the cause. If it stays on position 6, the problem is probably the position itself.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "If nothing changes, H3 is probably wrong."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

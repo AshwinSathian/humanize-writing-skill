@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B is tighter and adds nothing: it states early that originals are never changed, puts the file-format limit under Requirements before install, and explains the example filename. A is also clear but splits a few facts into thin sections and adds advice and a claim about where files are written that the request did not give.",
+ "A": {
+  "invented": [
+   "convert them to JPEG first",
+   "receiptsort only writes copies to the output folder."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

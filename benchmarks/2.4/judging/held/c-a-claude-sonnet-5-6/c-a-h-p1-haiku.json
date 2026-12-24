@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A explains the root cause (one query per line to get the tax rate), which a reviewer new to the bug needs to understand the change and which B leaves out. A slightly overstates the helper removal as \"planned\", but this matters less than B's missing cause.",
+ "A": {
+  "invented": [
+   "Deleting it is planned as a follow-up PR"
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

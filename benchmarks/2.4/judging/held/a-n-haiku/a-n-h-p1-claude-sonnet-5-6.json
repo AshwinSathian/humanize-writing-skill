@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every fact in the notes without adding reviewer concerns the author did not raise. Reply B is clearer in layout but adds a speculative list of join risks (dropped or duplicated lines) that the notes never mention.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "please check that it picks the same rate the old lookup did, and that it can't drop or duplicate lines (for example, a line with no matching rate, or more than one)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

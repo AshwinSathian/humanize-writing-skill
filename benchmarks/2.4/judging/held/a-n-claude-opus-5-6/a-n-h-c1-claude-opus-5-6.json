@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both replies correctly say the message is human-written and offer an optional edit, but A's version only splits one long sentence and keeps the author's voice and every point. B's rewrite drops \"Let it rip!\" and the reasoning about complicating the early git days, leaving it flatter and less faithful.",
+ "A": {
+  "invented": [
+   "It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005, long before AI writing tools."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "that's Linus Torvalds' message for the first commit in the Linux kernel's git repo (1da177e4c3f4, April 2005), written long before AI writing tools existed",
+   "it's a historical record and people recognize it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

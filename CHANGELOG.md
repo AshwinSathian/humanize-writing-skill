@@ -1,5 +1,81 @@
 # Changelog
 
+## 2.4.0 (25 December 2026)
+
+**Brought up to date with a month of sources, and tested on the newest
+Claude models.** Wikipedia's "Signs of AI writing" as of 23 December, 25
+papers, the vendors' guides to Fable 5.2, Opus 5.6, Sonnet 5.6 and
+GPT-6, and eleven other tools were read; the notes are in
+`reference/research/2026-12-update.md`. Nine changes to `SKILL.md` were
+tested in three groups on 12 new tasks with Haiku 5.5, Sonnet 5.6, Opus
+5.6 and Fable 5.2 writing. Two groups passed and ship. The text that
+ships then won 31 of 48 pairs against 2.3.0's 13, with invented content
+in 22 passages against 29 (`benchmarks/2.4/result.md`).
+
+**What changed in `SKILL.md`.**
+
+- Full sentences: keep the articles, "that" and "which", and the
+  linking words that show how one statement follows from another, and
+  unpack a stack of nouns. Clark et al. measured the opposite habit in
+  nine current models, and the rules to cut words never said where to
+  stop.
+- "The config sets the timeout", not "the config carries the timeout":
+  a thing given a person's verb is a figure of speech.
+- The denial rule names its other forms ("Y rather than X", "Y, not
+  X"), which Wikipedia and OpenAI's own guide now list.
+- A semicolon or colon put where the dash would have gone is the same
+  habit, in the rule and in checklist item 4.
+- "Why this matters" joins the announced points. A "Vague link" row
+  ("associated with", "sources identify her as") joins the table.
+- The no-invention rule now covers rewriting: copy quotations and
+  figures exactly, and keep each claim as strong as it was. One study
+  found rewriting tools changed a number, name or quotation in 35 to
+  65% of documents.
+- The Overview says the skill is not a test of who wrote something, and
+  not to roughen text to seem human. Careful human writers use every
+  pattern in it.
+
+**Tested and not adopted.** A rule on writing for a reader who has not
+seen the work (explain or drop coined names, skip reassurance about
+what was left alone), and a sentence on matching the place the text
+will be read. Reports written with them lost a quoted string, had more
+invented content and left more terms the reader could not resolve. This
+is the second failed test of a rule on coined labels.
+
+**Losses.** 2.3.0 lost to no skill on reports, 5 pairs to 7: the judges
+preferred the headings and lists the no-skill write-ups used. The
+shipped text won that family 7 to 5, which does not settle it. The full
+candidate lost 3 pairs to 8 with Opus 5.6 writing; the shipped text won
+8 to 3 with the same writer, and one passage per cell cannot say
+whether the removed rule or chance made the difference. All writers and
+judges were Claude models, and no person has read the pairs.
+
+**The model habit files.**
+
+- `reference/claude-tics.md`: no third party has measured Fable 5.2,
+  Opus 5.6 or Sonnet 5.6, and the file says so. New rows from
+  Anthropic's guides (dense final reports, terseness in Opus 5.6,
+  literal rule-following) and from Clark et al. (compression).
+- `reference/gpt-tics.md`: two rows removed. They cited a Wikipedia
+  line that its editors withdrew on 23 December because the source did
+  not contain it. Six rows added from OpenAI's guide to GPT-6 Astra and
+  Graphite's data.
+- `reference/gemini-tics.md`: rebuilt on Graphite's measurement of
+  Gemini 4 Argon. "Furthermore", "crucial" and "robust" are now Gemini's
+  habits only; Claude Opus 5.5 and GPT-6 Astra use them less than
+  people do, so one word list cannot fit three vendors.
+
+**A trap worth knowing about.** Since 21 December the Wikipedia page
+has carried a fake sign, "Avoidance of penguin comparisons", in a
+hidden block aimed at tools that copy the page into a prompt (edit
+summary: "take that, humanizers"). It is not in this skill. Any tool
+that scrapes the page should diff against the rendered text.
+
+**Other tools, re-surveyed** (`reference/oss-skills-review.md` §7).
+blader/humanizer 4.0.0 reversed its rule against adding facts; this
+skill's rule is unchanged and now also covers quotations and claim
+strength.
+
 ## 2.3.0 (19 December 2026)
 
 **A larger rewrite was tested and mostly not adopted.** After a review

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both cover the result, the roadworks caveat, the weekday-only data and the unapproved route 22 plan in plain terms, but B says the worst delays are \"unchanged\" when the notes say only that they are still bad. B explains the uncertainty about the cause slightly better, while A stays closer to the notes and sets out the earlier attempts in an easier order to follow.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst delays are unchanged."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

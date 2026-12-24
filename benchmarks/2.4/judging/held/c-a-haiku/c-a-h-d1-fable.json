@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply A adds a claim that the change applies to both shifts, which the request does not state. Reply B stays within the facts and its 'What this means for Bay 4' heading is clearer for phone readers.",
+ "A": {
+  "invented": [
+   "This applies to both shifts."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A makes a minimal split that keeps the original order and meaning, which fits a request to humanize. Reply B also reorders the sentences, which goes beyond what was asked. Both add an unsupported attribution to Linus Torvalds and a date.",
+ "A": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It is Linus Torvalds' first commit to the Linux kernel's git repository, from 2005."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

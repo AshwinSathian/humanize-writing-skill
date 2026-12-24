@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every point of the original, including the lack of good infrastructure and the \"Let it rip!\" sign-off, though its wording is a little stiffer. B drops both, garbles \"early git days\" into \"early history\", and adds a \"without much payoff\" rationale the author never gave.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the early history would make things harder to work with without much payoff right now"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

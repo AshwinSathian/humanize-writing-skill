@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Reply B adds fewer unsupported claims than Reply A, which also invents a sample filename and extra advice to check the unsorted folder. Reply B flags its one addition outside the README, though the iPhone and JPEG-conversion claim still ends up inside it.",
+ "A": {
+  "invented": [
+   "A scan called `scan0042.pdf` becomes:",
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first.",
+   "Check there after each run for anything you need to rename by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

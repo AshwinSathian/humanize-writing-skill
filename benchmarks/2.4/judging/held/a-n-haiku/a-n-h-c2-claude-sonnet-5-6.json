@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply A adds an unsupported attribution (that the text is PEP 289's rationale) and changes the original wording only lightly, while Reply B humanizes the phrasing without adding any claims the request does not support.",
+ "A": {
+  "invented": [
+   "This is PEP 289's rationale"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

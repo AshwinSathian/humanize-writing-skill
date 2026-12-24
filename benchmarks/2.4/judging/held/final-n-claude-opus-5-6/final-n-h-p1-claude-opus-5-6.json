@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are accurate on the fix, the timings and the credit note gap, but A adds an unsupported statement about production testing. B also gives the reviewer separate sections for what changed, what to look at hardest and what is untested, and it explains what the golden test compares.",
+ "A": {
+  "invented": [
+   "I haven't tested the export in production."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "The golden test"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

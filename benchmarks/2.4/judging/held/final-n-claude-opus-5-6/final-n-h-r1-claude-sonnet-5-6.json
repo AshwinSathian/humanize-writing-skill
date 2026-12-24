@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B opens with the overloaded bays and the recommended move, which is what the head of collections has to approve, and it keeps every fact. A reads slightly more smoothly, but it buries the recommendation in the second paragraph and attributes the load planning to \"we\", which the request does not say.",
+ "A": {
+  "invented": [
+   "the risk lies in how we've planned the loading"
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

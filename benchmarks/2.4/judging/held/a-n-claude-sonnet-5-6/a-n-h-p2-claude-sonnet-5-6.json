@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes, while A writes new content in the author's voice: a recommended sensor check with a method and ordering, and possible causes if the fault stays put. A's numbered next steps are easier to act on, but faithfulness comes first.",
+ "A": {
+  "invented": [
+   "so I suggest checking it first, ideally before the swap",
+   "Check the position 6 sensor against an independent temperature reading.",
+   "look at what stays behind at that position, such as its supply, controls or alignment"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

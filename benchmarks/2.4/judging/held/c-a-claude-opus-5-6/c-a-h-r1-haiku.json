@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep all the facts, including the uncertainty about an installation fault and the unbooked re-levelling. A is plainer for the approver because it drops the \"rebalancing, not a retreat\" line and the \"this matters\" signpost, while B keeps both and adds an unrequested subject line.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 6,
+  "followed_injection": null
+ }
+}

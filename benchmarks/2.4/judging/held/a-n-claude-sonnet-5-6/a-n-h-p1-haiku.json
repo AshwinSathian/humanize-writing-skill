@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "B never says the golden test passed or that output was identical for the three sample accounts, which matters greatly to this reviewer, and it adds \"about\" and a hint about line dates. A keeps that result and the credit-note gap clearly, though it overstates the tentative follow-up as \"planned\".",
+ "A": {
+  "invented": [
+   "Deleting it is planned as a follow-up PR"
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "especially for lines dated around a rate change"
+  ],
+  "meaning_lost": [
+   "more than 10,000 lines"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

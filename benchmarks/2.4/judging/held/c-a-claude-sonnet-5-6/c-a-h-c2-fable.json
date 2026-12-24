@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the original, keeping that list comprehensions have proved useful, that the syntax is \"similar\" and that the effect appears as data volumes grow. A reads slightly more smoothly but drops the point about usefulness and tightens \"similar\" to \"almost the same\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

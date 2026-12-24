@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B explains the example filename by tying each part to a date, shop and total, and puts the never-changed guarantee and the HEIC limit near the top where a stranger decides whether the tool suits them. A is also accurate and clear, but it shows the filename without explanation, splits short facts across more headings, and adds advice to convert HEIC files that the request did not supply.",
+ "A": {
+  "invented": [
+   "convert them to JPEG first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the facts and the quote, but B is tighter, hedges the bookings claim to match the evidence, and folds the closing into a plain 'Otherwise nothing changes'. A adds a small unsupported line about some people staying longer and keeps the stock phrase 'everything else stays just as it was', though it does retain the kettle detail and says openly which lines it cut.",
+ "A": {
+  "invented": [
+   "Some stayed longer than that."
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

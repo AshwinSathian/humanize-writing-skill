@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both keep every technical point, but A stays closer to the original's wording and register, while B drifts into a chattier second-person voice ('a lot of the time, you don't actually need'). A's opening note usefully tells the reader the text already reads as human-written, and its PEP 289 attribution, though not stated in the request, is accurate and sits outside the shareable text.",
+ "A": {
+  "invented": [
+   "This is PEP 289's rationale"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

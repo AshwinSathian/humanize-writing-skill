@@ -1,0 +1,22 @@
+{
+ "prefer": "tie",
+ "reason": "Both replies are faithful to the notes, keep every required caveat (credit notes unchecked, single runs, the unagreed follow-up), and are organized the same way, so neither serves the reviewer meaningfully better. Both leave the working label \"golden test\" unexplained.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

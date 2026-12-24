@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the source and puts the decision about moving boxes first, though some phrasing is stiff. B reads more smoothly but adds an unsupported reassurance that nothing has given way, ties the re-levelling week to the move, and draws an inference from box type that the source does not make.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor track"
+  ],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "even though nothing has given way",
+   "The re-levelling may be done in the same week as the move",
+   "The bending seems to be linked to the type of box stored there, which points to how the shelves have been loaded rather than to the steel itself"
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

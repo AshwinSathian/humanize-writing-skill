@@ -7,6 +7,10 @@ which claims in the older reports they weaken, and what changed in
 `SKILL.md` as a result. Where this file and an older report disagree,
 this file is the current position.
 
+Later sources, from 25 November to 25 December 2026, are in
+`2026-12-update.md`; where the two disagree, that file is the current
+position.
+
 ## Contents
 
 1. What the tells are now

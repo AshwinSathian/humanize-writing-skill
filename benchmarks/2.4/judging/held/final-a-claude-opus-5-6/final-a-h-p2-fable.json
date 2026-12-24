@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every fact and caveat, but A adds its own rules for interpreting the swap test and says the test should confirm or rule out the cause, which the notes do not say. B stays within the notes and opens with the problem, the unproven best guess and the first action, so a newcomer has context before being asked to chase Marek.",
+ "A": {
+  "invented": [
+   "should confirm or rule out the leading explanation",
+   "If the low reading and the failed seals move to position 2, the head is the cause.",
+   "If they stay at position 6, look at the sensor and whatever else is specific to that position."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

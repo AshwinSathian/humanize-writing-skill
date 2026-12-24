@@ -1,0 +1,26 @@
+{
+ "prefer": "A",
+ "reason": "A separates what is unchecked and gives an ordered list of next steps, with the sensor check ahead of the swap, so the technician can see what to do first. It adds small unsupported touches, but B also overstates how decisive the Thursday test will be and leaves the sensor check mostly to after a failed swap.",
+ "A": {
+  "invented": [
+   "the test I most want done depends on it",
+   "I've been treating this as the good batch.",
+   "If the failures move to position 2, the head is the cause. If they stay at position 6, the cause is something else at that position.",
+   "2. Check the position 6 temperature sensor."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "a test on Thursday that should confirm or rule out the leading explanation",
+   "If the low reading and the failed seals move to position 2, the head is the cause. If they stay at position 6, look at the sensor and whatever else is specific to that position."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

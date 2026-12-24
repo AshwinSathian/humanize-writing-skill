@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both keep every key fact and caveat, but A states the hypothesis as the notes do, while B narrows it to the head at position 6 being cool on one side and carries over H1/H2/H3 labels Beatriz doesn't need. B's sensor check is better placed as a numbered step, but it says to check the sensor first and then lists it second, whereas A opens with the status, the unproven guess and what to settle first.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the sealing head at position 6 is running cool on one side (H3)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

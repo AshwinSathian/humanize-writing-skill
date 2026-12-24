@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A is faithful, compact and clear, and it introduces the example as a renamed file and states up front what formats are read. B drops in an unlabelled filename that a newcomer has to interpret, adds unrequested conversion advice, and spreads little content over several small sections.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "convert them to JPEG first",
+   "receiptsort only writes copies to the output folder."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

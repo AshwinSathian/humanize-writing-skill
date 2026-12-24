@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep the facts and the quote intact, but B reads more like a plain note from a local, dropping the slogan ending and most of the contrived contrasts. It also flags the unsupported link between hall bookings and the café, while A keeps 'One screw at a time', the kettle contrast and a reworded 'more than the numbers' line.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 6,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

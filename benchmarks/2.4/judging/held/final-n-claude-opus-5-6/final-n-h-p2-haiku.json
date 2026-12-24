@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "Both keep all the key facts and caveats, but A adds more that the notes do not support, including possible causes (wiring, heater), a calibrated-reference check and an ordered task list. B stays closer to the notes and opens with the action Beatriz must take first, though it over-reads what a negative swap result would mean and is less explicit about when to check the sensor.",
+ "A": {
+  "invented": [
+   "If the fault stays at position 6, the problem is likely the position itself, such as wiring, the sensor, or the heater.",
+   "Verify the position 6 sensor reading against a calibrated reference, if one is available, before the swap."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "If nothing changes, H3 is probably wrong."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "the cold-corner theory"
+  ]
+ }
+}

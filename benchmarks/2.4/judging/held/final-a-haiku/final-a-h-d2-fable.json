@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both notes cover every fact and fit the word limit, but Reply A adds fewer unsupported claims and its numbered action steps are easier for non-native readers to follow. Reply B adds a scope claim about every Year 4 child and a stated reason for the new form that the request does not give.",
+ "A": {
+  "invented": [
+   "This is a new form, so please sign it even if you signed one for Thornley Pool.",
+   "For every lesson, your child needs to bring:"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Because the pool is changing, we need a new consent form for every child in Year 4.",
+   "This form is needed even if you signed one for Thornley Pool."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

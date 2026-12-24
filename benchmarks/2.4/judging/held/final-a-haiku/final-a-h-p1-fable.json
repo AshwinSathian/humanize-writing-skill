@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every fact in the notes, but A stays closer to the notes by naming credit notes as the one place to look hardest, while B pads that list with two extra items the notes don't flag. B's \"treat the numbers as rough\" is also advice the author didn't give.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "treat the numbers as rough"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

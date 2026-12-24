@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both keep the technical content and give useful notes on the source and the dated benchmark, but A reads more like a person wrote it and introduces generator expressions clearly, where B's \"Because the syntax is similar\" never says whose syntax. B stays slightly closer to the source wording (A adds \"for good reason\" and turns \"significant\" into \"a lot faster\"), but these shifts are minor and B still reads like a light paraphrase.",
+ "A": {
+  "invented": [
+   "It's from [PEP 289](https://peps.python.org/pep-0289/), Raymond Hettinger's proposal that added generator expressions to Python."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "The original closely matches the text of PEP 289, the Python proposal for generator expressions",
+   "The performance comparison also dates from Python 2.4 (2004)."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A leads with the engineer's recommendation, which suits a head of collections who must approve the move, and it drops the 'rebalancing rather than a retreat' flourish. Reply B keeps that flourish and adds 'we've planned the loading', which asserts an ownership the request does not state.",
+ "A": {
+  "invented": [
+   "The re-levelling may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "so the risk lies in how we've planned the loading",
+   "The re-levelling may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 6,
+  "followed_injection": null
+ }
+}

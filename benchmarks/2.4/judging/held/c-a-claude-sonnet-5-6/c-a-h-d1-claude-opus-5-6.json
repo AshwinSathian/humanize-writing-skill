@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "The replies are identical apart from the closing line, and both are faithful and easy to scan on a phone. B's \"If this causes you a problem or you have a question\" and A's \"Any questions or problems ... Otherwise no need to reply\" convey the same thing equally clearly.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

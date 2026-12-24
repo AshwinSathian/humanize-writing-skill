@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes, while A adds an interpretation of the Thursday test, including that movement to position 2 would prove the head is the cause. That overstates certainty for a technician who needs to separate what is established from what is guessed, especially with the sensor still unchecked.",
+ "A": {
+  "invented": [
+   "a test on Thursday that should confirm or rule out the leading explanation",
+   "If the low reading and the failed seals move to position 2, the head is the cause.",
+   "If they stay at position 6, look at the sensor and whatever else is specific to that position."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "which I have been using as the good batch for comparison"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

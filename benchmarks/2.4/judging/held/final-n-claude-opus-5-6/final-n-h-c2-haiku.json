@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the original's claims and hedges (\"tend to do better\", cache memory, Py2.4) while reading naturally. A adds a how-to detail about swapping brackets for parentheses, broadens the cache point to filling up memory, and firms up \"tend to perform better\" into \"pull ahead\".",
+ "A": {
+  "invented": [
+   "you can often switch from one to the other by changing a pair of brackets to parentheses",
+   "They don't fill up memory"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

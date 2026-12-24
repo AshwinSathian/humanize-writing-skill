@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and nearly identical in structure, but B explains the head move at first mention and adds a useful caution to judge by squeeze test results as well as temperature, since the position 6 sensor is unchecked. A relies on where the low temperature shows up without that caution, and points forward to a later section for the swap, though its explanation is otherwise clear.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

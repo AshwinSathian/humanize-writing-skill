@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep all the facts and the uncertainty, but B better separates what is established, guessed, ruled out and unchecked, and gives an ordered list of next steps that includes the sensor check. A is faithful and concise, but it mentions the unverified sensor only as a caveat and never makes checking it an action; B's explanation of the test outcomes simply spells out the logic of seeing whether the fault follows the head.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

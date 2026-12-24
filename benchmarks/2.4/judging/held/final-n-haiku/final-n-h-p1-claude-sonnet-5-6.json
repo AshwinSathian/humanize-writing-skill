@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays within the notes and keeps every caveat, while Reply B adds an unsupported join-correctness concern to its review guidance. B is somewhat more structured, but that does not outweigh the added content.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [
+   "please check that it picks the same rate the old lookup did, and that it can't drop or duplicate lines (for example, a line with no matching rate, or more than one)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

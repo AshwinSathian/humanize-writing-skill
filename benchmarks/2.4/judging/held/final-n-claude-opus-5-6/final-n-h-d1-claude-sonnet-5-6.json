@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "The two are nearly identical in content and clarity, but B puts the label requirement under \"From that date\", giving it a start date the request never states, while A reports it as given. B's extra bolding and explicit timing for the cut-off help a phone reader slightly, but not enough to outweigh that.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "From that date: [...] Labels: every Bay 4 pallet needs the new yellow DL-27 label"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

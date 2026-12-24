@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the author's first-person voice and casual phrasing, changing only the long last sentence, so it stays faithful and still sounds like a person. A rewrites it into stiffer, more formulaic prose (\"This commit imports...\"), drops the personal \"I'm not bothering\", and would sound more AI-written to the reviewer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

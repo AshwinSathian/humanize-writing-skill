@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes, while A adds a muddled reading of the swap test (\"the head or its position is the cause\") that could mislead Beatriz, plus an instruction not in the notes. A is better laid out, and B's opening on Marek slightly competes with its later advice to check the sensor first.",
+ "A": {
+  "invented": [
+   "Checking this before the swap seems worthwhile.",
+   "If it does, the head or its position is the cause. If it stays on position 6, the problem is probably the position itself.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The first thing to settle is Thursday's head swap.",
+   "so it is worth checking first"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

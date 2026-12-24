@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and clear, but Reply A uses Slack's single-asterisk bold, which renders correctly, while Reply B's double asterisks would show as literal characters in the channel. Reply A is also slightly more concise for phone readers.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "\"Our carrier, Norbrook Freight\" (the request says only \"The carrier\", so \"our\" is an assumed possessive)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

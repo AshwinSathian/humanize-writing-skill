@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies decline the humanize request and name Linus Torvalds and April 2005, which the request does not state. Reply A is more concise and offers the relevant alternative of pasting a different message, while Reply B drifts into offering to draft a commit for the user's own change.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' initial commit message for the Linux git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git history, written in April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

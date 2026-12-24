@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps every fact and caveat and adds nothing of substance, while B is easier to scan and orders the sensor check more clearly but adds unsupported possible causes (supply, controls, alignment) that a newcomer could take as the author's own leads.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "look at what stays behind at that position, such as its supply, controls or alignment",
+   "against an independent temperature reading"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

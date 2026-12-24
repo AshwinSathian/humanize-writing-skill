@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful on the main facts, but B gives a reviewer new to the code better direction by naming the join and what must hold (each line once, same rate) as well as the untested credit notes. A points only to credit notes, though it is slightly tighter and keeps the 'may be a follow-up' hedge more exactly.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "I timed the largest file"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

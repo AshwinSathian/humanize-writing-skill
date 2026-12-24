@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Both replies cover the required facts, but Reply A adds advice to convert HEIC files to JPEG, which the request does not support. Reply B stays within the facts and still reads clearly for a newcomer.",
+ "A": {
+  "invented": [
+   "\"convert them to JPEG first\"",
+   "\"receiptsort only writes copies to the output folder\""
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both cover every fact clearly, but A stays strictly within the facts and puts the file-type limits under Requirements, before the install step, so a searcher can judge fit early. B adds unsupported advice to convert HEIC photos to JPEG and leaves the format limits until after usage, though its usage lead-in is slightly friendlier.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Convert them to JPEG first."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

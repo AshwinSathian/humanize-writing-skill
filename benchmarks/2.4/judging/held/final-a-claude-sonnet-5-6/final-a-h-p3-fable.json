@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B states the key caveat most accurately up front (it can't yet be said that the timetable change is the reason), whereas A's \"how much of the gain is down to our timetable change\" implies some of it is. The two are otherwise very close; A's sign-off with a name is slightly more ready to send than B's placeholder, but that matters less.",
+ "A": {
+  "invented": [
+   "The worst delays are also still there, between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the bridge junction between 17:00 and 18:00 is still where buses lose the most time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

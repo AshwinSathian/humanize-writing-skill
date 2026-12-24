@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "The two READMEs are nearly identical and add the same unrequested iPhone remark. A is slightly better because it tells the author what it added and points out that the handling of HEIC files left in the input folder is unknown, while B does neither.",
+ "A": {
+  "invented": [
+   "HEIC, the default photo format on many iPhones"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "HEIC, the default photo format on many iPhones"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

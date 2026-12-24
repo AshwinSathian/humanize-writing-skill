@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes, opens with the pending decision on Marek's downtime and drops the H1/H2/H3 labels, though it gives slightly competing advice on what to do first. A is clear and well laid out, but it adds a muddled interpretation of the swap test (the head 'or its position' is the cause if the fault follows the head) and an instruction that is not in the notes.",
+ "A": {
+  "invented": [
+   "If it does, the head or its position is the cause. If it stays on position 6, the problem is probably the position itself.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "cold corner"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "cold corner"
+  ]
+ }
+}

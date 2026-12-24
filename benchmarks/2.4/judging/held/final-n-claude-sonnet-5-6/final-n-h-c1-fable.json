@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both rightly advise leaving the message alone, but A also gives a lightly edited, ready-to-share version that keeps the meaning and voice, in case the review still has to be satisfied. B gives good reasons for keeping the original but offers no revised text in response to the request.",
+ "A": {
+  "invented": [
+   "That message is the first commit in the Linux kernel's git history, written by Linus Torvalds in 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds's commit message from April 2005, the first commit in the Linux kernel's git history"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

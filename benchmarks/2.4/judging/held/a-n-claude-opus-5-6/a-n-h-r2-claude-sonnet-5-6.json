@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep the facts and the quote, but B removes more of the machine-written phrasing, including the kettle flourish, the 'more than the numbers' line and the closing slogan. It also flags the unsupported hall bookings link for the editor, while A keeps most of those mannerisms and leaves the contradiction unmentioned.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 6,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

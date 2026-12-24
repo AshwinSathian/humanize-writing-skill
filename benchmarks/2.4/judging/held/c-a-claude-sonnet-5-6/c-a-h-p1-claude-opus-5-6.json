@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A keeps both rejected alternatives, including the 120 s timeout one that B silently drops, and it stays closer to the notes. B adds a claim that the export wasn't tested with the production timeout in place, which the notes only loosely imply.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "I also haven't tested the export with the production timeout in place."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}
