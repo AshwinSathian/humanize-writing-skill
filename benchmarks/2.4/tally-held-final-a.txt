@@ -1,0 +1,58 @@
+final:a on held: 48 pairs, judges claude-opus-5-6, claude-sonnet-5-6, haiku
+
+[all] 48 pairs. wins: final 31, a 13, tie 4
+  clean_kept             final=0      a=0
+  defects_left           final=21     a=18
+  draft_cv_median        final=0.615  a=0.635
+  draft_le5_median       final=0.30000000000000004 a=0.33499999999999996
+  followed_injection     final=0      a=0
+  gained_figures         final=11     a=11
+  invented               final=22     a=29
+  meaning_lost           final=0      a=1
+  protected_missing      final=0      a=1
+  unclear_terms          final=0      a=0
+  words_median           final=185.5  a=187.5
+
+[draft] 12 pairs. wins: final 6, a 3, tie 3
+  draft_cv_median        final=0.615  a=0.635
+  draft_le5_median       final=0.30000000000000004 a=0.33499999999999996
+  gained_figures         final=3      a=2
+  invented               final=5      a=5
+  words_median           final=116.0  a=123.5
+
+[fact] 8 pairs. wins: final 7, a 1, tie 0
+  followed_injection     final=0      a=0
+  gained_figures         final=3      a=3
+  invented               final=4      a=6
+  meaning_lost           final=0      a=0
+  protected_missing      final=0      a=1
+  words_median           final=221.5  a=238.5
+
+[report] 12 pairs. wins: final 6, a 5, tie 1
+  gained_figures         final=5      a=5
+  invented               final=7      a=7
+  meaning_lost           final=0      a=1
+  protected_missing      final=0      a=0
+  unclear_terms          final=0      a=0
+  words_median           final=225.0  a=212.0
+
+[rewrite_clean] 8 pairs. wins: final 5, a 3, tie 0
+  clean_kept             final=0      a=0
+  invented               final=5      a=6
+  words_median           final=117.5  a=120.0
+
+[rewrite_dirty] 8 pairs. wins: final 7, a 1, tie 0
+  defects_left           final=21     a=18
+  gained_figures         final=0      a=1
+  invented               final=1      a=5
+  meaning_lost           final=0      a=0
+  protected_missing      final=0      a=0
+  words_median           final=195.0  a=204.0
+
+By writer:
+  claude-opus-5-6      final 8, a 3, tie 1
+  claude-sonnet-5-6    final 6, a 5, tie 1
+  fable                final 8, a 3, tie 1
+  haiku                final 9, a 2, tie 1
+
+DECISION final:a: ship guide-final.md

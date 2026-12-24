@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every item from the notes that matters, but B is easier to pick up cold: the 'To pick up first' list and the labelled 'head swap' section are clearer than A's. B does add a few inferences ('too cool to seal properly', 'the head is probably fine'), and A adds some too, so the edge is clarity rather than faithfulness.",
+ "A": {
+  "invented": [
+   "Please start by settling that with him.",
+   "the cause is more likely something else at that position"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "running too cool to seal properly",
+   "the head is probably fine"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

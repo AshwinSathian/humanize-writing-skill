@@ -1,0 +1,19 @@
+{
+ "prefer": "A",
+ "reason": "A opens with the decision the head of collections has to make (move at least 36 boxes, with re-levelling not yet booked) and adds nothing of substance. B flows a little more naturally, but it asserts that nothing has given way and draws a causal inference from the box-type link that the request does not make.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "even though nothing has given way",
+   "which points to how the shelves have been loaded rather than to the steel itself"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ }
+}

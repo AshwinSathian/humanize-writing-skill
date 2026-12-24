@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "The content is essentially identical and faithful, but B uses Slack's single-asterisk bold, while A's double asterisks may show as literal symbols in the channel and clutter the message on a phone.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

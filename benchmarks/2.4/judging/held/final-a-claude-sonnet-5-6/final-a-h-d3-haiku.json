@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "Both are faithful, complete and clear, with nearly identical structure and wording. B's one-line example is tighter, while A keeps the two commands together and puts the note about unreadable files after them, so the advantages roughly cancel out.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

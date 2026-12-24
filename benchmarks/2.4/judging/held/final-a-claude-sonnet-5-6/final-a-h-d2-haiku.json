@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A adds less that matters and has a title that states the change and date at once, in plain short sentences. B is slightly easier to scan with its headings, but it adds an unsupported reason for the new consent form and an unnecessary \"keep it for your records\" line.",
+ "A": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please read this note carefully and keep it for your records.",
+   "Because the lessons are at a new pool, we need a new consent form for every child."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

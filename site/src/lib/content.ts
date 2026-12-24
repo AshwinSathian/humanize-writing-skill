@@ -6,7 +6,7 @@ export type Faq = { q: string; a: string; more?: { href: string; label: string }
 export const faqs: Faq[] = [
   {
     q: 'What is humanizing-writing?',
-    a: "It's a skill for Claude Code that guides how Claude writes prose: docs, READMEs, reports, emails, blog posts, pull request descriptions. It loads whenever Claude is about to write a paragraph or more for a human reader, so the draft comes out without the usual machine habits and there's no separate rewrite step. You can also hand it a finished draft and ask Claude to humanize it. It's free, open source under the MIT licence, and at version 2.3.0 as of December 2026.",
+    a: "It's a skill for Claude Code that guides how Claude writes prose: docs, READMEs, reports, emails, blog posts, pull request descriptions. It loads whenever Claude is about to write a paragraph or more for a human reader, so the draft comes out without the usual machine habits and there's no separate rewrite step. You can also hand it a finished draft and ask Claude to humanize it. It's free, open source under the MIT licence, and at version 2.4.0 as of December 2026.",
   },
   {
     q: 'Does it get text past AI detectors such as GPTZero or Pangram?',
@@ -266,7 +266,7 @@ export const compareRows: CompareRow[] = [
   {
     name: 'humanizing-writing',
     runs: 'While Claude writes, and on request over a draft',
-    mechanism: 'Thirteen rules on claims, order, sentence shape, and endings. About 1,300 words loaded per use',
+    mechanism: 'Thirteen rules on claims, order, sentence shape, and endings. About 1,500 words loaded per use',
     scope: 'Ten named cases, from API reference to fiction to your own voice',
     test: '18 blind pairs against no skill and 1.1.1, 36 in three pre-registered tests of single rules, and 192 on a 24-task benchmark with a sealed half. Haiku, Sonnet, and Opus writing; Claude judges. Losses published',
     better: '',
@@ -278,7 +278,7 @@ export const compareRows: CompareRow[] = [
     mechanism: 'One explanation of why model text sounds as it does, then 26 patterns ordered by strength. About 4,200 words per use',
     scope: 'One paragraph on genre. Voice matching from a sample',
     test: 'Reports a blind preference test, 16 of 16',
-    better: 'A larger blind test, about 55,000 stars of use behind it, and install paths for more agents.',
+    better: 'A larger blind test, about 84,000 stars of use behind it, and install paths for more agents.',
   },
   {
     name: 'conorbronsdon/avoid-ai-writing',

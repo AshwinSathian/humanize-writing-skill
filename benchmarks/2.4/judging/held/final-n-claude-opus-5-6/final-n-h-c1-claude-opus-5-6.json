@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "Both replies correctly identify the message as human-written and advise leaving it alone, but A also offers a flattened rewrite that drops the author's voice (\"Let it rip!\") and the point about needlessly complicating the early git days. B keeps the text intact and gives the reader concrete points to take back to the reviewer; the authorship details in both are accurate but come from outside the request.",
+ "A": {
+  "invented": [
+   "that's Linus Torvalds' message for the first commit in the Linux kernel's git repo (1da177e4c3f4, April 2005)",
+   "people recognize it"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' first commit to the Linux kernel's git repository, from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful, but A states the supported formats in its opening line, so a searcher can judge fit at once, and it gives a useful next step for HEIC users. B is slightly leaner, but it mentions PDF and JPEG only under Use, and its \"These are copied\" leans on the heading to make sense.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

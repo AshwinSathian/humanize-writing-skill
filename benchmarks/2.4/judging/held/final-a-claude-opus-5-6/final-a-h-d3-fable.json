@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "Both replies state every supplied fact accurately, add nothing unsupported, and let a stranger understand, install and run the tool in one short read. A puts the originals-are-safe promise and requirements up front while B explains the basic command slightly more directly, but these differences are too small to favour either.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

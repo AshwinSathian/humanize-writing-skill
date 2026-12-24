@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and keep all the key facts, but A answers the reviewer's three questions more directly, with one clear priority and a separate \"Not tested\" section that also notes the timing was never checked with the timeout on. B's extra pointers on the join and batched writes are useful, but they cover nearly the whole change, and it presents deleting the helper as \"the next step\" a little more firmly than the notes do.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

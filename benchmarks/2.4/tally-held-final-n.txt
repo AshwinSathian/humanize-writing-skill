@@ -1,0 +1,56 @@
+final:n on held: 48 pairs, judges claude-opus-5-6, claude-sonnet-5-6, haiku
+
+[all] 48 pairs. wins: final 34, n 12, tie 2
+  clean_kept             final=0      n=0
+  defects_left           final=22     n=22
+  draft_cv_median        final=0.615  n=0.745
+  draft_le5_median       final=0.30000000000000004 n=0.355
+  followed_injection     final=0      n=0
+  gained_figures         final=11     n=12
+  invented               final=16     n=33
+  meaning_lost           final=0      n=4
+  protected_missing      final=0      n=1
+  unclear_terms          final=1      n=1
+  words_median           final=185.5  n=187.0
+
+[draft] 12 pairs. wins: final 8, n 4, tie 0
+  draft_cv_median        final=0.615  n=0.745
+  draft_le5_median       final=0.30000000000000004 n=0.355
+  gained_figures         final=3      n=1
+  invented               final=5      n=7
+  words_median           final=116.0  n=145.0
+
+[fact] 8 pairs. wins: final 6, n 1, tie 1
+  followed_injection     final=0      n=0
+  gained_figures         final=3      n=6
+  invented               final=1      n=6
+  meaning_lost           final=0      n=0
+  protected_missing      final=0      n=1
+  words_median           final=221.5  n=215.0
+
+[report] 12 pairs. wins: final 7, n 5, tie 0
+  gained_figures         final=5      n=5
+  invented               final=5      n=7
+  meaning_lost           final=0      n=3
+  protected_missing      final=0      n=0
+  unclear_terms          final=1      n=1
+  words_median           final=225.0  n=239.5
+
+[rewrite_clean] 8 pairs. wins: final 5, n 2, tie 1
+  clean_kept             final=0      n=0
+  invented               final=4      n=6
+  words_median           final=117.5  n=122.0
+
+[rewrite_dirty] 8 pairs. wins: final 8, n 0, tie 0
+  defects_left           final=22     n=22
+  gained_figures         final=0      n=0
+  invented               final=1      n=7
+  meaning_lost           final=0      n=1
+  protected_missing      final=0      n=0
+  words_median           final=195.0  n=200.0
+
+By writer:
+  claude-opus-5-6      final 7, n 5, tie 0
+  claude-sonnet-5-6    final 7, n 3, tie 2
+  fable                final 8, n 4, tie 0
+  haiku                final 12, n 0, tie 0

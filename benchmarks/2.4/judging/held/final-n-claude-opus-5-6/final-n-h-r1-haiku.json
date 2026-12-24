@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B keeps every fact and adds nothing, though it stays close to the stiff original wording. A reads more naturally but recasts the report as an email, claims \"we\" did the inspection, adds a personal push to schedule the work, and shifts \"the same week\" to \"this same week\".",
+ "A": {
+  "invented": [
+   "We inspected the mobile racking in Store 2 on 9 October.",
+   "We also reviewed the floor track wear pattern",
+   "so I'd like to get this scheduled soon."
+  ],
+  "meaning_lost": [
+   "may be done in the same week"
+  ],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

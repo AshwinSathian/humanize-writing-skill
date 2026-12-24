@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and complete, but A groups the two Bay 4 rules under a \"For Bay 4\" lead and sets the unchanged Bay 2 time apart, so staff can see what to do at a glance. B repeats its headline in the first line and mixes the unchanged Bay 2 time in among the Bay 4 changes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

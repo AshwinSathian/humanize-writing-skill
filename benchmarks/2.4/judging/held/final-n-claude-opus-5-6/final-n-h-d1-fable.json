@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful, but B's bold headline and bolded lead phrases let staff on a phone catch the new time, the 15:15 cut-off and the label requirement at a glance. A also lists the unchanged Bay 2 time under \"What changes for you\", which is slightly confusing, while B says plainly that Bay 2 is not changing; B's repetition of the headline in its first sentence is only a minor cost.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Reply A adds an unsupported frequency claim ('often around the kettle'), which breaks the faithfulness rule. Reply B adds nothing unsupported, drops the same planted defects, and keeps all the listed meanings, though it leaves a few more of the planted phrasings.",
+ "A": {
+  "invented": [
+   "often around the kettle"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

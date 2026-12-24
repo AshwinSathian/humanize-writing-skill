@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every fact and fit the word limit, but B also gives a reason for the new form that the request does not state. A's title puts the change and date first, and its numbered list makes the two parent actions and the form deadline easy to find, though B's headings are also clear.",
+ "A": {
+  "invented": [
+   "please sign it even if you signed one for Thornley Pool"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Because the pool is changing, we need a new consent form",
+   "This form is needed even if you signed one for Thornley Pool."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

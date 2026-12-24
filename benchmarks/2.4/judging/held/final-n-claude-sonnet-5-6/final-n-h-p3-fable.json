@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and clear, but A is easier for an outside manager to scan and states the six-point gap, while B adds an unsupported claim that the bridge junction is where buses lose the most time. A's one weakness is that it files the junction delays and driver feedback under \"How sure we are\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the bridge junction between 17:00 and 18:00 is still where buses lose the most time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

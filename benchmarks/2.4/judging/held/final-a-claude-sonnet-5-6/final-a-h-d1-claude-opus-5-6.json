@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "The replies are identical apart from the closing line, and both carry every fact clearly without adding anything. A's closing is slightly shorter for phone reading and B's is slightly more natural as a sentence, so neither has a meaningful edge.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

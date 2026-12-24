@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the original's point that experience has shown list comprehensions to be useful, along with 'a syntax similar to' and 'as data volumes grow', while A flattens the first to 'are used throughout Python' and strengthens the second to 'almost the same syntax'. Both read naturally and are equally clear, so B's closer fidelity decides it.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both rightly leave the human-written message alone and correctly identify it from outside knowledge, but B opens with the recommendation and gives the person clearer, more specific evidence to take back to the reviewer. A's advice is sound too, but its reasoning is thinner and its closing hypotheticals are more muddled.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' actual initial commit message for the Linux git repository, from 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git history, written in April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

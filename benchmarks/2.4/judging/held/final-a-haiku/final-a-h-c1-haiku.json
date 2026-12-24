@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies stay close to the request's facts, but B keeps the author's original sequence and wording more closely and adds no claims. A's phrase \"harder for no benefit\" goes beyond the author's \"unnecessarily complicated.\"",
+ "A": {
+  "invented": [
+   "harder for no benefit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

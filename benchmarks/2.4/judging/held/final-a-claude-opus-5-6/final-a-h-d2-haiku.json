@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both keep every fact and add only small extras, but B's short labelled sections let parents, including those new to English, quickly find the date, times, kit and form deadline. A adds an instruction about arriving on time, says 'From now on' although the change starts on 4 February, and repeats the kit reminder; B's weaknesses are an assumed reason for the form, a filler line and a length around the 150-word minimum.",
+ "A": {
+  "invented": [
+   "From now on, lessons will take place at Eastgate Leisure Centre",
+   "Please make sure your child arrives at school on time that day."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please read this note carefully and keep it for your records.",
+   "Because the lessons are at a new pool, we need a new consent form for every child."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful on the facts and nearly identical, but B adds its own recommendation to check the sensor, ideally before the swap, in the author's voice. B's numbered next steps are a little easier to act on, while A still makes clear that Marek's agreement comes first and keeps to the notes.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "It would also be worth checking the position 6 sensor, ideally before the swap."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

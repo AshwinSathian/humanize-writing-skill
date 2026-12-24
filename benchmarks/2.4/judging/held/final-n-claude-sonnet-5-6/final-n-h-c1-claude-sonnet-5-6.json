@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "Both correctly advise leaving the message unchanged, attribute it accurately to Linus Torvalds and point to the same human touches. B gives slightly more to answer the reviewer with, while A is a bit tighter and usefully allows that the wrong text may have been pasted, so neither is clearly better.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' actual initial commit message for the Linux git repository, from 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git history, written in April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "Reply B separates the dates, the kit list, and the action required into clearly labelled sections, which suits parents who may not read English well and need to find what to pack and what to return. Reply A adds two small claims the request does not support: that parents should re-sign 'even if you signed one for Thornley Pool', and that the kit is needed 'for every lesson'.",
+ "A": {
+  "invented": [
+   "This is a new form, so please sign it even if you signed one for Thornley Pool.",
+   "For every lesson, your child needs to bring:"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

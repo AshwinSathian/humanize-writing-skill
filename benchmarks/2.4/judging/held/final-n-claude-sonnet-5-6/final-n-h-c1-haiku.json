@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the title, the lack of good infrastructure as the reason, and the author's \"Let it rip!\" sign-off. B drops the last two, alters the title, and turns the point about complicating the early git days into one about \"the early history\" making things harder.",
+ "A": {
+  "invented": [
+   "for no benefit"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the early history would make things harder to work with"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps the point that the risk lies in the load plan rather than the steel, which Reply B drops, and it does not attribute the floor-track review to Marsh. Both replies link re-levelling to the move's week, a small addition the request does not support.",
+ "A": {
+  "invented": [
+   "may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor tracks",
+   "The re-levelling may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

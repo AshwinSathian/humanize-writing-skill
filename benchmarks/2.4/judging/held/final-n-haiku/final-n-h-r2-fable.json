@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both keep the facts, quote, and the microwave rule, but B stays in newsletter voice and avoids A's meta-notes and its softening of the hall-booking claim, which the request stated as fact. B's invented 'small crowd around the kettle' is a real flaw, though it is less serious than A's unrequested editorial commentary.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 2,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "there's usually a small crowd around the kettle"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

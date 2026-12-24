@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and clear, but A keeps certainty, the remaining problem and next steps cleanly separated and labels the figures as weekday data next to the numbers. B puts the bridge junction pinch and driver preference under \"How sure we are\", which muddles that answer, and adds a comparison with \"the earlier versions\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "most of those prefer the new timetable to the earlier versions"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

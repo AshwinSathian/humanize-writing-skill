@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful to the facts and invent nothing. Reply A groups the Bay 4 rules under a 'For Bay 4:' label and keeps the Bay 2 line separate, which is easier for a phone reader to scan. Reply B's bullets list the Bay 2 item alongside the Bay 4 rules, which blurs which bay each instruction applies to.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and clear, but B states the weekday-only limit explicitly and avoids A's editorial 'encouraging' gloss on driver feedback, while its bulleted 'How sure we are' section suits a reader outside timetabling.",
+ "A": {
+  "invented": [
+   "Driver feedback is encouraging"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

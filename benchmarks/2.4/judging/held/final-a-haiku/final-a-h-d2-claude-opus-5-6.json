@@ -1,0 +1,22 @@
+{
+ "prefer": "A",
+ "reason": "Both letters are close and both add an unsupported offer of help with reading or the form. Reply B additionally asserts a policy that every family must re-sign even if they have signed before, which the request does not state, so A is slightly more faithful; B's \"coach (bus)\" gloss is a small clarity advantage.",
+ "A": {
+  "invented": [
+   "We need a new form for every child in Year 4.",
+   "If you have any questions, or if you would like help to read this letter or fill in the form, please speak to us at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We need a new form from every family, even if you have signed one before.",
+   "If you have a question, or if you would like help to read this letter or fill in the form, please speak to us at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

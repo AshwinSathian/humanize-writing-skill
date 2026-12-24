@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Reply A stays closer to the request: it adds no causal claim about how the shelves were loaded and keeps the re-levelling timing as stated. Reply B adds an inference about loading and ties the re-levelling to the move, which the request does not say.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "which points to how the shelves have been loaded rather than to the steel itself",
+   "so this needs dealing with even though nothing has given way",
+   "The re-levelling may be done in the same week as the move"
+  ],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

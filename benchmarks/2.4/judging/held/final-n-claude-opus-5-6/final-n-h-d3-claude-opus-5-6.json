@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "The two are nearly identical in structure and clarity, but A invents an original filename (`scan0042.pdf`) for the example and adds advice to check `unsorted` after each run and rename by hand. B stays closer to the supplied facts and states explicitly that `--dry-run` prints the new names and writes no files.",
+ "A": {
+  "invented": [
+   "A scan called `scan0042.pdf` becomes:",
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first.",
+   "Check there after each run for anything you need to rename by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

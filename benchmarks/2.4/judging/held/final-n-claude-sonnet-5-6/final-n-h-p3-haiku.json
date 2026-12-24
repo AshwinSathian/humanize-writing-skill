@@ -1,0 +1,27 @@
+{
+ "prefer": "B",
+ "reason": "B reports the driver feedback correctly (19 of 31 returned the sheet, most preferring v3), while A turns this into 31 responses with 19 in favour. B also leads clearly with the result and its uncertainty, and adds less that the notes don't support.",
+ "A": {
+  "invented": [
+   "19 of the 31 who responded said they preferred the new version.",
+   "I'll let you know as soon as we hear back.",
+   "In the meantime, I can share the weekly figures if that would be useful."
+  ],
+  "meaning_lost": [
+   "most prefer v3"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "Until we can separate the two, we're treating v3 as promising but not proven.",
+   "We'll update you once they decide."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

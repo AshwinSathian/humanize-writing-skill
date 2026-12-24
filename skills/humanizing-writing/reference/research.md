@@ -234,4 +234,5 @@ notes:
 - `reference/oss-skills-review.md`: teardown of 13 existing published humanizer skills/prompts
 - `reference/research/2026-update.md`: 18 further sources read for 2.0.0
 - `reference/research/2026-11-no-slop.md`: the No AI Slop manifesto and the reader-cost, length-bias and homogenization literature behind 2.2.0
+- `reference/research/2026-12-update.md`: Wikipedia's page, 25 papers, vendor guides and other tools from 25 November to 25 December 2026, behind 2.4.0
 - `reference/claude-tics.md`: current Claude habits, dated, with evidence tiers

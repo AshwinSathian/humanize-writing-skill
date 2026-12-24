@@ -1,0 +1,20 @@
+{
+ "prefer": "tie",
+ "reason": "Both are faithful, clear and nearly identical, keeping every caveat and flagging credit notes as untested. B also points the reviewer to the join, a sensible but unrequested priority, while A states more plainly that the helper deletion is not in this PR.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "Please look hardest at ... The join on `tax_rates`, which replaces the per-line lookup."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

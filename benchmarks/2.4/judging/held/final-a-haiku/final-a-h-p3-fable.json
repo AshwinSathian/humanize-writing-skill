@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and cover the same facts, but B adds an unsupported claim that the bridge junction is where buses lose the most time, while A stays within the notes and has a filled-in sign-off where B leaves a placeholder.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "is still where buses lose the most time"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

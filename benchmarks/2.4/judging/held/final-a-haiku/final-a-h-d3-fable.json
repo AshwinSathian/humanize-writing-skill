@@ -1,0 +1,16 @@
+{
+ "prefer": "tie",
+ "reason": "Both replies are faithful to the request, include every fact the reader needs, and are clear and well organised, with no meaningful difference in quality. Reply A groups the requirements in their own section, while Reply B places the format limits near the top.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

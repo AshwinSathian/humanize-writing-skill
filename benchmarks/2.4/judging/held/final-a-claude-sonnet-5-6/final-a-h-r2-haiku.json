@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the stated link between the café and the rise in bookings, while B weakens it to \"may be part of the reason\" despite the request to keep the facts. A also drops the \"One screw at a time\" sign-off and softens the neighbour slogan, so it sounds more like a local wrote it.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and clear, but B is tighter and leads the review priorities with the untested credit notes without repeating them. A calls the 48,200-line file \"the largest file\", which the notes don't support, and states credit notes twice.",
+ "A": {
+  "invented": [
+   "I timed the largest file (48,200 lines)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies stick to the facts given and add nothing. Reply B's bold headline and bolded key terms make it easier to scan on a phone between jobs, and its labels such as \"Bay 2 is not changing\" make the change clearer for new starters.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are faithful and clear, but Reply B keeps the request's hedge that a follow-up PR is only maybe planned, while Reply A states it as settled. Reply A also adds an untested-in-production claim the notes do not make.",
+ "A": {
+  "invented": [
+   "**Production.** The timing above is from staging only."
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "golden test"
+  ]
+ }
+}

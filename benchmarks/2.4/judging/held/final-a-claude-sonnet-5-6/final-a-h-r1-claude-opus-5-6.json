@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "B keeps all the facts, leads with the decision the head of collections has to approve, and drops the filler line \"nothing else changes\". A also credits the floor track review to Marsh, which the request never says, though B's \"correlates with\" is a little stiff.",
+ "A": {
+  "invented": [
+   "She also reviewed the wear pattern on the floor track"
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

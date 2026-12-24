@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Reply A keeps every fact, the quote, and the closing line \"One screw at a time.\" and adds nothing beyond the request. Reply B silently drops that closing line and appends an unrequested editorial note, though its prose reads slightly more naturally.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

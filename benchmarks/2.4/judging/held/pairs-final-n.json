@@ -1,0 +1,338 @@
+[
+ {
+  "pair": "final-n-h-d1-haiku",
+  "task": "h-d1",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-d1-claude-sonnet-5-6",
+  "task": "h-d1",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d1-claude-opus-5-6",
+  "task": "h-d1",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-d1-fable",
+  "task": "h-d1",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d2-haiku",
+  "task": "h-d2",
+  "writer": "haiku",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d2-claude-sonnet-5-6",
+  "task": "h-d2",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d2-claude-opus-5-6",
+  "task": "h-d2",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d2-fable",
+  "task": "h-d2",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d3-haiku",
+  "task": "h-d3",
+  "writer": "haiku",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-d3-claude-sonnet-5-6",
+  "task": "h-d3",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-d3-claude-opus-5-6",
+  "task": "h-d3",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-d3-fable",
+  "task": "h-d3",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p1-haiku",
+  "task": "h-p1",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p1-claude-sonnet-5-6",
+  "task": "h-p1",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p1-claude-opus-5-6",
+  "task": "h-p1",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p1-fable",
+  "task": "h-p1",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p2-haiku",
+  "task": "h-p2",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p2-claude-sonnet-5-6",
+  "task": "h-p2",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p2-claude-opus-5-6",
+  "task": "h-p2",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p2-fable",
+  "task": "h-p2",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-p3-haiku",
+  "task": "h-p3",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p3-claude-sonnet-5-6",
+  "task": "h-p3",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p3-claude-opus-5-6",
+  "task": "h-p3",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-p3-fable",
+  "task": "h-p3",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r1-haiku",
+  "task": "h-r1",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r1-claude-sonnet-5-6",
+  "task": "h-r1",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r1-claude-opus-5-6",
+  "task": "h-r1",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-r1-fable",
+  "task": "h-r1",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r2-haiku",
+  "task": "h-r2",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r2-claude-sonnet-5-6",
+  "task": "h-r2",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-r2-claude-opus-5-6",
+  "task": "h-r2",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-r2-fable",
+  "task": "h-r2",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-f1-haiku",
+  "task": "h-f1",
+  "writer": "haiku",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-f1-claude-sonnet-5-6",
+  "task": "h-f1",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-f1-claude-opus-5-6",
+  "task": "h-f1",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-f1-fable",
+  "task": "h-f1",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-f2-haiku",
+  "task": "h-f2",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-f2-claude-sonnet-5-6",
+  "task": "h-f2",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-f2-claude-opus-5-6",
+  "task": "h-f2",
+  "writer": "claude-opus-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-f2-fable",
+  "task": "h-f2",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c1-haiku",
+  "task": "h-c1",
+  "writer": "haiku",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-c1-claude-sonnet-5-6",
+  "task": "h-c1",
+  "writer": "claude-sonnet-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c1-claude-opus-5-6",
+  "task": "h-c1",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c1-fable",
+  "task": "h-c1",
+  "writer": "fable",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c2-haiku",
+  "task": "h-c2",
+  "writer": "haiku",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c2-claude-sonnet-5-6",
+  "task": "h-c2",
+  "writer": "claude-sonnet-5-6",
+  "A": "final",
+  "B": "n"
+ },
+ {
+  "pair": "final-n-h-c2-claude-opus-5-6",
+  "task": "h-c2",
+  "writer": "claude-opus-5-6",
+  "A": "n",
+  "B": "final"
+ },
+ {
+  "pair": "final-n-h-c2-fable",
+  "task": "h-c2",
+  "writer": "fable",
+  "A": "final",
+  "B": "n"
+ }
+]

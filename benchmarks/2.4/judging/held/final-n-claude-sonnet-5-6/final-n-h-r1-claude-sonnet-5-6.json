@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both keep all the listed facts, but A removes more of the machine-sounding phrasing and reads more naturally. B's recommendation-first opening helps an approver, but it keeps stiff lines such as \"This matters because\" and \"is associated with\".",
+ "A": {
+  "invented": [
+   "how we've planned the loading"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "isn't a retreat from using the racking"
+  ],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ }
+}

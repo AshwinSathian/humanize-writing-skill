@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both correctly say the message is human-written and should be left alone, but B stands by that, explains why the text works, and offers to look at any specific line the reviewer objects to. A undercuts its own advice with an unneeded rewrite that shifts the meaning slightly (\"don't have a lot of good infrastructure\" becomes \"don't have good infrastructure\") and flattens some of the original voice.",
+ "A": {
+  "invented": [
+   "That message is the first commit in the Linux kernel's git history, written by Linus Torvalds in 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds's commit message from April 2005, the first commit in the Linux kernel's git history"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

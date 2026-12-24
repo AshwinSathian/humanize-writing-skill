@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both replies are nearly identical and faithful to the request, but A invents an example filename (`scan0042.pdf`) and adds rename-by-hand advice the request does not support. B stays closer to the given facts while still covering install, a dry run, and the unsorted folder.",
+ "A": {
+  "invented": [
+   "A scan called `scan0042.pdf` becomes:",
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first.",
+   "Check there after each run for anything you need to rename by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "It does not read HEIC, the default photo format on many iPhones, so convert those photos to JPEG first."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

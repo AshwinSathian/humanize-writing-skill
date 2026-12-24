@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A states plainly that the timetable change can't yet be credited with the rise and keeps the bridge junction problem separate. B's \"how much of the rise is due to our timetable change\" implies some of it is, and B files the junction problem under \"How sure we are\", which could confuse an outside reader.",
+ "A": {
+  "invented": [
+   "The worst problem remaining is at the bridge junction"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "prefer the new timetable to the earlier versions"
+  ],
+  "meaning_lost": [
+   "can't say v3 caused the rise"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

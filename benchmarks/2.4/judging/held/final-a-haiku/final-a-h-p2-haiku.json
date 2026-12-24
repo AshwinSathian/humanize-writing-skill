@@ -1,0 +1,28 @@
+{
+ "prefer": "A",
+ "reason": "Both replies keep every required fact and stay close to the notes, but B adds an instruction for Beatriz to confirm the slot with Marek and overstates the sensor check. A's extra interpretation is hedged and its structure makes the open blocker and next step easier to find at a glance.",
+ "A": {
+  "invented": [
+   "Checking this before the swap seems worthwhile.",
+   "If it reads low, the cold corner may not be real.",
+   "If it stays on position 6, the problem is probably the position itself."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "Please confirm the slot with him before you plan around it.",
+   "If the lids start failing at position 2 and the fault stops at position 6, H3 is supported. If nothing changes, H3 is probably wrong.",
+   "If it does not, the 171 °C reading is wrong and the cold-corner theory needs another look."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": [
+   "cold-corner theory"
+  ]
+ }
+}

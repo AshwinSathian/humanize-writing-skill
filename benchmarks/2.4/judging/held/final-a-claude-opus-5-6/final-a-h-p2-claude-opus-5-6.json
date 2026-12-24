@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every fact and its uncertainty, but B says at the outset that the cause isn't confirmed and sets out the next steps as one ordered list, including the head move itself. A is also clear, but it splits the test across two sections and adds advice of its own on how to weigh the squeeze test results against the temperatures.",
+ "A": {
+  "invented": [
+   "Go by the squeeze test results as well as the temperatures, especially if the sensor still hasn't been checked."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

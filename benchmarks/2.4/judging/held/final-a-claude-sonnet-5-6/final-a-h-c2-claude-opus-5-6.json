@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "A keeps the original logic, that many use cases don't need a full list in memory, and reads cleanly. B's \"many of them build a full list in memory\" wrongly implies that only some list comprehensions do so, and its note adds an unrequested remark about who wrote the source.",
+ "A": {
+  "invented": [
+   "The original closely matches the text of PEP 289, the Python proposal for generator expressions",
+   "The performance comparison also dates from Python 2.4 (2004)"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

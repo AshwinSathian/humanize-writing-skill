@@ -1,0 +1,24 @@
+{
+ "prefer": "A",
+ "reason": "A stays closer to the notes while still separating the unproven guess, the unchecked sensor and the ruled-out causes, and it says what to do first. B's ordered next steps are handy, but it adds its own diagnostic conclusions and recasts the good batch as only something the author has been treating as good.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the test I most want done",
+   "I've been treating this as the good batch.",
+   "The 171 °C figure may be a sensor fault and not a real cold spot, so it is worth verifying before leaning on it.",
+   "Check the position 6 temperature sensor.",
+   "If the failures move to position 2, the head is the cause. If they stay at position 6, the cause is something else at that position."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and keep every key caveat, but A is slightly better: it separates what to review from what is untested and states that production and timeout-on timing were not checked. B's extra review targets are reasonable but are its own priorities, and it slightly elaborates on the stale-rate behaviour.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "the rest of the file gets the stale rate"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

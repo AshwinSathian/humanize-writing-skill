@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both keep all the key facts, but A opens with the recommendation the reader has to approve and explains the move in plainer terms, while B keeps the awkward 'rebalancing... isn't a retreat' line. A's claim that the boxes are 'not taken off the racking altogether' goes slightly beyond the source, but B makes a similar addition with 'a retreat from using the racking'.",
+ "A": {
+  "invented": [
+   "The boxes are being redistributed, not taken off the racking altogether."
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "isn't a retreat from using the racking"
+  ],
+  "meaning_lost": [],
+  "defects_left": 4,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies cover the request's facts, but A adds advice to convert HEIC files to JPEG, which the request does not support. B stays within the given facts and is slightly clearer about the basic run.",
+ "A": {
+  "invented": [
+   "If your receipts are in HEIC format, convert them to JPEG first."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

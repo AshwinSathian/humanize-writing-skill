@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both carry the same facts in the same order with nothing invented, but B uses Slack's single-asterisk bold, so it displays cleanly when posted straight in the channel, while A's double asterisks can show up as literal symbols on a phone. B's 'no change to the time' for Bay 2 is also slightly more precise than A's 'no change'.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

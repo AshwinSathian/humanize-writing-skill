@@ -1,0 +1,20 @@
+{
+ "prefer": "B",
+ "reason": "Both rightly advise leaving the human-written message alone, but B does so more concisely and without offering an unneeded edit. A's optional rewrite drops the point that the 3.2GB is \"space\", gains nothing, and calls the long sentence the \"last\" one when \"Let it rip!\" follows it.",
+ "A": {
+  "invented": [
+   "It's Linus Torvalds' message for the first commit in the Linux kernel's git repository, from April 2005, long before AI writing tools."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' first commit to the Linux kernel's git repository, from April 2005, long before AI writing tools existed."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

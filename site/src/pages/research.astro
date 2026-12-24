@@ -15,6 +15,50 @@ const description =
     Model judges preferred text written with the skill in every round so far. The samples are small and the judges are Claude models, so the losses and limits are here too.
   </PageHead>
 
+  <section class="row" data-reveal aria-labelledby="newest">
+    <div class="body">
+      <h2 id="newest">On the newest Claude models, with one rule that failed</h2>
+      <p>
+        On 25 December 2026 we read a month of new sources (Wikipedia&rsquo;s page, 25 papers, the vendors&rsquo;
+        guides, eleven other tools) and tested nine changes on 12 new tasks. Claude Haiku 5.5, Sonnet 5.6, Opus 5.6,
+        and Fable 5.2 wrote, and three Claude judges compared pairs blind. A rule on writing for a reader who
+        hasn&rsquo;t seen the work failed its test: reports written with it had more invented content and more terms
+        the reader couldn&rsquo;t resolve. It was left out, and the rest was run again as the text that ships.
+      </p>
+      <div class="scroll">
+        <table>
+          <caption class="visually-hidden">The 2.4.0 rules against 2.3.0 and against no skill, 48 pairs each</caption>
+          <thead>
+            <tr>
+              <th scope="col">25 December 2026, 48 pairs each</th>
+              <th scope="col">2.4.0</th>
+              <th scope="col">Other</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pairs won against 2.3.0</th><td>31</td><td>13</td></tr>
+            <tr><th scope="row">Passages with invented content, against 2.3.0</th><td>22</td><td>29</td></tr>
+            <tr><th scope="row">Pairs won against no skill</th><td>34</td><td>12</td></tr>
+            <tr><th scope="row">Passages with invented content, against no skill</th><td>16</td><td>33</td></tr>
+            <tr><th scope="row">Write-ups of work, pairs won against no skill</th><td>7</td><td>5</td></tr>
+            <tr><th scope="row">Opus 5.6 writing, pairs won against no skill</th><td>7</td><td>5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The skill helps the smallest model most (Haiku, 12 pairs to 0 against no skill) and the largest least. On
+        write-ups of work, 2.3.0 lost to no skill, 5 pairs to 7, because the judges preferred headings and lists;
+        2.4.0&rsquo;s 7 to 5 doesn&rsquo;t settle that. Every judge was a Claude model, and no person has read these
+        pairs.
+      </p>
+    </div>
+    <aside class="margin" aria-label="Sources">
+      <a href={blob('benchmarks/2.4/result.md')}>The result, losses first</a>
+      <a href={blob('benchmarks/2.4/preregistration.md')}>The rules set before the run</a>
+      <a href={blob('skills/humanizing-writing/reference/research/2026-12-update.md')}>What the month&rsquo;s sources say</a>
+    </aside>
+  </section>
+
   <section class="row" data-reveal aria-labelledby="benchmark">
     <div class="body">
       <h2 id="benchmark">A larger rewrite we tested and mostly didn&rsquo;t ship</h2>

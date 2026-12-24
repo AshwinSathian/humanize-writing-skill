@@ -1,0 +1,27 @@
+{
+ "prefer": "B",
+ "reason": "A misreports the driver feedback, saying 19 of 31 respondents preferred the new version when 19 of 31 returned the sheet and most of those prefer it, and it also offers weekly figures the notes never mention. B keeps the facts and the uncertainty about cause accurate and explains its labels, though it carries slightly more internal terminology than this reader needs.",
+ "A": {
+  "invented": [
+   "19 of the 31 who responded said they preferred the new version.",
+   "I'll let you know as soon as we hear back.",
+   "In the meantime, I can share the weekly figures if that would be useful."
+  ],
+  "meaning_lost": [
+   "most prefer v3"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "we're treating v3 as promising but not proven",
+   "We'll update you once they decide."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "prefer": "A",
+ "reason": "Both letters cover the request's facts clearly, but B adds a reason for the new forms and a promise of help that the request does not support. A adds fewer unsupported claims and flags its own added offer of help in the note after the letter.",
+ "A": {
+  "invented": [
+   "We need a new form for every child in Year 4.",
+   "If you have any questions, or if you would like help to read this letter or fill in the form, please speak to us at the school office."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "We need a new form from every family because the pool is changing.",
+   "The form gives your permission for your child to swim at Eastgate.",
+   "If you have a question, or if you would like help with this letter or the form, please ask at the school office. We are happy to help."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

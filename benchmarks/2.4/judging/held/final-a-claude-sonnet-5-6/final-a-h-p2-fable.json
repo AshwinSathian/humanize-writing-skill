@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "B is more faithful: it gives the leading guess, the evidence, the unchecked sensor and the pending downtime without adding conclusions. A adds a decision rule for the swap test, including \"the head is the cause\", which the notes don't support and which could lead Beatriz to treat one result as proof.",
+ "A": {
+  "invented": [
+   "I want to run a test on Thursday that should confirm or rule out the leading explanation",
+   "If the low reading and the failed seals move to position 2, the head is the cause.",
+   "If they stay at position 6, look at the sensor and whatever else is specific to that position.",
+   "The first thing to do is get Marek in maintenance to agree to downtime on line 2."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The first thing I need from you is to get Marek in maintenance to agree to downtime on Thursday for the test below."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

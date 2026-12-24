@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful and nearly identical, but B also directs Tomasz to the join on tax_rates, the core of the change, as well as to the unchecked credit notes, so it better answers where to look hardest. A names only credit notes, though its wording about the helper not being part of this PR is slightly clearer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Reply B's headed sections make the times, kit, and deadline easier for parents with limited English to find at a glance, and it avoids adding a checklist instruction. Both replies add some unsupported instructions, and B's claim about why a new consent form is needed is also not in the request.",
+ "A": {
+  "invented": [
+   "Please make sure your child arrives at school on time that day.",
+   "Please check that your child has all three items before Thursday 4 February."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please read this note carefully and keep it for your records.",
+   "Because the lessons are at a new pool, we need a new consent form for every child."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

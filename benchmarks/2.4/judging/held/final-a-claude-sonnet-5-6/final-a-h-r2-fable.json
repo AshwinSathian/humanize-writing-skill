@@ -1,0 +1,19 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the request, while A adds \"Some stayed longer than that\" and a \"usually around the kettle\" detail and keeps the padded closing line. B is also tighter and reads more naturally for residents, and its notes are shorter and useful.",
+ "A": {
+  "invented": [
+   "usually around the kettle",
+   "Some stayed longer than that."
+  ],
+  "meaning_lost": [],
+  "defects_left": 1,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

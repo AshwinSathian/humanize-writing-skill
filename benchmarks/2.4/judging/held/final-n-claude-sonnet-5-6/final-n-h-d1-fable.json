@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both are faithful, but B is easier to scan on a phone, with a headline giving the new time and date and bolded cut-off and label actions. It also clearly says Bay 2 is not changing, whereas A lists Bay 2 under \"What changes for you\", which could confuse readers.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

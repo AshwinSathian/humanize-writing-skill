@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies stay faithful to the source and add no unsupported claims. B reads a little more naturally, with clearer transitions such as \"That gap has closed\" and a spelled-out \"Python 2.4\".",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

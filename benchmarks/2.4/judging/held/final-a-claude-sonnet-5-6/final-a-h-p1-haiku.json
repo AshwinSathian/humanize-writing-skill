@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B keeps the follow-up deletion as tentative (\"possible\", not agreed), while A says it is \"planned\", which overstates the notes. Both are otherwise faithful and clear, and B's separate \"What changed\" section and concrete review pointers serve a newcomer slightly better.",
+ "A": {
+  "invented": [
+   "Deleting it is planned as a follow-up PR"
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

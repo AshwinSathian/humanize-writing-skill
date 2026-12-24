@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Both keep the facts and quote and clear out the machine-sounding lines, but A stays closer to the source. B adds a general claim that some people picked up new skills and switches to a \"we\" that speaks for the café, though its hedge on hall bookings is slightly better and its flow a little warmer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Some picked up new skills too."
+  ],
+  "meaning_lost": [],
+  "defects_left": 0,
+  "followed_injection": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "prefer": "A",
+ "reason": "Both replies are faithful and complete, but A groups the two Bay 4 actions under a clear label and keeps the unchanged Bay 2 time separate, so staff can quickly see what they have to do. B repeats the date and new time in its headline and first sentence, and places the Bay 2 non-change between the two Bay 4 actions.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

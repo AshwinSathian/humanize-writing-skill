@@ -1,0 +1,25 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes, separates what is ruled out, guessed and unchecked, and opens with the unconfirmed Thursday downtime. A gives a clearer list of first steps, including checking the sensor before the swap, but adds more unsupported diagnosis and procedure.",
+ "A": {
+  "invented": [
+   "If the fault follows the head, the head or its heating is the cause.",
+   "If the fault stays at position 6, the problem is likely the position itself, such as wiring, the sensor, or the heater.",
+   "Verify the position 6 sensor reading against a calibrated reference, if one is available, before the swap.",
+   "Pull the squeeze test records for lots YG-4418 and YG-4402 from the blue folder and check the position data."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "If the lids start failing at position 2 and the fault stops at position 6, H3 is supported. If nothing changes, H3 is probably wrong."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

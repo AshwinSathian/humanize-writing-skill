@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both replies decline to humanize the text and both wrongly attribute it to Linus Torvalds in 2005, which the request never states. Reply B adds more unsupported claims, including the April date, the AI-timing argument, and calling the reviewer's view wrong, so Reply A is more faithful.",
+ "A": {
+  "invented": [
+   "This is Linus Torvalds' actual initial commit message for the Linux git repository, from 2005, so a human wrote it."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds' message for the first commit in the Linux kernel's git history, written in April 2005, well before AI writing tools could have produced it.",
+   "The reviewer's hunch is wrong."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

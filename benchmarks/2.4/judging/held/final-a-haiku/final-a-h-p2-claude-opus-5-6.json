@@ -1,0 +1,18 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep the notes' facts and caveats, but B states up front that the cause is unconfirmed and gives a clear numbered order of steps, with the sensor check before the head move. A's structure is slightly harder to scan and its fallback guidance is vaguer.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

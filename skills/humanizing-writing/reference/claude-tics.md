@@ -1,8 +1,15 @@
 # Current Claude Habits
 
 Compiled October 2026 from reports about Claude Opus 5 and Claude Fable
-5.1. Revised 25 November 2026 against Graphite's Opus 5.5 report, read
-in full. Nothing here was measured for this repository.
+5.1. Revised 25 November 2026 against Graphite's Opus 5.5 report, and
+25 December 2026 against Anthropic's guides to Fable 5.2, Opus 5.6,
+Sonnet 5.6 and Haiku 5.5, Graphite's data files of 21 October, and
+Clark et al. Nothing here was measured for this repository.
+
+**No third party has measured Fable 5.2 (9 November 2026), Opus 5.6 or
+Sonnet 5.6 (both 21 December 2026).** For those models this file has
+only what Anthropic says about them. The measured rows stop at Opus
+5.5.
 This file dates faster than anything else in the repo. Graphite found
 that 55% to 72% of the tells it measured differ between a family's two
 latest versions. Re-check this file after each Claude model release and
@@ -23,9 +30,16 @@ Strongest first:
   *The Economist*'s study (30 July 2026), read through secondary
   sources because it is paywalled; it does not say which Claude version
   it tested.
+  Graphite's report of 21 October 2026 adds data files with every
+  model's rate for each phrase; figures cited to that date are this
+  repository's division of the model's rate by the human rate. Also
+  Clark, Martin and Mahowald (arXiv 2610.29162, October 2026), 14 models
+  against genre-matched human text, abstract read.
 - **Vendor documentation**: Anthropic's own prompting guides. The vendor
   is describing its own model, but the statements are unmeasured and
-  compare the model with its predecessor, not with human writers.
+  compare the model with its predecessor, not with human writers. Where
+  a guide gives a prompt to fix a habit, the habit is inferred from the
+  fix, and the row says so.
 - **Community report**: two blog posts summarizing forum threads. The
   threads themselves were not read. None of it is measured, and one
   widely shared post can make a habit look more common than it is.
@@ -38,6 +52,12 @@ writers.
 
 | Habit | Example | Rule in `SKILL.md` | Evidence |
 |---|---|---|---|
+| Compressed prose: stacked nouns, dropped "that" and "which", things given the verbs of people (Opus 5.5, Fable 5 and seven other models) | "is_file() swallows that and returns False"; "reader-patience budget" | Let sentence length follow the content ("Write full sentences"); Replace a figure of speech with the fact it stands for | Measured, third party: Clark et al. (Oct 2026): "all nine frontier and near-frontier models use more inanimate subjects with animate verbs and more low-frequency n-grams" than human writing, "and most also use longer dependencies, more stacked nouns, and more reduced object relatives in conversation". No comprehension test was run. Wikipedia talk-page editors describe the same in Claude text ("The variable carries the information"), unmeasured |
+| Dense final reports: long sentences joined by semicolons, terms coined during the work, references that only make sense later (Fable 5.2) | n/a | Lead with what the reader came for; Let sentence length follow the content | Vendor documentation: Anthropic, "Prompting Claude Fable 5.2". Inferred from the fix: its suggested prompt asks for "clear, understandable full sentences" and says "Do not use a term or abbreviation that you made up during the work", and Anthropic reports it "made final reports less dense and reduced the number of semicolons". A rule on coined terms was tested here twice and not adopted (`reference/held-out-labels-test/result.md`, and the 2.4.0 entry in the CHANGELOG) |
+| Terse to the point of leaving things out (Opus 5.6) | n/a | Lead with what the reader came for. Its second sentence, "Leave out what this reader will not use", can make this worse; if a long piece from Opus 5.6 is missing points, ask for them | Vendor documentation: Anthropic, "Prompting Claude Opus 5.6": the model "writes more concisely than Claude Opus 5.5. In rare cases, its writing is too terse for detailed work such as legal review." |
+| Reports that leave out what failed or was not checked (Sonnet 5.6) | n/a | Make claims specific and checkable ("If you don't know, say so") | Vendor documentation: Anthropic, "Prompting Claude Sonnet 5.6": the model "sometimes leaves out important details when it reports on its work" |
+| Bold lead-in on every list item, and a list that brings headers and length with it (Sonnet 5.6; Opus 5.5) | n/a | Let structure follow the content | Vendor documentation: the published claude.ai system prompt for Sonnet 5.6 (21 Dec 2026) tells it to write "list items as plain sentences without bold lead-ins" and not to "treat using a list as a reason to add headers or length". Community report: Jim Bennett (30 Sep 2026) counted about 2.5 times as many bold lead-in bullets in Opus 5.5 posts as in Opus 5 posts, 80 posts, his own labels |
+| Following a style rule past its purpose (Fable 5.2, Sonnet 5.6) | choppy sentences under a word limit; no lists at all under a rule against Markdown | Let structure follow the content; the Scope section | Vendor documentation: Anthropic, "Prompting Claude Fable 5.2" ("a hard limit ... can make its prose choppy") and "Prompting Claude Sonnet 5.6" ("the model almost never used a list unless the user asked for one"). This is a reason `SKILL.md` gives no limits and says when a list fits |
 | Announcing that something matters instead of showing it (Opus 5.5) | "this matters", "why X matters" | Stop when the content stops ("Don't announce a point before making it") | Measured, third party: Graphite (1 Oct 2026), "this matters" at 116x and "why _ matters" at 92x the human rate |
 | Significance by comparison (Opus 5.5) | "is more than a _, it", "rather than simply" | Deny X only when this reader is likely to believe X | Measured, third party: Graphite (1 Oct 2026), 98x and 32x the human rate |
 | Evaluative adjectives (Opus 5.5) | "dependable", "steady", "thoughtful", "meaningful" | Make claims specific and checkable | Measured, third party: Graphite (1 Oct 2026), 23x, 11x, 9x and 8x the human rate. "dependable" and "steady" are also on Wikipedia's GPT-6 list (`reference/gpt-tics.md`) |
@@ -51,8 +71,22 @@ writers.
 | "Not X but Y" and rule-of-three | n/a | Stop when the content stops; let structure follow the content | Measured, third party: *The Economist* (30 Jul 2026) reports ChatGPT and Claude using these devices most per 1,000 sentences |
 | Em dash above the human rate (Opus 5 and earlier) | n/a | Put asides in commas or parentheses | Measured, third party: *The Economist* (30 Jul 2026): of ChatGPT, Claude, Gemini, and Grok, only Claude exceeded the human em-dash rate. Opus 5.5 no longer does this: Graphite (1 Oct 2026) measures 0.015 em dashes per 1,000 words against 2.92 for Opus 5, a 99% drop. Delete this row once no supported model shows it |
 | Stock figurative phrases (Opus 5) | "load-bearing", "carries the argument" | Replace a figure of speech with the fact it stands for | Community report (explainx.ai and paddo.dev, summarizing Hacker News and r/ClaudeAI threads from August 2026). Not in Graphite's Opus 5.5 lists |
-| Announced candor (Opus 5) | "worth stating plainly", "honestly", "frankly", "is genuinely" | Hedge each uncertain claim once | Community report (same sources). Graphite (1 Oct 2026) measures "is genuinely" at 26 times the Opus 5.5 rate in Opus 5, so this has fallen in 5.5 |
+| Announced candor (Opus 5) | "worth stating plainly", "honestly", "frankly", "is genuinely" | Hedge each uncertain claim once | Community report (same sources). Graphite (1 Oct 2026) measures "is genuinely" at 26 times the Opus 5.5 rate in Opus 5, so this has fallen in 5.5. Graphite's data of 21 Oct 2026 agree: "genuinely" at about 68 times the human rate in Opus 5 and 7 times in Opus 5.5 |
 | Fragments for drama (Opus 5) | "Not a detail. A design decision." | Let sentence length follow the content | Community report (same sources). Not in Graphite's Opus 5.5 lists |
+
+Rows about Opus 5 describe a model two versions back. Graphite's data of
+21 October 2026 show Opus 5.5 dropped several of them ("the honest"
+from about 56 to 13 times the human rate, "quietly" from 33 to 11) and
+gained others ("this matters", "dependable"). "Furthermore",
+"additionally", "crucial" and "robust" are at or below the human rate
+in Opus 5.5; in that data they are Gemini's habits
+(`reference/gemini-tics.md`).
+
+Unversioned community reports from December 2026 (one Hacker News
+thread) name "the line I keep coming back to", a fondness for "gate",
+and "No X. No Y." They are not in the table: Graphite puts "no _ no" at
+half the human rate for Opus 5.5 in articles, and nobody has counted
+the others.
 
 The semicolon-or-colon pivot ("X in theory; in practice, Y") was listed
 here until November 2026 on a single community source. It is removed:
@@ -89,6 +123,18 @@ checklist exists for that reason.
   "Formatting in chat".
   <https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1>
 - Anthropic, "Prompting Claude Opus 5" and "Prompting Claude Opus 5.5".
+- Anthropic, "Prompting Claude Fable 5.2", "Prompting Claude Opus 5.6",
+  "Prompting Claude Sonnet 5.6", read 25 December 2026.
+  <https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2>
+- Anthropic, published system prompts for claude.ai.
+  <https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6>
+- Graphite, "AI Tells: Gemini 4 Argon", 21 October 2026, with data files
+  for eleven models. <https://graphite.io/research/ai-tells-gemini-4-argon-update>
+- Clark, Martin, Mahowald, "Why is AI-generated language so hard to
+  understand?", 2026. <https://arxiv.org/abs/2610.29162>
+- Jim Bennett, "Anthropic says it fixed Claude's writing. I ran the evals
+  to check.", 30 September 2026.
+  <https://www.jimbobbennett.dev/blogs/claude-compare/>
 - "How to Spot AI Writing," *The Economist*, 30 July 2026. Paywalled; read
   through The Economist's own "Off the Charts" newsletter, Daring
   Fireball's excerpt, and secondary coverage.

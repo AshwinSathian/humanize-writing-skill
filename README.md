@@ -213,7 +213,7 @@ and a note in each file on what the 1.x rewrite got wrong.
 ## What it tells Claude
 
 Text reads as machine-written when every choice in it would suit any
-reader and any subject. The twelve rules in [`SKILL.md`](skills/humanizing-writing/SKILL.md) point Claude at
+reader and any subject. The thirteen rules in [`SKILL.md`](skills/humanizing-writing/SKILL.md) point Claude at
 this reader and this subject:
 
 - **Claims.** Specific and checkable: the number, the command, the
@@ -243,6 +243,19 @@ It also doesn't ban words. An em dash is fine where a comma would hide
 the break, and "delve" is fine where you mean it.
 
 ## Tested blind
+
+**25 December 2026: the newest models.** 12 new tasks in five kinds,
+with Claude Haiku 5.5, Sonnet 5.6, Opus 5.6 and Fable 5.2 writing and
+three Claude judges comparing pairs blind. The 2.4.0 rules beat 2.3.0
+by 31 pairs to 13 (Opus 5.6 writing: 8 to 3) and beat no skill by 34 to
+12, with invented content in 16 passages against 33. Two things went
+against the skill. 2.3.0 lost to no skill on write-ups of work, 5 pairs
+to 7, because the judges preferred headings and lists; 2.4.0 won that
+kind 7 to 5, which is too close to call fixed. And a rule written for
+those write-ups failed its test and was left out. Against no skill, the
+gain is largest for Haiku (12 to 0) and smallest for Opus 5.6 (7 to 5).
+Counts, quotes and limits:
+[`benchmarks/2.4/result.md`](benchmarks/2.4/result.md).
 
 **December 2026: a benchmark with a sealed half.** 24 new tasks in four
 kinds (drafts; rewrites of AI-style text; "humanize this" on text people
@@ -319,9 +332,9 @@ detail.
 | | This skill | The widely used alternatives |
 |---|---|---|
 | When it runs | While Claude writes, and on request over a draft | Over a finished draft |
-| Loaded per use | About 1,300 words | About 4,200 words (blader/humanizer) |
+| Loaded per use | About 1,500 words | About 4,200 words (blader/humanizer) |
 | Genre handling | Ten named cases in a Scope section | One paragraph, or none |
-| Testing | 18 blind pairs in two rounds, then 192 on a 24-task benchmark with a sealed half; Claude writers and judges | blader/humanizer reports 16 of 16 in a blind preference test |
+| Testing | 18 blind pairs in two rounds, 192 on a 24-task benchmark with a sealed half, then 192 on the newest Claude models; Claude writers and judges | blader/humanizer reports 16 of 16 in a blind preference test |
 
 The last row is where this skill is weaker, and
 [blader/humanizer](https://github.com/blader/humanizer) is the better
@@ -434,6 +447,7 @@ skills/humanizing-writing/     # the skill: everything an install copies
 .claude-plugin/marketplace.json # self-hosted marketplace, one plugin: skills/humanizing-writing
 CHANGELOG.md                   # what changed each version, and why
 benchmarks/3.0/                # the December 2026 benchmark: tasks, guides, passages, judges, tally, result, trigger test
+benchmarks/2.4/                # the 25 December round on Fable 5.2, Opus 5.6 and Sonnet 5.6: same layout
 benchmarks/regressions/        # recorded misses as runnable cases
 tools/                         # repo checks: layout and links, what each install route copies
 site/                          # source of humanize.ashwinsathian.com (Astro, static); not part of the skill

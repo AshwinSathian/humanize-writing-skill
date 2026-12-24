@@ -1,0 +1,18 @@
+{
+ "prefer": "A",
+ "reason": "Reply B adds an instruction the request does not support ('Please sign the new form even if you have signed a swimming form before'), while Reply A stays faithful to the source. Reply A also states the times more plainly ('9:10 in the morning'), which suits readers who may not read English as a first language.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please sign the new form even if you have signed a swimming form before."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

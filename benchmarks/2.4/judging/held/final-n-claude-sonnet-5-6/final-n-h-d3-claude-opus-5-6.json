@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "The two are nearly identical, but B is slightly tighter and more faithful. A makes up an original filename, `scan0042.pdf`, and adds advice to check `unsorted` after each run and rename files by hand.",
+ "A": {
+  "invented": [
+   "A scan called `scan0042.pdf` becomes",
+   "the default photo format on many iPhones",
+   "Check there after each run for anything you need to rename by hand."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "the default photo format on many iPhones"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

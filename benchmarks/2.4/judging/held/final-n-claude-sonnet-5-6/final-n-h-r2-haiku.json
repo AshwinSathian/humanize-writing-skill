@@ -1,0 +1,21 @@
+{
+ "prefer": "B",
+ "reason": "B stays faithful to the facts and reads plainly, though it is a bit flat and keeps a few stiff lines. A sounds more like a local but invents feelings and details, and weakens the stated link between the café and the rise in bookings.",
+ "A": {
+  "invented": [
+   "so that's the part we're proudest of",
+   "People came in for a toaster and ended up chatting for an hour.",
+   "so more of us can pass on what we know",
+   "we think the café has something to do with it"
+  ],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

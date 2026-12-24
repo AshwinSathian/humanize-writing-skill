@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "A keeps closely to the supplied facts, and its clear headings help parents find the change, the times, the kit and the form, though it runs a word or two under 150 and adds a small assumed reason for the form. B meets the length but adds an instruction to label kit that the school did not ask for, and its opening 'From now on' is less direct about the move.",
+ "A": {
+  "invented": [
+   "Because the lessons are at a new pool, we need a new consent form for every child."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "Please label your child's swimming kit with their name so it is easy to find."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

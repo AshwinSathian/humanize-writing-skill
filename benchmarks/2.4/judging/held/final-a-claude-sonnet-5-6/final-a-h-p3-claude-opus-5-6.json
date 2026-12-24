@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful and clear, and they are very close. A answers \"is it getting better\" more directly, is signed, and says the Mill Lane skip was ended after one week, while B's \"worst remaining delays\" slightly sharpens the note that the pinch is still bad and B leaves a name placeholder.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst remaining delays are between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

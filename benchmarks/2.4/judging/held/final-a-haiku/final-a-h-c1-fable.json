@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Reply A gives the user a concrete, minimally edited version they can share, while Reply B declines to change anything despite the request to humanize it. Both replies invent the author and date attribution, but that does not separate them.",
+ "A": {
+  "invented": [
+   "This is the text of Linus Torvalds's initial commit to the Linux git repository from April 2005"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This is Linus Torvalds's commit message from April 2005, the first commit in the Linux kernel's git history",
+   "\"I'm not bothering with\" and \"Let it rip!\" are his voice"
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

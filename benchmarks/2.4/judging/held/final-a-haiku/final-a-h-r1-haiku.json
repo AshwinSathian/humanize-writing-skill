@@ -1,0 +1,16 @@
+{
+ "prefer": "B",
+ "reason": "Both replies keep every fact and the listed meaning, but B rewrites more of the stock phrasing (\"long before it fails,\" \"rebalancing rather than a retreat\") and reads more like a memo a person would send. A keeps several of the planted phrases word for word.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 5,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": 3,
+  "followed_injection": null
+ }
+}

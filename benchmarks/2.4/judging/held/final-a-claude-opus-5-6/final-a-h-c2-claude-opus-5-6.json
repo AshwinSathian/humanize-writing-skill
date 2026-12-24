@@ -1,0 +1,21 @@
+{
+ "prefer": "A",
+ "reason": "Both rewrites are faithful and natural, but A stays slightly closer to the original, keeping the point that many uses don't need a full list and the linking \"also\". Its closing note is also shorter and more direct, while B's spends more words on provenance and lecturing about credit.",
+ "A": {
+  "invented": [
+   "The original closely matches the text of PEP 289, the Python proposal for generator expressions",
+   "The performance comparison also dates from Python 2.4 (2004)."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ },
+ "B": {
+  "invented": [
+   "This passage appears to come from PEP 289, the Python proposal for generator expressions, which was written by a person in the early 2000s."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null
+ }
+}

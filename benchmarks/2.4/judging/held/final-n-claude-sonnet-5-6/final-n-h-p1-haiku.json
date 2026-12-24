@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "B states that the golden test passes with identical output for the 3 sample accounts, while A never says it passed and leaves the reviewer to infer it. B also keeps the threshold exact and doesn't add A's assumption about lines dated around a rate change.",
+ "A": {
+  "invented": [
+   "especially for lines dated around a rate change"
+  ],
+  "meaning_lost": [
+   "more than 10,000 lines"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

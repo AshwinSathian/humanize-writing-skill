@@ -1,0 +1,22 @@
+{
+ "prefer": "B",
+ "reason": "Both are clear and cover the change, the risks and the untested credit notes, but B stays closer to the notes: it keeps the helper deletion as only a possible follow-up PR and puts the credit-note gap first. A's separate 'Not tested' section is handy, but A calls the test file the 'largest' and firms up the tentative follow-up.",
+ "A": {
+  "invented": [
+   "I timed the largest file (48,200 lines)"
+  ],
+  "meaning_lost": [
+   "maybe a follow-up PR, Lena hasn't agreed yet"
+  ],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

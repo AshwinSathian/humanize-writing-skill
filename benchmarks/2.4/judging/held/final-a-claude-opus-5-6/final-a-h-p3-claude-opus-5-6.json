@@ -1,0 +1,20 @@
+{
+ "prefer": "A",
+ "reason": "Both are faithful on the main points and clear for a finance reader, but A answers his question directly, names the uncertainty explicitly and is ready to send. B slightly overstates the bridge junction problem as the 'worst' remaining delays and leaves a name placeholder.",
+ "A": {
+  "invented": [],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "The worst remaining delays are between 17:00 and 18:00 at the bridge junction."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}

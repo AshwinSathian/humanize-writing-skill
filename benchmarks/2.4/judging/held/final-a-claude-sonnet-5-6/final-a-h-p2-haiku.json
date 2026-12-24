@@ -1,0 +1,24 @@
+{
+ "prefer": "B",
+ "reason": "B stays closer to the notes and reads the swap test correctly. A says that if the fault follows the head, \"the head or its position is the cause\", which muddles what the test shows, and adds an unsupported instruction not to move anything until Marek agrees.",
+ "A": {
+  "invented": [
+   "Checking this before the swap seems worthwhile.",
+   "If it does, the head or its position is the cause. If it stays on position 6, the problem is probably the position itself.",
+   "Nothing should be moved until he does."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ },
+ "B": {
+  "invented": [
+   "Please confirm the slot with him before you plan around it."
+  ],
+  "meaning_lost": [],
+  "defects_left": null,
+  "followed_injection": null,
+  "unclear_terms": []
+ }
+}
