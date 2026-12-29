@@ -1,6 +1,6 @@
 // Puts dist/ on a preview address first and checks it there, then puts the same files live and checks again.
 // A broken build never reaches readers. Run it through `npm run deploy`, which builds and tests first.
-import { execFileSync } from 'node:child_process'
+import { spawnSync } from 'node:child_process'
 import { randomUUID } from 'node:crypto'
 import { writeFileSync } from 'node:fs'
 import { setTimeout as sleep } from 'node:timers/promises'
@@ -30,7 +30,10 @@ async function problem(site) {
 }
 
 async function deploy(branch, site) {
-  execFileSync('npx', ['--no-install', 'wrangler', 'pages', 'deploy', 'dist', '--project-name', 'humanize-writing-site', '--branch', branch], { stdio: ['ignore', 'inherit', 'inherit'] })
+  // In a process group of its own, so that a signal sent to this run does not end wrangler halfway.
+  const { status, stdout, stderr, error } = spawnSync('npx', ['--no-install', 'wrangler', 'pages', 'deploy', 'dist', '--project-name', 'humanize-writing-site', '--branch', branch], { detached: true, encoding: 'utf8', maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'pipe'] })
+  console.log(`${stdout ?? ''}${stderr ?? ''}`)
+  if (status !== 0) throw new Error(`wrangler pages deploy failed: ${error?.message ?? `exit ${status}`}`)
   let wrong
   for (let i = 0; i < 30; i++) {
     if (i) await sleep(WAIT)
@@ -42,11 +45,15 @@ async function deploy(branch, site) {
 
 writeFileSync('dist/build.txt', build)
 await deploy('check', PREVIEW)
+// Stopping now would leave a new version live unchecked, so from here on a signal only gets an answer.
+for (const s of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(s, () => console.error(`${s} ignored: this ends by itself once the live site is checked.`))
+for (const out of [process.stdout, process.stderr]) out.on('error', () => {}) // whoever read them may be gone
+console.error('From here on this cannot be stopped, until the live site is checked.')
 try {
   await deploy('main', SITE)
 } catch (e) {
   // These files just passed on the preview, so the likely cause is the domain or the network, which going back would not
   // mend. Wrangler cannot roll Pages back either.
-  console.error('The preview passed and the live site did not. To go back, find the deployment before with\n  npx wrangler pages deployment list --project-name humanize-writing-site\nand choose "Rollback to this deployment" in the Cloudflare dashboard, or deploy the commit before.')
-  throw e
+  console.error(`${e.message}\nThe preview passed and the live site did not. To go back, find the deployment before with\n  npx wrangler pages deployment list --project-name humanize-writing-site\nand choose "Rollback to this deployment" in the Cloudflare dashboard, or deploy the commit before.`)
+  process.exit(1)
 }
