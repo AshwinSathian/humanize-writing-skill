@@ -17,6 +17,7 @@ const fs = require('node:fs'), branch = process.argv.at(-1)
 fs.appendFileSync('calls', branch + '\\n')
 // Tells the test to send its signals now. A signal from a terminal reaches the whole process group, so this must lead one of its own (signal 0 only asks).
 if (process.env.MODE === 'signalled ' + branch) { process.kill(-process.pid, 0); fs.writeFileSync('ready', ''); Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 500) }
+if (process.env.MODE === 'refused ' + branch) process.exit(1)
 if (process.env.MODE !== branch) fs.cpSync('dist', branch, { recursive: true })
 `
 
@@ -33,7 +34,9 @@ async function ship(mode) {
   await once(site, 'listening')
   const at = `http://127.0.0.1:${site.address().port}`
   const env = { ...process.env, MODE: mode, SHIP_WAIT: '0', SHIP_PREVIEW: `${at}/check`, SHIP_SITE: `${at}/main`, PATH: path.join(dir, 'bin') + path.delimiter + process.env.PATH }
-  const run = spawn(process.execPath, [SHIP], { cwd: dir, env, stdio: 'ignore' })
+  const run = spawn(process.execPath, [SHIP], { cwd: dir, env, stdio: ['ignore', 'ignore', 'pipe'] })
+  let said = ''
+  run.stderr.on('data', (d) => (said += d))
   const ended = once(run, 'close')
   if (mode.startsWith('signalled')) {
     while (!fs.existsSync(path.join(dir, 'ready')) && run.exitCode === null) await sleep(20)
@@ -43,14 +46,15 @@ async function ship(mode) {
   site.close()
   const branches = fs.readFileSync(path.join(dir, 'calls'), 'utf8').trim().split('\n')
   fs.rmSync(dir, { recursive: true })
-  return { code, branches }
+  return { code, branches, says: said.match(/Do not go back|To go back/)?.[0] }
 }
 
-test('ship: a good build goes to the preview, then live', async () => assert.deepEqual(await ship('good'), { code: 0, branches: ['check', 'main'] }))
-test('ship: a build that fails on the preview never goes live', async () => assert.deepEqual(await ship('check'), { code: 1, branches: ['check'] }))
-test('ship: a live site that does not change is an error', async () => assert.deepEqual(await ship('main'), { code: 1, branches: ['check', 'main'] }))
-test('ship: a signal during the live upload does not skip the check', async () => assert.deepEqual(await ship('signalled main'), { code: 0, branches: ['check', 'main'] }))
-test('ship: a signal during the preview stops the run', async () => assert.deepEqual(await ship('signalled check'), { code: null, branches: ['check'] }))
+test('ship: a good build goes to the preview, then live', async () => assert.deepEqual(await ship('good'), { code: 0, branches: ['check', 'main'], says: undefined }))
+test('ship: a build that fails on the preview never goes live', async () => assert.deepEqual(await ship('check'), { code: 1, branches: ['check'], says: undefined }))
+test('ship: a live site that does not change is an error', async () => assert.deepEqual(await ship('main'), { code: 1, branches: ['check', 'main'], says: 'To go back' }))
+test('ship: a refused upload does not advise going back', async () => assert.deepEqual(await ship('refused main'), { code: 1, branches: ['check', 'main'], says: 'Do not go back' }))
+test('ship: a signal during the live upload does not skip the check', async () => assert.deepEqual(await ship('signalled main'), { code: 0, branches: ['check', 'main'], says: undefined }))
+test('ship: a signal during the preview stops the run', async () => assert.deepEqual(await ship('signalled check'), { code: null, branches: ['check'], says: undefined }))
 
 // A checkout on an unmerged branch with an unsaved edit. The pretend npm, npx and node write down which commit's files they ran on.
 async function shipCopy(mode) {

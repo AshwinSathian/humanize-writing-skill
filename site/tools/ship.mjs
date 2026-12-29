@@ -33,7 +33,7 @@ async function deploy(branch, site) {
   // In a process group of its own, so that a signal sent to this run does not end wrangler halfway.
   const { status, stdout, stderr, error } = spawnSync('npx', ['--no-install', 'wrangler', 'pages', 'deploy', 'dist', '--project-name', 'humanize-writing-site', '--branch', branch], { detached: true, encoding: 'utf8', maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'pipe'] })
   console.log(`${stdout ?? ''}${stderr ?? ''}`)
-  if (status !== 0) throw new Error(`wrangler pages deploy failed: ${error?.message ?? `exit ${status}`}`)
+  if (status !== 0) throw Object.assign(new Error(`wrangler pages deploy failed: ${error?.message ?? `exit ${status}`}`), { upload: true })
   let wrong
   for (let i = 0; i < 30; i++) {
     if (i) await sleep(WAIT)
@@ -52,6 +52,10 @@ console.error('From here on this cannot be stopped, until the live site is check
 try {
   await deploy('main', SITE)
 } catch (e) {
+  if (e.upload) {
+    console.error(`${e.message}\nThe upload to the live site failed, so the version before is most likely still live. Do not go back. Look at the newest deployment with\n  npx wrangler pages deployment list --project-name humanize-writing-site\nand run this again.`)
+    process.exit(1)
+  }
   // These files just passed on the preview, so the likely cause is the domain or the network, which going back would not
   // mend. Wrangler cannot roll Pages back either.
   console.error(`${e.message}\nThe preview passed and the live site did not. To go back, find the deployment before with\n  npx wrangler pages deployment list --project-name humanize-writing-site\nand choose "Rollback to this deployment" in the Cloudflare dashboard, or deploy the commit before.`)
