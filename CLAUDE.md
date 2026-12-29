@@ -4,7 +4,7 @@ The shipped skill is `skills/humanizing-writing/`, and installs copy only that f
 
 ## Checks
 
-There is no CI, so run these yourself before a pull request.
+CI runs the first and the last of these on every pull request. Run the second yourself when the skill folder or the plugin files change.
 
 - `python3 -I tools/check-skill.py`: layout, links, versions, examples and the scripts' self-tests. Add `--tics` for the model-habit tables.
 - `bash tools/check-install.sh`: what `npx skills add` copies. `bash tools/check-plugin.sh` does the same for the plugin and makes one small model call.
@@ -19,4 +19,6 @@ There is no CI, so run these yourself before a pull request.
 
 ## Shipping
 
-`main` takes changes only through pull requests. Merging deploys nothing: the site goes out with `npm run deploy` in `site/`, which needs `CLOUDFLARE_ACCOUNT_ID` set when your Cloudflare login has more than one account.
+`main` takes changes only through pull requests. Merge your own once CI is green, with a normal merge.
+
+Merging deploys nothing. `npm run deploy` in `site/` does, without asking: it builds, tests, puts the build on a preview address, checks it there, and only then puts it live and checks again. If it stops, fix what it names and run it again.
