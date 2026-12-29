@@ -6,7 +6,7 @@ The website at <https://humanize.ashwinsathian.com>. Not part of the skill. Astr
 npm install
 npm run dev        # http://localhost:4322
 npm test           # astro check, build, then tests/*.test.mjs against dist/
-npm run deploy     # build + wrangler pages deploy
+npm run deploy     # npm test on origin/main, then a preview deploy that is checked before the live one
 ```
 
 Everything the site quotes (SKILL.md, the examples, the test results) is read from `skills/humanizing-writing/` at build time, so the pages cannot drift from the skill. The live edit on the home page fails the build if its segments stop matching `examples/before-after-2.md`.

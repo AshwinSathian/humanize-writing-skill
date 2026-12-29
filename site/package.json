@@ -12,7 +12,7 @@
     "check": "astro check",
     "test": "npm run build && node --test tests/*.test.mjs",
     "fonts": "bash tools/cut-fonts.sh",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name humanize-writing-site --branch main"
+    "deploy": "bash tools/ship.sh"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
