@@ -21,4 +21,4 @@ CI runs the first and the last of these on every pull request. Run the second yo
 
 `main` takes changes only through pull requests. Merge your own once CI is green, with a normal merge.
 
-Merging deploys nothing. `npm run deploy` in `site/` does, without asking: it builds, tests, puts the build on a preview address, checks it there, and only then puts it live and checks again. If it stops, fix what it names and run it again.
+Merging deploys nothing. `npm run deploy` in `site/` ships `origin/main`, without asking and whatever is checked out: it builds and tests a clean copy, puts the build on a preview address, checks it there, and only then puts it live and checks again. If it stops, fix what it names and run it again.
